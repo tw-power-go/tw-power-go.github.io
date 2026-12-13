@@ -79,8 +79,8 @@ button{cursor:pointer}
   <h1><span lang="zh-Hant">台灣的電<br><em>夠嗎？</em></span><span lang="en">Does Taiwan have<br><em>enough power?</em></span></h1>
   <p class="sub"><span lang="zh-Hant">答案看這 <b>5 件事</b>。點地圖上的光點。</span><span lang="en">It comes down to <b>5 things</b>. Tap a light on the map.</span></p>
   <div class="stats">
-    <div class="stat s-go"><div class="v" id="nGo">2</div><div class="l"><span lang="zh-Hant">推進中</span><span lang="en">Moving</span></div></div>
-    <div class="stat s-rev"><div class="v" id="nRev">2</div><div class="l"><span lang="zh-Hant">卡在審查</span><span lang="en">In review</span></div></div>
+    <div class="stat s-go"><div class="v" id="nGo">3</div><div class="l"><span lang="zh-Hant">推進中</span><span lang="en">Moving</span></div></div>
+    <div class="stat s-rev"><div class="v" id="nRev">1</div><div class="l"><span lang="zh-Hant">卡在審查</span><span lang="en">In review</span></div></div>
     <div class="stat s-late"><div class="v" id="nLate">1</div><div class="l"><span lang="zh-Hant">已經落後</span><span lang="en">Delayed</span></div></div>
   </div>
   <div class="acts">
@@ -138,11 +138,11 @@ button{cursor:pointer}
 const C={go:'#f0d49a',rev:'#9a7bd8',late:'#e5484d'};
 const B={go:['推進中','Moving'],rev:['審查中','In review'],late:['落後','Delayed']};
 const P=[
- {c:0,s:'rev',ll:[120.75,21.96],zh:'核三重啟',en:'Maanshan restart',big:'2028',u:['最快','earliest'],d:['台電已送換照申請；自主安檢要 18–24 個月。','Licence renewal filed; self-inspection takes 18–24 months.']},
- {c:1,s:'go',ll:[121.66,25.2],zh:'核二',en:'Kuosheng',big:'2027',u:['年中開始安檢','inspection mid-year'],d:['乾貯設施已完工，要先把爐心燃料移出來。','Dry storage is built; fuel must leave the core first.']},
+ {c:0,s:'go',ll:[120.75,21.96],zh:'核三重啟',en:'Maanshan restart',big:'2028',u:['最快','earliest'],d:['再運轉計畫 9/24 已核定；自主安檢 18 個月至 2 年，再送核安會。','Restart plan approved 24 Sep; self-check 18 months–2 years, then back to the regulator.']},
+ {c:1,s:'go',ll:[121.66,25.2],zh:'核二',en:'Kuosheng',big:'2027',u:['年中開始安檢','inspection mid-year'],d:['乾貯等執照；經長說再運轉計畫年底前送核安會。','Dry storage awaits its licence; restart plan due to the regulator by year-end.']},
  {c:3,s:'go',ll:[121.3,24.99],zh:'AI 資料中心',en:'AI data centres',big:'1,441',u:['MW 已核准','MW approved'],d:['資料中心擠在北部，壓力落在區域電網。','Data centres crowd the north; regional grids feel it.']},
- {c:2,s:'late',ll:[120.32,24.1],zh:'再生能源 20%',en:'Renewables 20%',big:'20%',u:['延到 2026-11','moved to Nov 2026'],d:['原訂 2025 年達成，已延期；結果待官方公布。','Was due in 2025, now delayed; result awaiting official data.']},
- {c:4,s:'rev',ll:[120.97,23.75],zh:'電價',en:'Power prices',big:'12.83%',u:['台電提報應有調幅','Taipower\'s requested rise'],d:['台電今年虧損估逾 700 億元，電價要不要漲待審議。','Taipower expects a NT$70bn+ loss; price review pending.']}
+ {c:2,s:'late',ll:[120.32,24.1],zh:'再生能源 20%',en:'Renewables 20%',big:'13.1%',u:['2025 實績，目標 20%','2025 actual, goal 20%'],d:['20% 原訂 2025，延到 2026-11 後再延，新期限未定。','20% was due 2025, moved to Nov 2026, now delayed again with no new date.']},
+ {c:4,s:'rev',ll:[120.97,23.75],zh:'電價',en:'Power prices',big:'12.83%',u:['台電提報應有調幅','Taipower\'s requested rise'],d:['撥補 711 億元已通過；12/16 審議會決定電價。','NT$71.1bn subsidy passed; price board meets 16 Dec.']}
 ];
 const O=[[121.53,25.3],[121.75,25.14],[121.93,25.02],[121.83,24.85],[121.86,24.59],[121.66,24.3],[121.61,23.98],[121.5,23.5],[121.35,23.1],[121.15,22.75],[120.95,22.4],[120.85,21.9],[120.74,21.95],[120.62,22.3],[120.4,22.5],[120.27,22.62],[120.15,22.9],[120.08,23.1],[120.13,23.45],[120.2,23.8],[120.35,24.1],[120.52,24.3],[120.7,24.6],[120.9,24.85],[121.05,25.05],[121.4,25.18]];
 const API='https://script.google.com/macros/s/AKfycbyjpZ0uC1PuqOjcvI0oJrV-YpAtVQBZEa6mHYD_MRFHN8YRYFqorwdIVtjgpUZxDUdZ/exec';
