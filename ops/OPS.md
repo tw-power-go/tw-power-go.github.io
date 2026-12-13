@@ -15,6 +15,7 @@
 - 名稱：台灣電夠嗎 Power Go；代稱：@twpowergo；頻道 ID：UCB3PxVAA2WKZjlBJecpi8TQ（2026-12-13 建立，門面已設定）
 - 簡介：台灣的電夠嗎？我們長期追蹤核能、再生能源、AI 資料中心用電、電價與電網建設進度，每個數字附來源。不吵架，持續追蹤與討論解決方案。來網站投票、回報跳電：https://tw-power-go.github.io/
 - 連結：網站 https://tw-power-go.github.io/
+- Shorts 背景音樂：YouTube 音樂庫「Outer Space」（情境：放鬆，2:06），上傳後在 Studio 編輯器加入音訊、從 00:00 鋪滿；創辦人 2026-12-13 同意加音樂、由 Claude 選中立調性的曲子，要換歌等他說
 
 ## 每趟順序
 1. 讀 ops/state.json（raw.githubusercontent.com）。
