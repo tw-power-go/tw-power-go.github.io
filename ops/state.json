@@ -34,10 +34,10 @@
       "n": ""
     },
     "K6": {
-      "s": "wait",
+      "s": "doing",
       "since": "2026-12-13",
       "t": "Search Console 驗證＋提交 sitemap（等 M2）",
-      "n": ""
+      "n": "12-13 已用 HTML 檔驗證（google66c0077edb078e8f.html，勿刪）並提交 sitemap.xml；剛提交顯示「無法擷取」，下趟到 Search Console 複查"
     },
     "M1": {
       "s": "done",
@@ -46,10 +46,10 @@
       "n": "2026-12-13 頻道已建立；頭像、橫幅、簡介、連結已設定"
     },
     "M2": {
-      "s": "you",
+      "s": "done",
       "since": "2026-12-13",
       "t": "說一句同意 Claude 幫 tw-power-go.github.io 做 Search Console 驗證",
-      "n": ""
+      "n": "2026-12-13 創辦人在對話中同意"
     }
   },
   "channel": {
@@ -84,18 +84,15 @@
       "d": "2026-12-13",
       "done": [
         "K1 追蹤補齊（track 四張卡＋時事 7 筆＋FAQ＋首頁彈卡與大數字 3/1/1）",
-        "K4 投票 0、跳電 0 縣市"
+        "K4 投票 0、跳電 0 縣市",
+        "K6 Search Console 驗證＋提交 sitemap"
       ],
-      "stuck": [
-        {
-          "id": "M2",
-          "why": "等創辦人同意 Search Console"
-        }
-      ],
+      "stuck": [],
       "next": [
         "K1 追 12-16 電價審議結果",
         "K3 第一支 Shorts",
-        "K2 電價第五條"
+        "K2 電價第五條",
+        "K6 複查 sitemap 狀態"
       ],
       "fix": "採用複盤：核三大數字標明是經長說法、安檢後還要再送審；參與數字為 0 時顯示「累積中」而非 0（下次改）",
       "q": ""
