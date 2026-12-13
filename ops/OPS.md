@@ -12,7 +12,7 @@
 - 配色：黑 #0b0b0c、金 #c9a35c／#f0d49a、紫 #9a7bd8，紅 #e5484d 只給「落後」；不用綠、藍
 
 ## 頻道資料（M1 建好後由 Claude 填）
-- 名稱：台灣電夠嗎？Power Go；代稱：@twpowergo（被用掉就 @twpowergo.tw）
+- 名稱：台灣電夠嗎 Power Go；代稱：@twpowergo；頻道 ID：UCB3PxVAA2WKZjlBJecpi8TQ（2026-12-13 建立，門面已設定）
 - 簡介：台灣的電夠嗎？我們長期追蹤核能、再生能源、AI 資料中心用電、電價與電網建設進度，每個數字附來源。不吵架，持續追蹤與討論解決方案。來網站投票、回報跳電：https://tw-power-go.github.io/
 - 連結：網站 https://tw-power-go.github.io/
 

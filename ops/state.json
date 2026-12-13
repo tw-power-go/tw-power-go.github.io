@@ -3,16 +3,82 @@
   "start": "2026-12-13",
   "goal": "台灣真的有電，撐得起 AI 時代；冷啟動閉環：網站＋民眾參與＋每日 Shorts，先跑起來再持續改善",
   "items": {
-    "K1": {"s": "todo", "since": "2026-12-13", "t": "每日：查電力新聞與官方公告，有變化就寫進 track.html 卡片時間線（說法改了保留新舊對照）", "n": ""},
-    "K2": {"s": "todo", "since": "2026-12-13", "t": "電價做成第五條追蹤線：歷次審議會決議、台電提報調幅、撥補、虧損", "n": ""},
-    "K3": {"s": "wait", "since": "2026-12-13", "t": "每日一支 Shorts（等 M1 頻道建立）", "n": "門面圖在 brand/"},
-    "K4": {"s": "todo", "since": "2026-12-13", "t": "每日：讀投票與跳電回報彙總，寫進 log", "n": ""},
-    "K5": {"s": "todo", "since": "2026-12-13", "t": "誰在推動：從立法院開放資料用固定關鍵字撈全部立委，只記錄不評分", "n": ""},
-    "K6": {"s": "wait", "since": "2026-12-13", "t": "Search Console 驗證＋提交 sitemap（等 M2）", "n": ""},
-    "M1": {"s": "you", "since": "2026-12-13", "t": "用 bin@flowchaintech.com 建立 YouTube 頻道「台灣電夠嗎？Power Go」", "n": ""},
-    "M2": {"s": "you", "since": "2026-12-13", "t": "說一句同意 Claude 幫 tw-power-go.github.io 做 Search Console 驗證", "n": ""}
+    "K1": {
+      "s": "todo",
+      "since": "2026-12-13",
+      "t": "每日：查電力新聞與官方公告，有變化就寫進 track.html 卡片時間線（說法改了保留新舊對照）",
+      "n": ""
+    },
+    "K2": {
+      "s": "todo",
+      "since": "2026-12-13",
+      "t": "電價做成第五條追蹤線：歷次審議會決議、台電提報調幅、撥補、虧損",
+      "n": ""
+    },
+    "K3": {
+      "s": "todo",
+      "since": "2026-12-13",
+      "t": "每日一支 Shorts（等 M1 頻道建立）",
+      "n": "頻道已建立，明天開始每天 1 支"
+    },
+    "K4": {
+      "s": "todo",
+      "since": "2026-12-13",
+      "t": "每日：讀投票與跳電回報彙總，寫進 log",
+      "n": ""
+    },
+    "K5": {
+      "s": "todo",
+      "since": "2026-12-13",
+      "t": "誰在推動：從立法院開放資料用固定關鍵字撈全部立委，只記錄不評分",
+      "n": ""
+    },
+    "K6": {
+      "s": "wait",
+      "since": "2026-12-13",
+      "t": "Search Console 驗證＋提交 sitemap（等 M2）",
+      "n": ""
+    },
+    "M1": {
+      "s": "done",
+      "since": "2026-12-13",
+      "t": "用 bin@flowchaintech.com 建立 YouTube 頻道「台灣電夠嗎？Power Go」",
+      "n": "2026-12-13 頻道已建立；頭像、橫幅、簡介、連結已設定"
+    },
+    "M2": {
+      "s": "you",
+      "since": "2026-12-13",
+      "t": "說一句同意 Claude 幫 tw-power-go.github.io 做 Search Console 驗證",
+      "n": ""
+    }
   },
-  "channel": {"name": "台灣電夠嗎？Power Go", "handle": "@twpowergo", "id": null},
+  "channel": {
+    "name": "台灣電夠嗎 Power Go",
+    "handle": "@twpowergo",
+    "id": "UCB3PxVAA2WKZjlBJecpi8TQ"
+  },
   "topics": [],
-  "log": []
+  "log": [
+    {
+      "d": "2026-12-13",
+      "done": [
+        "官網上線",
+        "投票與跳電回報後端",
+        "YT 頻道建立與門面"
+      ],
+      "stuck": [
+        {
+          "id": "M2",
+          "why": "等創辦人同意 Search Console"
+        }
+      ],
+      "next": [
+        "K1",
+        "K4",
+        "K3"
+      ],
+      "fix": "頻道名稱暫不含全形問號（第一次建立時出錯）",
+      "q": ""
+    }
+  ]
 }
