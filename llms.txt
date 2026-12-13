@@ -1,0 +1,10 @@
+# 台灣電夠嗎？Power Go
+
+> 中英雙語、不選邊的台灣電力追蹤網站。用公開數字長期追蹤供電、建設進度（核三、核二、再生能源、AI 資料中心供電、電價與台電財務）、用電需求，以及民代在電力議題上的公開行動。每個數字附來源與查閱日期；說法改變時保留舊版本，不刪除。
+
+- 首頁（地圖儀表板）：https://tw-power-go.github.io/
+- 追蹤細節：https://tw-power-go.github.io/track.html
+- 方法：只用官方公告、公開資料與主要媒體；所有黨派同一套方法，不評分、不排名。
+
+## English
+Power Go is a bilingual, non-partisan tracker of Taiwan's electricity: supply, build progress, demand and public actions by legislators. Every figure cites its source and access date; changed claims are kept, never deleted.
