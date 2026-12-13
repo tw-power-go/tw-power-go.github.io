@@ -16,10 +16,10 @@
       "n": "電價卡已補 09-18、11-20、12-16；12-16 審議結果出來後再拆成第五條"
     },
     "K3": {
-      "s": "todo",
+      "s": "doing",
       "since": "2026-12-13",
       "t": "每日一支 Shorts（等 M1 頻道建立）",
-      "n": "頻道 12-13 建立，12-14 起每天 1 支；題目候選：核三最快 2028 卡在哪／綠電 20% 期限兩度延後／12-16 電價審議會"
+      "n": "12-13 第 1 支已公開 https://youtube.com/shorts/Zd4V0dppPJQ（16 秒，核三最快 2028 卡在哪）；未加背景音樂（等創辦人決定）；明天起每天 1 支"
     },
     "K4": {
       "s": "doing",
@@ -57,7 +57,14 @@
     "handle": "@twpowergo",
     "id": "UCB3PxVAA2WKZjlBJecpi8TQ"
   },
-  "topics": [],
+  "topics": [
+    {
+      "d": "2026-12-13",
+      "t": "核三最快 2028，卡在哪？（時間線：03-27 送計畫→09-24 核定→自主安檢 18 個月至 2 年→再送審）",
+      "url": "https://youtube.com/shorts/Zd4V0dppPJQ",
+      "page": "track.html#s2-1-c0"
+    }
+  ],
   "log": [
     {
       "d": "2026-12-13",
@@ -85,7 +92,8 @@
       "done": [
         "K1 追蹤補齊（track 四張卡＋時事 7 筆＋FAQ＋首頁彈卡與大數字 3/1/1）",
         "K4 投票 0、跳電 0 縣市",
-        "K6 Search Console 驗證＋提交 sitemap"
+        "K6 Search Console 驗證＋提交 sitemap",
+        "K3 第 1 支 Shorts 上線"
       ],
       "stuck": [],
       "next": [
