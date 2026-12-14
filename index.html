@@ -85,7 +85,7 @@ button{cursor:pointer}
   </div>
   <div class="acts">
     <button class="act a-out" id="goOut"><b lang="zh-Hant">剛剛跳電？</b><b lang="en">Power just cut?</b><span lang="zh-Hant">10 秒回報，地圖馬上亮</span><span lang="en">Report in 10 seconds</span></button>
-    <button class="act a-vote" id="goVote"><b lang="zh-Hant">電價太貴嗎？</b><b lang="en">Power too pricey?</b><span lang="zh-Hant">投一票，看大家怎麼說</span><span lang="en">Vote and see results</span></button>
+    <button class="act a-vote" id="goVote"><b lang="zh-Hant">電價該不該調整？</b><b lang="en">Should prices change?</b><span lang="zh-Hant">投一票，看大家怎麼說</span><span lang="en">Vote and see results</span></button>
   </div>
   <a class="cta" href="track.html"><span lang="zh-Hant">看完整追蹤</span><span lang="en">See the full tracker</span> →</a>
   <p class="note"><span lang="zh-Hant">持續追蹤與討論解決方案。資料更新：2026-12-14</span><span lang="en">Tracking it, talking solutions. Updated 2026-12-14</span></p>
@@ -170,11 +170,11 @@ function panel(html){on=-1;draw();const el=$('pop');el.hidden=false;el.innerHTML
 const T2=(zh,en)=>L==='zh'?zh:en;
 async function load(){if(!API)return;try{const r=await(await fetch(API)).json();if(r.ok){SUM=r.data;draw()}}catch(e){}}
 async function send(p){if(!API)return{ok:false,error:'offline'};try{const r=await fetch(API,{method:'POST',body:JSON.stringify({...p,vid:VID}),headers:{'Content-Type':'text/plain;charset=utf-8'}});return await r.json()}catch(e){return{ok:false,error:'net'}}}
-const VO=[['too','太貴了','Too expensive'],['fair','還算合理','About right'],['cheap','其實偏便宜','Actually cheap']];
+const VO=[['cheap','可以調漲','Could go up'],['fair','維持現狀','Keep as is'],['too','應該調降','Should go down']];
 function bars(mine){const v=SUM.votes,t=(v.too+v.fair+v.cheap)||0;return`<div class="bars">${VO.map(o=>{const p=t?Math.round(v[o[0]]/t*100):0;return`<div class="brow${o[0]===mine?' me':''}"><span>${T2(o[1],o[2])}</span><span class="bt"><i style="width:${p}%"></i></span><span class="num">${t?p+'%':'—'}</span></div>`}).join('')}</div><p class="fine">${t?T2('共 '+t+' 票．一台裝置一票．不代表民調','Total '+t+' votes · one per device · not a poll'):T2('票數累積中．一台裝置一票．不代表民調','Votes still coming in · one per device · not a poll')}</p>`}
 function vote(){let mine='';try{mine=localStorage.getItem('pg-voted')||''}catch(e){}
- if(mine){panel(`<h2>${T2('電價太貴嗎？','Is power too expensive?')}</h2>${bars(mine)}<a href="track.html#s2-1-c4">${T2('看電價追蹤 →','Price tracker →')}</a>`);return}
- const el=panel(`<h2>${T2('你覺得電價太貴嗎？','Is your power bill too high?')}</h2><div class="opts">${VO.map(o=>`<button class="opt" data-v="${o[0]}">${T2(o[1],o[2])}</button>`).join('')}</div><p class="fine">${T2('投完馬上看結果。匿名，不收個資。','See results right after. Anonymous.')}</p>`);
+ if(mine){panel(`<h2>${T2('電價該不該調整？','Should power prices change?')}</h2>${bars(mine)}<a href="track.html#s2-1-c4">${T2('看電價追蹤 →','Price tracker →')}</a>`);return}
+ const el=panel(`<h2>${T2('你覺得電價該不該調整？','Should power prices change?')}</h2><div class="opts">${VO.map(o=>`<button class="opt" data-v="${o[0]}">${T2(o[1],o[2])}</button>`).join('')}</div><p class="fine">${T2('投完馬上看結果。匿名，不收個資。','See results right after. Anonymous.')}</p>`);
  el.querySelectorAll('.opt').forEach(b=>b.onclick=async()=>{b.textContent='…';const r=await send({type:'vote',choice:b.dataset.v});if(r.ok){SUM=r.data}else if(r.error==='offline'){SUM.votes[b.dataset.v]++}try{localStorage.setItem('pg-voted',b.dataset.v)}catch(e){}vote();draw()})}
 function outage(){const el=panel(`<h2>${T2('剛剛跳電了嗎？','Did your power just go out?')}</h2>
  <label>${T2('縣市','County')}</label><select id="oC">${Object.keys(CT).map(k=>`<option>${k}</option>`).join('')}</select>
