@@ -88,7 +88,7 @@ button{cursor:pointer}
     <button class="act a-vote" id="goVote"><b lang="zh-Hant">電價太貴嗎？</b><b lang="en">Power too pricey?</b><span lang="zh-Hant">投一票，看大家怎麼說</span><span lang="en">Vote and see results</span></button>
   </div>
   <a class="cta" href="track.html"><span lang="zh-Hant">看完整追蹤</span><span lang="en">See the full tracker</span> →</a>
-  <p class="note"><span lang="zh-Hant">持續追蹤與討論解決方案。資料更新：2026-12-13</span><span lang="en">Tracking it, talking solutions. Updated 2026-12-13</span></p>
+  <p class="note"><span lang="zh-Hant">持續追蹤與討論解決方案。資料更新：2026-12-14</span><span lang="en">Tracking it, talking solutions. Updated 2026-12-14</span></p>
 </section>
 
 <style>
@@ -138,7 +138,7 @@ button{cursor:pointer}
 const C={go:'#f0d49a',rev:'#9a7bd8',late:'#e5484d'};
 const B={go:['推進中','Moving'],rev:['審查中','In review'],late:['落後','Delayed']};
 const P=[
- {c:0,s:'go',ll:[120.75,21.96],zh:'核三重啟',en:'Maanshan restart',big:'2028',u:['最快','earliest'],d:['再運轉計畫 9/24 已核定；自主安檢 18 個月至 2 年，再送核安會。','Restart plan approved 24 Sep; self-check 18 months–2 years, then back to the regulator.']},
+ {c:0,s:'go',ll:[120.75,21.96],zh:'核三重啟',en:'Maanshan restart',big:'2028',u:['最快','earliest'],d:['再運轉計畫 9/24 已核定；自主安檢 18 個月至 2 年，台電預估 2027 年第 2 季交執行報告。','Restart plan approved 24 Sep; self-check 18 months–2 years; execution report expected Q2 2027.']},
  {c:1,s:'go',ll:[121.66,25.2],zh:'核二',en:'Kuosheng',big:'2027',u:['年中開始安檢','inspection mid-year'],d:['乾貯等執照；經長說再運轉計畫年底前送核安會。','Dry storage awaits its licence; restart plan due to the regulator by year-end.']},
  {c:3,s:'go',ll:[121.3,24.99],zh:'AI 資料中心',en:'AI data centres',big:'1,441',u:['MW 已核准','MW approved'],d:['資料中心擠在北部，壓力落在區域電網。','Data centres crowd the north; regional grids feel it.']},
  {c:2,s:'late',ll:[120.32,24.1],zh:'再生能源 20%',en:'Renewables 20%',big:'13.1%',u:['2025 實績，目標 20%','2025 actual, goal 20%'],d:['20% 原訂 2025，延到 2026-11 後再延，新期限未定。','20% was due 2025, moved to Nov 2026, now delayed again with no new date.']},
@@ -171,7 +171,7 @@ const T2=(zh,en)=>L==='zh'?zh:en;
 async function load(){if(!API)return;try{const r=await(await fetch(API)).json();if(r.ok){SUM=r.data;draw()}}catch(e){}}
 async function send(p){if(!API)return{ok:false,error:'offline'};try{const r=await fetch(API,{method:'POST',body:JSON.stringify({...p,vid:VID}),headers:{'Content-Type':'text/plain;charset=utf-8'}});return await r.json()}catch(e){return{ok:false,error:'net'}}}
 const VO=[['too','太貴了','Too expensive'],['fair','還算合理','About right'],['cheap','其實偏便宜','Actually cheap']];
-function bars(mine){const v=SUM.votes,t=(v.too+v.fair+v.cheap)||0;return`<div class="bars">${VO.map(o=>{const p=t?Math.round(v[o[0]]/t*100):0;return`<div class="brow${o[0]===mine?' me':''}"><span>${T2(o[1],o[2])}</span><span class="bt"><i style="width:${p}%"></i></span><span class="num">${p}%</span></div>`}).join('')}</div><p class="fine">${T2('共 '+t+' 票．一台裝置一票．不代表民調','Total '+t+' votes · one per device · not a poll')}</p>`}
+function bars(mine){const v=SUM.votes,t=(v.too+v.fair+v.cheap)||0;return`<div class="bars">${VO.map(o=>{const p=t?Math.round(v[o[0]]/t*100):0;return`<div class="brow${o[0]===mine?' me':''}"><span>${T2(o[1],o[2])}</span><span class="bt"><i style="width:${p}%"></i></span><span class="num">${t?p+'%':'—'}</span></div>`}).join('')}</div><p class="fine">${t?T2('共 '+t+' 票．一台裝置一票．不代表民調','Total '+t+' votes · one per device · not a poll'):T2('票數累積中．一台裝置一票．不代表民調','Votes still coming in · one per device · not a poll')}</p>`}
 function vote(){let mine='';try{mine=localStorage.getItem('pg-voted')||''}catch(e){}
  if(mine){panel(`<h2>${T2('電價太貴嗎？','Is power too expensive?')}</h2>${bars(mine)}<a href="track.html#s2-1-c4">${T2('看電價追蹤 →','Price tracker →')}</a>`);return}
  const el=panel(`<h2>${T2('你覺得電價太貴嗎？','Is your power bill too high?')}</h2><div class="opts">${VO.map(o=>`<button class="opt" data-v="${o[0]}">${T2(o[1],o[2])}</button>`).join('')}</div><p class="fine">${T2('投完馬上看結果。匿名，不收個資。','See results right after. Anonymous.')}</p>`);
