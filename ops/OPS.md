@@ -39,3 +39,4 @@
 - Threads 動作前先看「個人檔案」連結是不是 /@twpowergo；不是就停手，貼文放 queue，請創辦人切換。
 - 同一個瀏覽器批次只碰一個分頁、一個網站；切頻道後等首頁載入，再開 studio.youtube.com 確認頻道，再開上傳頁。
 - 音樂庫清單由上往下輪流選，歌名記在 state.json 的 music_used。
+- Shorts 片尾（創辦人 2026-12-15）：說明欄網址不能點，片尾改「查你那一區？點頭像・首頁有地圖連結」／"Which district? Tap our profile for the map link"。兩個頻道首頁都已確認有網站連結。
