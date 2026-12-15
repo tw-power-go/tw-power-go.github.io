@@ -82,4 +82,5 @@ addEventListener('keydown',e=>{if(e.key==='ArrowRight')go(i+1);if(e.key==='Arrow
 document.querySelectorAll('[data-grp]').forEach(nav=>{const g=nav.dataset.grp,bs=[...nav.querySelectorAll('button')],ps=[...document.querySelectorAll('.one[data-g="'+g+'"]')];bs.forEach((b,j)=>b.onclick=()=>{bs.forEach((x,k)=>x.classList.toggle('on',k===j));ps.forEach((p,k)=>p.classList.toggle('on',k===j))})});
 const m=location.hash.match(/^#p(\d)$/);go(m?m[1]-1:0);
 </script>
+<script>(function(){try{var S='powergo',q=location.search;if(/[?&]nt=1/.test(q))localStorage.setItem('vc-nt','1');if(localStorage.getItem('vc-nt'))return;var d=new Date().toLocaleDateString('sv-SE',{timeZone:'Asia/Taipei'}),k='vc-'+S+'-'+d;if(localStorage.getItem(k))return;localStorage.setItem(k,'1');fetch('https://script.google.com/macros/s/AKfycbwaaGDeiywcLvpfQLHhl3dVi9zabM7cCq-796dW2G9WqoSPL6oQMo26179zSe8xPeps/exec',{method:'POST',mode:'no-cors',keepalive:true,body:JSON.stringify({s:S})});}catch(e){}})();</script>
 </body></html>
