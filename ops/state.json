@@ -150,7 +150,7 @@
    "stuck": [
     {
      "id": "threads",
-     "why": "Chrome 的 Threads 登入 @voicebeastcount，換帳號留給創辦人"
+     "why": "12-15 22:34–22:59 Chrome 的 Threads 是登出狀態，畫面只剩按一下「twpowergo」繼續；登入留給創辦人，看了 6 次未登入，未發文未互動"
     }
    ],
    "next": [
@@ -173,7 +173,7 @@
   "handle": "@twpowergo",
   "followers": 0,
   "posts": 0,
-  "note": "12-15 中午 Chrome 登入的是 @voicebeastcount，換帳號留給創辦人，未發文未互動"
+  "note": "12-15 22:34–22:59 Chrome 的 Threads 是登出狀態，畫面只剩按一下「twpowergo」繼續；登入留給創辦人，看了 6 次未登入，未發文未互動"
  },
  "articles": [
   {
@@ -258,12 +258,31 @@
     "followers": 0,
     "insights": "讀不到（登入的是別的帳號）"
    }
+  },
+  {
+   "d": "2026-12-15",
+   "at": "22:35",
+   "visits_today": 11,
+   "visits_note": "共用計數",
+   "votes": 0,
+   "renew": 0,
+   "leads": {
+    "home": 0,
+    "biz": 0,
+    "vendor": 0
+   },
+   "outages24h": 0,
+   "threads": {
+    "followers": null,
+    "insights": "讀不到（未登入）"
+   },
+   "yt": "22:00 趟未量"
   }
  ],
  "gate": {
   "d": "2026-12-15",
   "passed": false,
-  "web": "3／1,000",
+  "web": "11／1,000",
   "yt_day": "1,380／1,000（12-13 一天）",
   "streak_days": 0,
   "top_video": "1,230／10,000"
@@ -276,7 +295,7 @@
   {
    "k": "threads",
    "d": "2026-12-15",
-   "why": "創辦人說今晚 22:00 會在 Chrome 切到 @twpowergo。22:00 那趟先看帳號；還沒切就每 5 分鐘重看一次、最多 6 次，切好就發 draft；仍沒切才停手回報",
+   "why": "22:00 那趟看了 6 次仍是登出。創辦人在 Chrome 開 threads.com 按一下「twpowergo」登入後，下一趟發 draft（當天另有新題時一天仍只發 1 則）",
    "draft": "賣螺絲到歐洲，碳關稅不是台灣工廠直接繳，是歐盟的進口商繳。\n\n但買家要算碳排，就會回頭跟工廠要資料。環境部估計台灣大約 2,600 家業者會碰到，多是中小企業。\n\n50 公噸的免繳門檻，算的是買家一年總共進口多少，不是你自己出多少。\n\n家裡或公司有做出口的，客戶開始跟你要碳排資料了嗎？\n\n（資料：環境部氣候變遷署，12/15 查）"
   },
   {
@@ -304,7 +323,12 @@
    "https://tw-power-go.github.io/articles/en-cbam-taiwan-sme.html",
    "https://youtube.com/shorts/j5IPEnOFdyI",
    "https://youtube.com/shorts/j8JPLVn-tLQ"
-  ]
+  ],
+  "slot2": {
+   "at": "22:34",
+   "ok": true,
+   "why": "中午已成功不補跑；脆未做：Threads 未登入"
+  }
  },
  "music_used": [
   {
