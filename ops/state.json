@@ -1,147 +1,326 @@
 {
-  "v": 1,
-  "start": "2026-12-13",
-  "goal": "台灣真的有電，撐得起 AI 時代；冷啟動閉環：網站＋民眾參與＋每日 Shorts，先跑起來再持續改善",
-  "items": {
-    "K1": {
-      "s": "doing",
-      "since": "2026-12-13",
-      "t": "每日：查電力新聞與官方公告，有變化就寫進 track.html 卡片時間線（說法改了保留新舊對照）",
-      "n": "12-14 核三卡加 03-02 與 12-07 執行報告時程對照、12-08 行政院長能源配比說法；AI 資料中心卡加宜蘭 80MW；時事列加 3 筆並修正排序"
-    },
-    "K2": {
-      "s": "todo",
-      "since": "2026-12-13",
-      "t": "電價做成第五條追蹤線：歷次審議會決議、台電提報調幅、撥補、虧損",
-      "n": "12-16 審議會結果出來後（12-17 那趟）拆成第五條"
-    },
-    "K3": {
-      "s": "doing",
-      "since": "2026-12-14",
-      "t": "每日一支 Shorts（等 M1 頻道建立）",
-      "n": "12-14 第 2 支已公開 https://youtube.com/shorts/buKLQbtm_e4（16 秒，電價應漲 12.83% 為何沒漲、12/16 決定），背景音樂 Rain Fuse；創辦人說明可自行切回 Power Go 頻道"
-    },
-    "K4": {
-      "s": "doing",
-      "since": "2026-12-13",
-      "t": "每日：讀投票與跳電回報彙總，寫進 log",
-      "n": "12-14 投票 0、跳電回報 0 縣市"
-    },
-    "K5": {
-      "s": "todo",
-      "since": "2026-12-13",
-      "t": "誰在推動：從立法院開放資料用固定關鍵字撈全部立委，只記錄不評分",
-      "n": ""
-    },
-    "K6": {
-      "s": "doing",
-      "since": "2026-12-13",
-      "t": "Search Console 驗證＋提交 sitemap（等 M2）",
-      "n": "12-13 已用 HTML 檔驗證（google66c0077edb078e8f.html，勿刪）並提交 sitemap.xml；剛提交顯示「無法擷取」，下趟到 Search Console 複查"
-    },
-    "M1": {
-      "s": "done",
-      "since": "2026-12-13",
-      "t": "用 bin@flowchaintech.com 建立 YouTube 頻道「台灣電夠嗎？Power Go」",
-      "n": "2026-12-13 頻道已建立；頭像、橫幅、簡介、連結已設定"
-    },
-    "M2": {
-      "s": "done",
-      "since": "2026-12-13",
-      "t": "說一句同意 Claude 幫 tw-power-go.github.io 做 Search Console 驗證",
-      "n": "2026-12-13 創辦人在對話中同意"
-    }
+ "v": 1,
+ "start": "2026-12-13",
+ "goal": "台灣真的有電，撐得起 AI 時代；冷啟動閉環：網站＋民眾參與＋每日 Shorts，先跑起來再持續改善",
+ "items": {
+  "K1": {
+   "s": "doing",
+   "since": "2026-12-13",
+   "t": "每日：查電力新聞與官方公告，有變化就寫進 track.html 卡片時間線（說法改了保留新舊對照）",
+   "n": "12-15 核三（9/24 核定、12/09 安檢時程）、核二年底送件、711 億撥補、ETS 試行平台 12/11、CBAM、離岸風電 5GW 已進追蹤頁"
   },
-  "channel": {
-    "name": "台灣電夠嗎 Power Go",
-    "handle": "@twpowergo",
-    "id": "UCB3PxVAA2WKZjlBJecpi8TQ"
+  "K2": {
+   "s": "doing",
+   "since": "2026-12-13",
+   "t": "電價做成第五條追蹤線：歷次審議會決議、台電提報調幅、撥補、虧損",
+   "n": "電價已是第 3 條線；12-16 下午 2 時審議會結果出來後更新卡片、首頁大數字與跑馬燈"
   },
-  "topics": [
+  "K3": {
+   "s": "doing",
+   "since": "2026-12-14",
+   "t": "每日一支 Shorts（等 M1 頻道建立）",
+   "n": "12-15 中英各一支已公開並加音樂"
+  },
+  "K4": {
+   "s": "doing",
+   "since": "2026-12-13",
+   "t": "每日：讀投票與跳電回報彙總，寫進 log",
+   "n": "12-15 電價票 0、綠電票 0、節能登記 0、跳電 0"
+  },
+  "K5": {
+   "s": "todo",
+   "since": "2026-12-13",
+   "t": "誰在推動：從立法院開放資料用固定關鍵字撈全部立委，只記錄不評分",
+   "n": ""
+  },
+  "K6": {
+   "s": "doing",
+   "since": "2026-12-13",
+   "t": "Search Console 驗證＋提交 sitemap（等 M2）",
+   "n": "12-15 sitemap 仍「無法擷取」，已重新提交；曝光 0、點擊 0（資料到 12-12）"
+  },
+  "M1": {
+   "s": "done",
+   "since": "2026-12-13",
+   "t": "用 bin@flowchaintech.com 建立 YouTube 頻道「台灣電夠嗎？Power Go」",
+   "n": "2026-12-13 頻道已建立；頭像、橫幅、簡介、連結已設定"
+  },
+  "M2": {
+   "s": "done",
+   "since": "2026-12-13",
+   "t": "說一句同意 Claude 幫 tw-power-go.github.io 做 Search Console 驗證",
+   "n": "2026-12-13 創辦人在對話中同意"
+  }
+ },
+ "channel": {
+  "name": "台灣電夠嗎 Power Go",
+  "handle": "@twpowergo",
+  "id": "UCB3PxVAA2WKZjlBJecpi8TQ"
+ },
+ "topics": [
+  {
+   "d": "2026-12-13",
+   "t": "核三最快 2028，卡在哪？（時間線：03-27 送計畫→09-24 核定→自主安檢 18 個月至 2 年→再送審）",
+   "url": "https://youtube.com/shorts/Zd4V0dppPJQ",
+   "page": "track.html#s2-1-c0"
+  },
+  {
+   "d": "2026-12-14",
+   "t": "台灣電價應該漲 12.83%，為什麼沒漲？12/16 審議會決定（09-18 暫不調→11-20 撥補 711 億→12-16 第 3 次審議會）",
+   "url": "https://youtube.com/shorts/buKLQbtm_e4",
+   "page": "track.html#s2-1-c4"
+  },
+  {
+   "d": "2026-12-15",
+   "t": "CBAM 是誰要繳？（中小製造業）",
+   "url": "https://youtube.com/shorts/j5IPEnOFdyI",
+   "page": "track.html#s4-1-c2"
+  }
+ ],
+ "log": [
+  {
+   "d": "2026-12-13",
+   "done": [
+    "官網上線",
+    "投票與跳電回報後端",
+    "YT 頻道建立與門面"
+   ],
+   "stuck": [
     {
-      "d": "2026-12-13",
-      "t": "核三最快 2028，卡在哪？（時間線：03-27 送計畫→09-24 核定→自主安檢 18 個月至 2 年→再送審）",
-      "url": "https://youtube.com/shorts/Zd4V0dppPJQ",
-      "page": "track.html#s2-1-c0"
-    },
-    {
-      "d": "2026-12-14",
-      "t": "台灣電價應該漲 12.83%，為什麼沒漲？12/16 審議會決定（09-18 暫不調→11-20 撥補 711 億→12-16 第 3 次審議會）",
-      "url": "https://youtube.com/shorts/buKLQbtm_e4",
-      "page": "track.html#s2-1-c4"
+     "id": "M2",
+     "why": "等創辦人同意 Search Console"
     }
-  ],
-  "log": [
+   ],
+   "next": [
+    "K1",
+    "K4",
+    "K3"
+   ],
+   "fix": "頻道名稱暫不含全形問號（第一次建立時出錯）",
+   "q": ""
+  },
+  {
+   "d": "2026-12-13",
+   "done": [
+    "K1 追蹤補齊（track 四張卡＋時事 7 筆＋FAQ＋首頁彈卡與大數字 3/1/1）",
+    "K4 投票 0、跳電 0 縣市",
+    "K6 Search Console 驗證＋提交 sitemap",
+    "K3 第 1 支 Shorts 上線"
+   ],
+   "stuck": [],
+   "next": [
+    "K1 追 12-16 電價審議結果",
+    "K3 第一支 Shorts",
+    "K2 電價第五條",
+    "K6 複查 sitemap 狀態"
+   ],
+   "fix": "採用複盤：核三大數字標明是經長說法、安檢後還要再送審；參與數字為 0 時顯示「累積中」而非 0（下次改）；Shorts 音樂選開頭就飽滿的曲子，上線後量 LKFS 確認有聲音",
+   "q": ""
+  },
+  {
+   "d": "2026-12-14",
+   "done": [
+    "K1 核三執行報告時程對照＋行政院長 12-08 說法＋宜蘭 80MW AIDC＋時事 3 筆",
+    "K4 投票 0、跳電 0 縣市",
+    "首頁投票 0 票改顯示「票數累積中」",
+    "K3 第 2 支 Shorts 公開＋Rain Fuse",
+    "投票題改中性（電價該不該調整？）",
+    "OPS.md 加頻道切換規則"
+   ],
+   "stuck": [],
+   "next": [
+    "K1 追 12-16 電價審議結果",
+    "K2 電價第五條",
+    "K3 上傳電價 Shorts（若頻道已切回）",
+    "K6 複查 sitemap"
+   ],
+   "fix": "採用複盤：同一件事兩次時程說法並列時寫明誰說、措辭（最快／預估），不用箭頭暗示延後；上傳前先讀 #entity-name（已照做）。未採用：首頁投票題「電價太貴嗎」措辭是否改中性，交創辦人決定；創辦人：可自行切回 Power Go 頻道，不行就停是指不要重試耗流量；上傳視窗不送 Esc",
+   "q": ""
+  },
+  {
+   "d": "2026-12-15",
+   "done": [
+    "CBAM 中英文章",
+    "中英 Shorts＋音樂",
+    "造訪計數加到全部頁面",
+    "追蹤頁補核三核定、核二、撥補、ETS、CBAM、離岸風電 5GW",
+    "公開頁拿掉版本字樣",
+    "sitemap 重送"
+   ],
+   "stuck": [
     {
-      "d": "2026-12-13",
-      "done": [
-        "官網上線",
-        "投票與跳電回報後端",
-        "YT 頻道建立與門面"
-      ],
-      "stuck": [
-        {
-          "id": "M2",
-          "why": "等創辦人同意 Search Console"
-        }
-      ],
-      "next": [
-        "K1",
-        "K4",
-        "K3"
-      ],
-      "fix": "頻道名稱暫不含全形問號（第一次建立時出錯）",
-      "q": ""
-    },
-    {
-      "d": "2026-12-13",
-      "done": [
-        "K1 追蹤補齊（track 四張卡＋時事 7 筆＋FAQ＋首頁彈卡與大數字 3/1/1）",
-        "K4 投票 0、跳電 0 縣市",
-        "K6 Search Console 驗證＋提交 sitemap",
-        "K3 第 1 支 Shorts 上線"
-      ],
-      "stuck": [],
-      "next": [
-        "K1 追 12-16 電價審議結果",
-        "K3 第一支 Shorts",
-        "K2 電價第五條",
-        "K6 複查 sitemap 狀態"
-      ],
-      "fix": "採用複盤：核三大數字標明是經長說法、安檢後還要再送審；參與數字為 0 時顯示「累積中」而非 0（下次改）；Shorts 音樂選開頭就飽滿的曲子，上線後量 LKFS 確認有聲音",
-      "q": ""
-    },
-    {
-      "d": "2026-12-14",
-      "done": [
-        "K1 核三執行報告時程對照＋行政院長 12-08 說法＋宜蘭 80MW AIDC＋時事 3 筆",
-        "K4 投票 0、跳電 0 縣市",
-        "首頁投票 0 票改顯示「票數累積中」",
-        "K3 第 2 支 Shorts 公開＋Rain Fuse",
-        "投票題改中性（電價該不該調整？）",
-        "OPS.md 加頻道切換規則"
-      ],
-      "stuck": [],
-      "next": [
-        "K1 追 12-16 電價審議結果",
-        "K2 電價第五條",
-        "K3 上傳電價 Shorts（若頻道已切回）",
-        "K6 複查 sitemap"
-      ],
-      "fix": "採用複盤：同一件事兩次時程說法並列時寫明誰說、措辭（最快／預估），不用箭頭暗示延後；上傳前先讀 #entity-name（已照做）。未採用：首頁投票題「電價太貴嗎」措辭是否改中性，交創辦人決定；創辦人：可自行切回 Power Go 頻道，不行就停是指不要重試耗流量；上傳視窗不送 Esc",
-      "q": ""
+     "id": "threads",
+     "why": "Chrome 的 Threads 登入 @voicebeastcount，換帳號留給創辦人"
     }
-  ],
-  "mus": [
-    {
-      "d": "2026-12-13",
-      "v": "Zd4V0dppPJQ",
-      "m": "Rain Fuse（原 Outer Space 太小聲已換）"
-    },
-    {
-      "d": "2026-12-14",
-      "v": "buKLQbtm_e4",
-      "m": "Rain Fuse"
-    }
+   ],
+   "next": [
+    "12-16 電價審議會結果",
+    "發 Threads 待發貼文",
+    "複查 sitemap",
+    "新片續看率和 37% 比較"
+   ],
+   "fix": "改一件事：影片前 3 秒改成第 0 秒問句、1.4 秒換畫面、約 2 秒蓋章給答案；改前續看率 37%、放棄 63%（12-13／12-14 兩支）。採用旁觀意見：影片用「碳關稅」不用「碳費」以免混淆；「你拿得出來嗎」改成「先備好電費單、產量」。文章產生器重跑曾把切換程式弄丟，上線前已抓到修好。2,600 是業者（含貿易商）不是工廠，標題已改準。",
+   "q": ""
+  }
+ ],
+ "channel_en": {
+  "name": "Power Go Taiwan",
+  "handle": "@powergotaiwan",
+  "id": "UCARTGWDiptyZlRnCms8ASKw"
+ },
+ "threads": {
+  "handle": "@twpowergo",
+  "followers": 0,
+  "posts": 0,
+  "note": "12-15 中午 Chrome 登入的是 @voicebeastcount，換帳號留給創辦人，未發文未互動"
+ },
+ "articles": [
+  {
+   "d": "2026-12-15",
+   "zh": "https://tw-power-go.github.io/articles/low-use-homes-taiwan.html",
+   "en": "https://tw-power-go.github.io/articles/en-low-use-homes-taiwan.html",
+   "t": "空屋"
+  },
+  {
+   "d": "2026-12-15",
+   "zh": "https://tw-power-go.github.io/articles/carbon-fee-first-year.html",
+   "en": "https://tw-power-go.github.io/articles/en-taiwan-carbon-fee.html",
+   "t": "碳費"
+  },
+  {
+   "d": "2026-12-15",
+   "zh": "https://tw-power-go.github.io/articles/cbam-taiwan-sme.html",
+   "en": "https://tw-power-go.github.io/articles/en-cbam-taiwan-sme.html",
+   "t": "CBAM"
+  }
+ ],
+ "shorts": [
+  {
+   "d": "2026-12-13",
+   "id": "Zd4V0dppPJQ",
+   "views": 1154
+  },
+  {
+   "d": "2026-12-14",
+   "id": "buKLQbtm_e4",
+   "views": 1212
+  },
+  {
+   "d": "2026-12-15",
+   "id": "j5IPEnOFdyI",
+   "views": 0
+  }
+ ],
+ "shorts_en": [
+  {
+   "d": "2026-12-15",
+   "id": "j8JPLVn-tLQ",
+   "views": 0
+  }
+ ],
+ "metrics": [
+  {
+   "d": "2026-12-15",
+   "at": "12:10",
+   "visits_today": 3,
+   "visits_note": "共用計數只有 12-15 一天；文章頁今天才加上計數",
+   "yt": {
+    "subs": 1,
+    "views_48h": 2400,
+    "views_2026-12-13": 1380,
+    "top": 1230,
+    "stay_rate": "37%",
+    "swipe_away": "63%",
+    "src_shorts_feed": "98.7%",
+    "from_threads": "讀不到（資料不足）",
+    "asof": "12-13 日資料＋48 小時即時"
+   },
+   "yt_en": {
+    "subs": 0,
+    "views": 0
+   },
+   "gsc": {
+    "impr": 0,
+    "clicks": 0,
+    "asof": "2026-12-12",
+    "sitemap": "無法擷取，已重送"
+   },
+   "votes": 0,
+   "renew": 0,
+   "leads": {
+    "home": 0,
+    "biz": 0,
+    "vendor": 0
+   },
+   "outages24h": 0,
+   "threads": {
+    "followers": 0,
+    "insights": "讀不到（登入的是別的帳號）"
+   }
+  }
+ ],
+ "gate": {
+  "d": "2026-12-15",
+  "passed": false,
+  "web": "3／1,000",
+  "yt_day": "1,380／1,000（12-13 一天）",
+  "streak_days": 0,
+  "top_video": "1,230／10,000"
+ },
+ "money_step": {
+  "n": 0,
+  "t": "過流量門檻前不提收款；節能登記 0／20、廠商 0／5、綠電投票 0／200（期限 2027-01-14）"
+ },
+ "queue": [
+  {
+   "k": "threads",
+   "d": "2026-12-15",
+   "why": "Chrome 的 Threads 不是 @twpowergo",
+   "draft": "賣螺絲到歐洲，碳關稅不是台灣工廠直接繳，是歐盟的進口商繳。\n\n但買家要算碳排，就會回頭跟工廠要資料。環境部估計台灣大約 2,600 家業者會碰到，多是中小企業。\n\n50 公噸的免繳門檻，算的是買家一年總共進口多少，不是你自己出多少。\n\n家裡或公司有做出口的，客戶開始跟你要碳排資料了嗎？\n\n（資料：環境部氣候變遷署，12/15 查）"
+  },
+  {
+   "k": "電價審議會",
+   "d": "2026-12-16",
+   "why": "結果下午才出來，晚上那趟或隔天更新"
+  },
+  {
+   "k": "重讀 sitemap 狀態",
+   "d": "2026-12-16"
+  }
+ ],
+ "run": {
+  "d": "2026-12-15",
+  "slot": "12:00",
+  "ok": true,
+  "why": "中英文章各 1、中英 Shorts 各 1 已公開並加音樂；脆未做（不算在成功標準）",
+  "urls": [
+   "https://tw-power-go.github.io/articles/cbam-taiwan-sme.html",
+   "https://tw-power-go.github.io/articles/en-cbam-taiwan-sme.html",
+   "https://youtube.com/shorts/j5IPEnOFdyI",
+   "https://youtube.com/shorts/j8JPLVn-tLQ"
   ]
+ },
+ "music_used": [
+  {
+   "d": "2026-12-13",
+   "v": "Zd4V0dppPJQ",
+   "m": "Rain Fuse"
+  },
+  {
+   "d": "2026-12-14",
+   "v": "buKLQbtm_e4",
+   "m": "Rain Fuse"
+  },
+  {
+   "d": "2026-12-15",
+   "v": "j5IPEnOFdyI",
+   "m": "Spring In My Step"
+  },
+  {
+   "d": "2026-12-15",
+   "v": "j8JPLVn-tLQ",
+   "m": "Statement"
+  }
+ ],
+ "music_missing": 0
 }
