@@ -1,0 +1,3 @@
+# 用法：v.html r.js mk.sh 放 /home/claude/work，brand 兩張黃色頭像複製成 az.jpg（中）ae.jpg（英），在該資料夾開 python3 -m http.server 8124，再跑 bash mk.sh，輸出 /home/claude/powergo_1216_<zhA|zhB|enA|enB>.mp4
+cd /home/claude/work; node r.js
+for v in zhA zhB enA enB; do ffmpeg -loglevel error -y -framerate 30 -i f_$v/%05d.jpg -f lavfi -t 15.5 -i "aevalsrc='0.22*sin(2*PI*(300+900*(t-1.1))*(t-1.1))*exp(-6*(t-1.1))*gt(t,1.1)*lt(t,2)+0.2*sin(2*PI*880*t)*exp(-30*(t-3.9))*gt(t,3.9)*lt(t,4.3)+0.2*sin(2*PI*660*t)*exp(-30*(t-7.2))*gt(t,7.2)*lt(t,7.6)+0.2*sin(2*PI*990*t)*exp(-25*(t-13.8))*gt(t,13.8)*lt(t,14.3)':s=44100" -c:v libx264 -pix_fmt yuv420p -crf 24 -preset medium -c:a aac -b:a 96k -shortest -movflags +faststart /home/claude/powergo_1216_$v.mp4; done; echo done > mkdone
