@@ -7,19 +7,19 @@
    "s": "doing",
    "since": "2026-12-13",
    "t": "每日：查電力新聞與官方公告，有變化就寫進 track.html 卡片時間線（說法改了保留新舊對照）",
-   "n": "12-15 核三（9/24 核定、12/09 安檢時程）、核二年底送件、711 億撥補、ETS 試行平台 12/11、CBAM、離岸風電 5GW 已進追蹤頁"
+   "n": "12-16 補主決議 500 度門檻與經濟部長上午說法；審議會結果待晚上"
   },
   "K2": {
    "s": "doing",
    "since": "2026-12-13",
    "t": "電價做成第五條追蹤線：歷次審議會決議、台電提報調幅、撥補、虧損",
-   "n": "電價已是第 3 條線；12-16 下午 2 時審議會結果出來後更新卡片、首頁大數字與跑馬燈"
+   "n": "12-16 下午 2 時審議會，12:35 查無結果；晚上更新卡片、首頁大數字、兩篇文章第一段"
   },
   "K3": {
    "s": "doing",
    "since": "2026-12-14",
    "t": "每日一支 Shorts（等 M1 頻道建立）",
-   "n": "12-15 中英各一支已公開並加音樂"
+   "n": "12-16 中英 A 片已公開加音樂；B 片被每日上傳上限擋住"
   },
   "K4": {
    "s": "doing",
@@ -37,7 +37,7 @@
    "s": "doing",
    "since": "2026-12-13",
    "t": "Search Console 驗證＋提交 sitemap（等 M2）",
-   "n": "12-15 sitemap 仍「無法擷取」，已重新提交；曝光 0、點擊 0（資料到 12-12）"
+   "n": "12-16 首次 1 曝光 1 點擊（首頁）；sitemap 仍無法擷取"
   },
   "M1": {
    "s": "done",
@@ -75,6 +75,12 @@
    "t": "CBAM 是誰要繳？（中小製造業）",
    "url": "https://youtube.com/shorts/j5IPEnOFdyI",
    "page": "track.html#s4-1-c2"
+  },
+  {
+   "d": "2026-12-16",
+   "t": "電費會漲嗎？每月 500 度這條線（主決議要求凍漲到 2028-01-31）",
+   "url": "https://youtube.com/shorts/l__58D4UZvA",
+   "page": "articles/electricity-bill-500-kwh.html"
   }
  ],
  "log": [
@@ -162,6 +168,31 @@
    ],
    "fix": "改一件事：影片前 3 秒改成第 0 秒問句、1.4 秒換畫面、約 2 秒蓋章給答案；改前續看率 37%、放棄 63%（12-13／12-14 兩支）。採用旁觀意見：影片用「碳關稅」不用「碳費」以免混淆；「你拿得出來嗎」改成「先備好電費單、產量」。文章產生器重跑曾把切換程式弄丟，上線前已抓到修好。2,600 是業者（含貿易商）不是工廠，標題已改準。 創辦人 12-15 定：片尾不寫「連結在說明欄」（Shorts 說明欄網址不能點），改成指向頻道首頁的連結；改前網站造訪 12-15 中午 3 人。更正：中午回報說驗證後 Shorts 說明欄網址就能點，是錯的。",
    "q": ""
+  },
+  {
+   "d": "2026-12-16",
+   "done": [
+    "電價 500 度中英文章",
+    "中英 A 片＋音樂（響度 -10.7／-17.2，原片 -28.4）",
+    "追蹤頁補主決議與經濟部長說法"
+   ],
+   "stuck": [
+    {
+     "id": "yt-limit",
+     "why": "每日上傳上限，兩個頻道各試 1 次都被擋；一次性驗證留給創辦人"
+    },
+    {
+     "id": "threads",
+     "why": "仍未登入"
+    }
+   ],
+   "next": [
+    "審議會結果",
+    "B 片",
+    "讀 2 則留言"
+   ],
+   "fix": "前三名：電價 1,259、核三 1,196、CBAM 229（看完比例 74%），所以今天回到電價。改一件事：影片開頭改成「你家」的切身問句；改前 CBAM 24 小時 229。採用旁觀意見：文章加「工廠用電也在範圍嗎」和電費算式。切頻道順序：channel_switcher 點頻道 → 開 studio 頻道網址（會顯示糟糕）→ 開 studio.youtube.com 首頁 → 再開要的頁；中午多個項目同時切頻道會互相搶。",
+   "q": ""
   }
  ],
  "channel_en": {
@@ -173,7 +204,7 @@
   "handle": "@twpowergo",
   "followers": 0,
   "posts": 0,
-  "note": "12-15 22:34–22:59 Chrome 的 Threads 是登出狀態，畫面只剩按一下「twpowergo」繼續；登入留給創辦人，看了 6 次未登入，未發文未互動"
+  "note": "12-16 12:06 Chrome 的 Threads 仍是登出，未發文未互動"
  },
  "articles": [
   {
@@ -193,30 +224,70 @@
    "zh": "https://tw-power-go.github.io/articles/cbam-taiwan-sme.html",
    "en": "https://tw-power-go.github.io/articles/en-cbam-taiwan-sme.html",
    "t": "CBAM"
+  },
+  {
+   "d": "2026-12-16",
+   "zh": "https://tw-power-go.github.io/articles/electricity-bill-500-kwh.html",
+   "en": "https://tw-power-go.github.io/articles/en-electricity-bill-500-kwh.html",
+   "t": "電價 500 度"
   }
  ],
  "shorts": [
   {
    "d": "2026-12-13",
    "id": "Zd4V0dppPJQ",
-   "views": 1154
+   "views": 1196,
+   "views_asof": "2026-12-16 12:08",
+   "ch": "zh",
+   "topic": "核三"
   },
   {
    "d": "2026-12-14",
    "id": "buKLQbtm_e4",
-   "views": 1212
+   "views": 1259,
+   "views_asof": "2026-12-16 12:08",
+   "ch": "zh",
+   "topic": "電價"
   },
   {
    "d": "2026-12-15",
    "id": "j5IPEnOFdyI",
-   "views": 0
+   "views": 229,
+   "views_asof": "2026-12-16 12:08",
+   "ch": "zh",
+   "topic": "CBAM",
+   "views_24h": 229
+  },
+  {
+   "d": "2026-12-16",
+   "id": "l__58D4UZvA",
+   "ch": "zh",
+   "topic": "電價 500 度",
+   "style": "A",
+   "style_note": "問句開頭＋指針表與階梯圖",
+   "views_24h": null,
+   "views_7d": null
   }
  ],
  "shorts_en": [
   {
    "d": "2026-12-15",
    "id": "j8JPLVn-tLQ",
-   "views": 0
+   "views": 95,
+   "views_asof": "2026-12-16 12:08",
+   "ch": "en",
+   "topic": "CBAM",
+   "views_24h": 95
+  },
+  {
+   "d": "2026-12-16",
+   "id": "LlS0TgzLvWo",
+   "ch": "en",
+   "topic": "電價 500 度",
+   "style": "A",
+   "style_note": "問句開頭＋指針表與階梯圖",
+   "views_24h": null,
+   "views_7d": null
   }
  ],
  "metrics": [
@@ -277,15 +348,55 @@
     "insights": "讀不到（未登入）"
    },
    "yt": "22:00 趟未量"
+  },
+  {
+   "d": "2026-12-16",
+   "at": "12:10",
+   "visits_today": 1,
+   "visits_2026-12-15": 11,
+   "yt": {
+    "subs": 1,
+    "views_total": 2684,
+    "views_48h": 2034,
+    "views_28d": 2526,
+    "top": 1275,
+    "cbam_avg_watched": "74%",
+    "from_threads": "讀不到（資料不足）",
+    "asof": "28 天資料到 12-14；單片為 12-16 12:08"
+   },
+   "yt_en": {
+    "subs": 1,
+    "views_total": 95
+   },
+   "gsc": {
+    "impr": 1,
+    "clicks": 1,
+    "pos": 2,
+    "page": "首頁",
+    "asof": "2026-12-14",
+    "sitemap": "仍無法擷取（12-15 讀取）；網址本身 200 正常"
+   },
+   "votes": 0,
+   "renew": 0,
+   "leads": {
+    "home": 0,
+    "biz": 0,
+    "vendor": 0
+   },
+   "outages24h": 0,
+   "threads": {
+    "followers": null,
+    "insights": "讀不到（未登入）"
+   }
   }
  ],
  "gate": {
-  "d": "2026-12-15",
+  "d": "2026-12-16",
   "passed": false,
-  "web": "11／1,000",
-  "yt_day": "1,380／1,000（12-13 一天）",
+  "web": "11／1,000（12-15 全天）",
+  "yt_day": "讀不到單日（48 小時 2,034）",
   "streak_days": 0,
-  "top_video": "1,230／10,000"
+  "top_video": "1,275／10,000"
  },
  "money_step": {
   "n": 0,
@@ -293,42 +404,61 @@
  },
  "queue": [
   {
+   "k": "B 片上傳",
+   "d": "2026-12-16",
+   "why": "12-16 12:25 英文、12:31 中文上傳都出現「已達每日上傳數量上限」，影片沒有建立。22:00 先各試 1 次，不行就等隔天；不要繞過上限",
+   "how": "原始碼在 ops/video，照 mk.sh 第一行重做 zhB、enB",
+   "zh": {
+    "title": "拿出電費單，找 1,000 度這個數字",
+    "style": "B",
+    "style_note": "數字開頭＋電費單實景感"
+   },
+   "en": {
+    "title": "Home in Taiwan? Find 1,000 kWh on your power bill",
+    "style": "B",
+    "style_note": "數字開頭＋電費單實景感"
+   },
+   "music": "音樂庫清單 Jazz In Paris 往下選，開頭要飽滿"
+  },
+  {
+   "k": "電價審議會結果",
+   "d": "2026-12-16",
+   "why": "晚上查結果，更新 track.html 兩張電價卡、時事、首頁大數字與跑馬燈、兩篇 500 度文章的「下午開會」字句"
+  },
+  {
+   "k": "讀 YT 留言",
+   "d": "2026-12-16",
+   "why": "buKLQbtm_e4 有 2 則留言沒讀到：公開頁開了嚴格篩選，Studio 當時被別的項目切走頻道"
+  },
+  {
+   "k": "sitemap",
+   "d": "2026-12-17",
+   "why": "仍無法擷取"
+  },
+  {
    "k": "threads",
    "d": "2026-12-15",
    "why": "22:00 那趟看了 6 次仍是登出。創辦人在 Chrome 開 threads.com 按一下「twpowergo」登入後，下一趟發 draft（當天另有新題時一天仍只發 1 則）",
-   "draft": "賣螺絲到歐洲，碳關稅不是台灣工廠直接繳，是歐盟的進口商繳。\n\n但買家要算碳排，就會回頭跟工廠要資料。環境部估計台灣大約 2,600 家業者會碰到，多是中小企業。\n\n50 公噸的免繳門檻，算的是買家一年總共進口多少，不是你自己出多少。\n\n家裡或公司有做出口的，客戶開始跟你要碳排資料了嗎？\n\n（資料：環境部氣候變遷署，12/15 查）"
-  },
-  {
-   "k": "電價審議會",
-   "d": "2026-12-16",
-   "why": "結果下午才出來，晚上那趟或隔天更新"
-  },
-  {
-   "k": "重讀 sitemap 狀態",
-   "d": "2026-12-16"
+   "draft": "賣螺絲到歐洲，碳關稅不是台灣工廠直接繳，是歐盟的進口商繳。\n\n但買家要算碳排，就會回頭跟工廠要資料。環境部估計台灣大約 2,600 家業者會碰到，多是中小企業。\n\n50 公噸的免繳門檻，算的是買家一年總共進口多少，不是你自己出多少。\n\n家裡或公司有做出口的，客戶開始跟你要碳排資料了嗎？\n\n（資料：環境部氣候變遷署，12/15 查）",
+   "draft_1216": "你家這個月用幾度電？\n\n電費單多半兩個月一期，上面寫 1,000 度，等於每月 500 度。\n\n立法院要求每月 500 度以下的住宅電價凍漲到 2028 年 1 月底。這是要求，最後由電價審議會決定。\n\n翻一下最近那張電費單，你家是幾度？\n\n（資料：工商時報 11/20）"
   },
   {
    "k": "YouTube 手機驗證",
    "d": "2026-12-21",
-   "why": "創辦人下週回台灣才能收簡訊。12-21 之前不要催、不列進卡在創辦人的事；之後提醒一次：Studio 設定 → 頻道 → 功能使用資格 → 中階功能。證件那項已打勾，只差手機。英文頻道也要看"
+   "why": "創辦人下週回台灣才能收簡訊。12-21 之前不要催、不列進卡在創辦人的事；之後提醒一次：Studio 設定 → 頻道 → 功能使用資格 → 中階功能。證件那項已打勾，只差手機。英文頻道也要看。12-16 起這件事會擋住每天 2 支：上傳撞到每日上限，畫面寫一次性驗證後可多傳，或等 24 小時"
   }
  ],
  "run": {
-  "d": "2026-12-15",
+  "d": "2026-12-16",
   "slot": "12:00",
-  "ok": true,
-  "why": "中英文章各 1、中英 Shorts 各 1 已公開並加音樂；脆未做（不算在成功標準）",
+  "ok": false,
+  "why": "缺中文 B、英文 B 各 1 支 Shorts：YouTube 每日上傳數量上限。文章 2 篇、A 片 2 支（都加音樂）已完成",
   "urls": [
-   "https://tw-power-go.github.io/articles/cbam-taiwan-sme.html",
-   "https://tw-power-go.github.io/articles/en-cbam-taiwan-sme.html",
-   "https://youtube.com/shorts/j5IPEnOFdyI",
-   "https://youtube.com/shorts/j8JPLVn-tLQ"
-  ],
-  "slot2": {
-   "at": "22:34",
-   "ok": true,
-   "why": "中午已成功不補跑；脆未做：Threads 未登入"
-  }
+   "https://tw-power-go.github.io/articles/electricity-bill-500-kwh.html",
+   "https://tw-power-go.github.io/articles/en-electricity-bill-500-kwh.html",
+   "https://youtube.com/shorts/l__58D4UZvA",
+   "https://youtube.com/shorts/LlS0TgzLvWo"
+  ]
  },
  "music_used": [
   {
@@ -350,7 +480,120 @@
    "d": "2026-12-15",
    "v": "j8JPLVn-tLQ",
    "m": "Statement"
+  },
+  {
+   "d": "2026-12-16",
+   "v": "l__58D4UZvA",
+   "m": "Jazz In Paris"
+  },
+  {
+   "d": "2026-12-16",
+   "v": "LlS0TgzLvWo",
+   "m": "If I Had a Chicken"
   }
  ],
- "music_missing": 0
+ "music_missing": 0,
+ "seo_list": [
+  {
+   "title": "台灣有多少空屋？",
+   "url": "https://tw-power-go.github.io/articles/low-use-homes-taiwan.html",
+   "d": "2026-12-15",
+   "impr": 0,
+   "clicks": 0,
+   "pos": null,
+   "tag": "⚪",
+   "read": "2026-12-16",
+   "gsc_to": "2026-12-14",
+   "note": "Search Console 資料只到文章發布前"
+  },
+  {
+   "title": "How many homes in Taiwan sit empty?",
+   "url": "https://tw-power-go.github.io/articles/en-low-use-homes-taiwan.html",
+   "d": "2026-12-15",
+   "impr": 0,
+   "clicks": 0,
+   "pos": null,
+   "tag": "⚪",
+   "read": "2026-12-16",
+   "gsc_to": "2026-12-14",
+   "note": "Search Console 資料只到文章發布前"
+  },
+  {
+   "title": "台灣第一年碳費收多少？",
+   "url": "https://tw-power-go.github.io/articles/carbon-fee-first-year.html",
+   "d": "2026-12-15",
+   "impr": 0,
+   "clicks": 0,
+   "pos": null,
+   "tag": "⚪",
+   "read": "2026-12-16",
+   "gsc_to": "2026-12-14",
+   "note": "Search Console 資料只到文章發布前"
+  },
+  {
+   "title": "Taiwan's first carbon fee",
+   "url": "https://tw-power-go.github.io/articles/en-taiwan-carbon-fee.html",
+   "d": "2026-12-15",
+   "impr": 0,
+   "clicks": 0,
+   "pos": null,
+   "tag": "⚪",
+   "read": "2026-12-16",
+   "gsc_to": "2026-12-14",
+   "note": "Search Console 資料只到文章發布前"
+  },
+  {
+   "title": "CBAM 是誰要繳？",
+   "url": "https://tw-power-go.github.io/articles/cbam-taiwan-sme.html",
+   "d": "2026-12-15",
+   "impr": 0,
+   "clicks": 0,
+   "pos": null,
+   "tag": "⚪",
+   "read": "2026-12-16",
+   "gsc_to": "2026-12-14",
+   "note": "Search Console 資料只到文章發布前"
+  },
+  {
+   "title": "Who pays CBAM?",
+   "url": "https://tw-power-go.github.io/articles/en-cbam-taiwan-sme.html",
+   "d": "2026-12-15",
+   "impr": 0,
+   "clicks": 0,
+   "pos": null,
+   "tag": "⚪",
+   "read": "2026-12-16",
+   "gsc_to": "2026-12-14",
+   "note": "Search Console 資料只到文章發布前"
+  },
+  {
+   "title": "電費會漲嗎？先看你家每月有沒有超過 500 度",
+   "url": "https://tw-power-go.github.io/articles/electricity-bill-500-kwh.html",
+   "d": "2026-12-16",
+   "impr": 0,
+   "clicks": 0,
+   "pos": null,
+   "tag": "⚪",
+   "read": "2026-12-16",
+   "gsc_to": "2026-12-14",
+   "note": "Search Console 資料只到文章發布前"
+  },
+  {
+   "title": "Will Taiwan's power bills go up?",
+   "url": "https://tw-power-go.github.io/articles/en-electricity-bill-500-kwh.html",
+   "d": "2026-12-16",
+   "impr": 0,
+   "clicks": 0,
+   "pos": null,
+   "tag": "⚪",
+   "read": "2026-12-16",
+   "gsc_to": "2026-12-14",
+   "note": "Search Console 資料只到文章發布前"
+  }
+ ],
+ "subs": {
+  "d": "2026-12-16",
+  "zh": 1,
+  "en": 1
+ }
 }
