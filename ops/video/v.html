@@ -7,7 +7,7 @@
 .cap{top:1010px;font-size:60px}
 .box{position:absolute;background:#fff;border:9px solid #111;border-radius:26px;box-shadow:10px 11px 0 #7b3ff2}
 .tag{position:absolute;background:#ff2d3d;color:#fff;border:7px solid #111;border-radius:16px;padding:6px 22px;font-size:40px;white-space:nowrap}
-.src{position:absolute;bottom:70px;left:30px;right:30px;text-align:center;font-size:21px;font-weight:700;color:#3a2a00}
+.src{position:absolute;bottom:56px;left:30px;right:30px;text-align:center;font-size:20px;font-weight:700;color:#3a2a00}
 .bar{position:absolute;bottom:0;background:#111;border-radius:14px 14px 0 0}
 .bl{position:absolute;width:100%;text-align:center}
 .row{position:absolute;left:40px;right:40px;display:flex;justify-content:space-between;align-items:center;font-size:36px;border-bottom:4px dashed #999;height:84px}
@@ -16,12 +16,12 @@ const q=new URLSearchParams(location.search),L=q.get('l')||'zh',K=q.get('k')||'A
 pop=(t,a)=>{const x=cl((t-a)/.28);return x<=0?0:1+Math.sin(x*Math.PI)*.12-(1-ez(x))};
 const X=zh?{
  capA:[[1.4,'看<i>一個數字</i>'],[2.5,'每月 <i>500 度</i>'],[3.9,'低於它：立法院<br>要求<i>凍漲</i>'],[5.6,'到 <i>2028 年 1 月底</i>'],[7.2,'用越多<br><i>每度越貴</i>'],[9.2,'這是要求<br><u>不是保證</u>'],[10.8,'拍板的是<br><i>電價審議會</i>']],
- capB:[[1.4,'帳單多半<br><i>兩個月</i>一期'],[3.0,'除以 2<br>＝每月 <i>500 度</i>'],[4.7,'10–5 月電費<br>約 <i>1,220 元</i>／月'],[6.6,'低於它：立法院<br>要求<i>凍漲</i>'],[8.2,'到 <i>2028 年 1 月底</i>'],[9.7,'超過的部分<br><u>看審議會</u>決定']],
- hA:'你家電費<br>會漲嗎<u>？</u>',hB:'拿出電費單<br>找這個數字',ask:'你家一個月幾度？',end:'查你那一區？<br><i>點頭像</i>',end2:'首頁有地圖連結',tier:'10–5 月住宅每度（元）',un:'度',ch:'台灣電夠嗎 Power Go',src:'來源：工商時報 2026-11-20、台電電價表（查閱 2026-12-16）',
+ capB:[[1.4,'帳單多半<br><i>兩個月</i>一期'],[3.0,'除以 2<br>＝每月 <i>500 度</i>'],[4.7,'10–5 月電費<br>約 <i>1,220 元</i>／月'],[6.6,'低於它：立法院<br>要求<i>凍漲</i>'],[8.2,'到 <i>2028 年 1 月底</i>'],[9.7,'12/16 審議會：<br>這次電價<i>不調</i>']],
+ hA:'你家電費<br>會漲嗎<u>？</u>',hB:'拿出電費單<br>找這個數字',ask:'你家一個月幾度？',end:'查你那一區？<br><i>點頭像</i>',end2:'首頁有地圖連結',tier:'10–5 月住宅每度（元）',un:'度',ch:'台灣電夠嗎 Power Go',src:'來源：工商時報 11-20、中央社 12-16、台電（12-17 查閱）',
  bill:'電費單（示意）',r1:'計費期間',v1:'2 個月',r2:'用電度數',v2:'1,000 度',r3:'每月用電',v3:'500 度',r4:'每月電費約',v4:'1,220 元',line:'500 度線',big:'1,000<br>度',low:'要求凍漲',hi:'不在要求範圍'}
 :{capA:[[1.4,'Check <i>one number</i>'],[2.5,'<i>500 kWh</i><br>a month'],[3.9,'Under it: lawmakers<br>ask for a <i>freeze</i>'],[5.6,'until the end of<br><i>January 2028</i>'],[7.2,'Use more, pay<br><i>more per unit</i>'],[9.2,'It is a request<br><u>not a promise</u>'],[10.8,'A <i>review board</i><br>decides']],
- capB:[[1.4,'Most bills cover<br><i>two months</i>'],[3.0,'Divide by 2:<br><i>500 kWh</i> a month'],[4.7,'Costs about<br><i>NT$1,220</i> a month'],[6.6,'Under it: lawmakers<br>ask for a <i>freeze</i>'],[8.2,'until the end of<br><i>January 2028</i>'],[9.7,'Above it?<br><u>A board</u> decides']],
- hA:'Will Taiwan\'s<br>power bills<br>go up<u>?</u>',hB:'Home in Taiwan?<br>Find this number',ask:'How many kWh do you use?',end:'Which district?<br><i>Tap our profile</i>',end2:'for the map link',tier:'Home price per kWh, Oct–May (NT$)',un:'',ch:'Power Go Taiwan',src:'Sources: Commercial Times 2026-11-20, Taipower rates (accessed 2026-12-16)',
+ capB:[[1.4,'Most bills cover<br><i>two months</i>'],[3.0,'Divide by 2:<br><i>500 kWh</i> a month'],[4.7,'Costs about<br><i>NT$1,220</i> a month'],[6.6,'Under it: lawmakers<br>ask for a <i>freeze</i>'],[8.2,'until the end of<br><i>January 2028</i>'],[9.7,'Dec 16 decision:<br><i>no change</i> for now']],
+ hA:'Will Taiwan\'s<br>power bills<br>go up<u>?</u>',hB:'Home in Taiwan?<br>Find this number',ask:'How many kWh do you use?',end:'Which district?<br><i>Tap our profile</i>',end2:'for the map link',tier:'Home price per kWh, Oct–May (NT$)',un:'',ch:'Power Go Taiwan',src:'Sources: Commercial Times · CNA, Taipower (read Dec 17, 2026)',
  bill:'Power bill (example)',r1:'Period',v1:'2 months',r2:'Energy used',v2:'1,000 kWh',r3:'Per month',v3:'500 kWh',r4:'Cost',v4:'~NT$1,220',line:'500 kWh line',big:'1,000<br>kWh',low:'freeze requested',hi:'not covered'};
 const tiers=[['120',1.78],['330',2.26],['500',3.13],['700',4.24],['1,000',5.27],['1,001+',7.03]],END=12.4;
 const cap=(t,c)=>{let r=null;for(const x of c)if(t>=x[0])r=x;return r?`<div class="T cap" style="font-size:${zh?66:56}px;transform:scale(${pop(t,r[0])})">${r[1]}</div>`:''};
