@@ -7,7 +7,7 @@
    "s": "doing",
    "since": "2026-12-13",
    "t": "每日：查電力新聞與官方公告，有變化就寫進 track.html 卡片時間線（說法改了保留新舊對照）",
-   "n": "12-17 已更新審議會結果；其他線 48 小時內無新進度"
+   "n": "12-17 今日 48 小時內無官方新進度；補上公投、行政院修法、核二晚一年多、2028–2029 晚上備用電力"
   },
   "K2": {
    "s": "doing",
@@ -19,13 +19,13 @@
    "s": "doing",
    "since": "2026-12-14",
    "t": "每日一支 Shorts（等 M1 頻道建立）",
-   "n": "12-16 中英 A 片已公開加音樂；B 片被每日上傳上限擋住"
+   "n": "12-17 核電題中英 A 片已公開加音樂；B 片已做好，22:00 那趟上傳"
   },
   "K4": {
    "s": "doing",
    "since": "2026-12-13",
    "t": "每日：讀投票與跳電回報彙總，寫進 log",
-   "n": "12-15 電價票 0、綠電票 0、節能登記 0、跳電 0"
+   "n": "12-17 電價票 0、綠電票 0、節能登記 0、跳電 0"
   },
   "K5": {
    "s": "todo",
@@ -37,7 +37,7 @@
    "s": "doing",
    "since": "2026-12-13",
    "t": "Search Console 驗證＋提交 sitemap（等 M2）",
-   "n": "12-17 重送 sitemap；6 篇要求建立索引，2 篇英文待補"
+   "n": "12-17 sitemap 仍無法擷取；新文章 2 篇與舊英文 2 篇要求建立索引碰到當日配額"
   },
   "M1": {
    "s": "done",
@@ -81,6 +81,12 @@
    "t": "電費會漲嗎？每月 500 度這條線（主決議要求凍漲到 2028-01-31）",
    "url": "https://youtube.com/shorts/l__58D4UZvA",
    "page": "articles/electricity-bill-500-kwh.html"
+  },
+  {
+   "d": "2026-12-17",
+   "t": "核二、核三重啟，台灣的電就夠了嗎？（11%、300 對 580 億度、2028）",
+   "url": "https://youtube.com/shorts/boHKKIV4XRc",
+   "page": "articles/nuclear-restart-enough-power.html"
   }
  ],
  "log": [
@@ -224,6 +230,32 @@
    ],
    "comments": "buKLQbtm_e4 有 2 則留言，都帶政治立場（一則質疑用稅金撥補、主張用電大戶漲價；一則指名政黨），照規則不回",
    "fix": "電價 500 度 A 片 21 小時只有 19 次（CBAM 24 小時 229、英文 15），看完比例 144%，代表沒被推出去、不是內容留不住人；下一題換主題，標題先用大家在搜的問句。B 片沒上線，A／B 無法比較。採用旁觀意見：文章第一段補工廠平均每度 4.27 元也不變。首頁大數字改為 9.5%（應有電價 4.142 對現價 3.7823），9 月的 12.83% 保留在追蹤頁。"
+  },
+  {
+   "d": "2026-12-17",
+   "slot": "12:00",
+   "done": [
+    "核電重啟中英文章",
+    "中英 A 片＋音樂",
+    "追蹤頁補公投、修法、核二時程、2029 晚上備用電力",
+    "首頁跑馬燈加 11%"
+   ],
+   "stuck": [
+    {
+     "id": "threads",
+     "why": "未登入，畫面要同意條款"
+    },
+    {
+     "id": "gsc-quota",
+     "why": "要求建立索引超過當日配額（試 1 次）"
+    }
+   ],
+   "next": [
+    "22:00 傳 B 片",
+    "12-18 補 4 篇索引",
+    "比 A／B 24 小時觀看"
+   ],
+   "fix": "前三名：電價 12.83% 1,286、核三 1,206、CBAM 296。前兩名標題都是「具體數字＋為什麼／卡在哪」，所以今天回到核電、A 用數字開頭、B 用問句開頭，只差開頭。改一件事：影片第一格從純問句改成大數字；改前 A 片 24 小時 20（中）／16（英）。採用旁觀意見：英文寫明 Taipower’s annual supply；常問加「核電回來之前靠什麼補」。未採用：片尾改掉點頭像（創辦人定的）。網路上有「核三最快 2027 年底併聯」的報導，沒有指名誰說的，不採用。切頻道：channel_switcher 在背景會空白，截一次圖才會載入。"
   }
  ],
  "channel_en": {
@@ -235,7 +267,7 @@
   "handle": "@twpowergo",
   "followers": 0,
   "posts": 0,
-  "note": "12-17 09:20 Chrome 的 Threads 仍是登出，未發文未互動"
+  "note": "12-17 12:07 Chrome 的 Threads 仍是登出，未發文未互動"
  },
  "articles": [
   {
@@ -261,30 +293,36 @@
    "zh": "https://tw-power-go.github.io/articles/electricity-bill-500-kwh.html",
    "en": "https://tw-power-go.github.io/articles/en-electricity-bill-500-kwh.html",
    "t": "電價 500 度"
+  },
+  {
+   "d": "2026-12-17",
+   "zh": "https://tw-power-go.github.io/articles/nuclear-restart-enough-power.html",
+   "en": "https://tw-power-go.github.io/articles/en-nuclear-restart-enough-power.html",
+   "t": "核電重啟夠不夠"
   }
  ],
  "shorts": [
   {
    "d": "2026-12-13",
    "id": "Zd4V0dppPJQ",
-   "views": 1204,
-   "views_asof": "2026-12-17 09:20",
+   "views": 1206,
+   "views_asof": "2026-12-17 12:08",
    "ch": "zh",
    "topic": "核三"
   },
   {
    "d": "2026-12-14",
    "id": "buKLQbtm_e4",
-   "views": 1281,
-   "views_asof": "2026-12-17 09:20",
+   "views": 1286,
+   "views_asof": "2026-12-17 12:08",
    "ch": "zh",
    "topic": "電價"
   },
   {
    "d": "2026-12-15",
    "id": "j5IPEnOFdyI",
-   "views": 291,
-   "views_asof": "2026-12-17 09:20",
+   "views": 296,
+   "views_asof": "2026-12-17 12:08",
    "ch": "zh",
    "topic": "CBAM",
    "views_24h": 229
@@ -296,20 +334,30 @@
    "topic": "電價 500 度",
    "style": "A",
    "style_note": "問句開頭＋指針表與階梯圖",
-   "views_24h": null,
+   "views_24h": 20,
    "views_7d": null,
-   "views": 19,
-   "views_asof": "2026-12-17 09:20",
+   "views": 20,
+   "views_asof": "2026-12-17 12:08",
    "views_21h": 19,
    "avg_watched": "144%"
+  },
+  {
+   "d": "2026-12-17",
+   "id": "boHKKIV4XRc",
+   "ch": "zh",
+   "topic": "核電重啟夠不夠",
+   "style": "A",
+   "style_note": "數字開頭（11%＋100 格圖）",
+   "views_24h": null,
+   "views_7d": null
   }
  ],
  "shorts_en": [
   {
    "d": "2026-12-15",
    "id": "j8JPLVn-tLQ",
-   "views": 95,
-   "views_asof": "2026-12-17 09:20",
+   "views": 96,
+   "views_asof": "2026-12-17 12:08",
    "ch": "en",
    "topic": "CBAM",
    "views_24h": 95
@@ -321,10 +369,21 @@
    "topic": "電價 500 度",
    "style": "A",
    "style_note": "問句開頭＋指針表與階梯圖",
-   "views_24h": null,
+   "views_24h": 16,
    "views_7d": null,
-   "views": 15,
-   "views_asof": "2026-12-17 09:20"
+   "views": 16,
+   "views_asof": "2026-12-17 12:08",
+   "avg_watched": "50%"
+  },
+  {
+   "d": "2026-12-17",
+   "id": "VKx2w8hQNME",
+   "ch": "en",
+   "topic": "核電重啟夠不夠",
+   "style": "A",
+   "style_note": "數字開頭（11%＋100 格圖）",
+   "views_24h": null,
+   "views_7d": null
   }
  ],
  "metrics": [
@@ -466,15 +525,56 @@
     "followers": null,
     "insights": "讀不到（未登入）"
    }
+  },
+  {
+   "d": "2026-12-17",
+   "at": "12:08",
+   "visits_today": 20,
+   "visits_2026-12-16": 9,
+   "yt": {
+    "subs": 1,
+    "views_total": 2808,
+    "views_28d": 2769,
+    "views_48h": 415,
+    "top": 1286,
+    "audience": "每月觀眾 924，男性、65 歲以上為主",
+    "from_threads": "讀不到（資料不足）",
+    "asof": "28 天資料到 12-15；單片 12-17 12:08"
+   },
+   "yt_en": {
+    "subs": 1,
+    "views_total": 112,
+    "views_48h": 17
+   },
+   "gsc": {
+    "impr": 1,
+    "clicks": 1,
+    "pos": 2,
+    "page": "首頁",
+    "asof": "2026-12-15",
+    "sitemap": "無法擷取（12-17 讀取）"
+   },
+   "votes": 0,
+   "renew": 0,
+   "leads": {
+    "home": 0,
+    "biz": 0,
+    "vendor": 0
+   },
+   "outages24h": 0,
+   "threads": {
+    "followers": null,
+    "insights": "讀不到（未登入）"
+   }
   }
  ],
  "gate": {
   "d": "2026-12-17",
   "passed": false,
-  "web": "9／1,000（12-16 全天）",
-  "yt_day": "讀不到單日（48 小時 441）",
+  "web": "9／1,000（12-16 全天；12-17 中午 20）",
+  "yt_day": "讀不到單日（48 小時 415）",
   "streak_days": 0,
-  "top_video": "1,281／10,000"
+  "top_video": "1,286／10,000"
  },
  "money_step": {
   "n": 0,
@@ -483,32 +583,38 @@
  "queue": [
   {
    "k": "B 片上傳",
-   "d": "2026-12-16",
-   "why": "12-17 09:17 中文、09:19 英文各試 1 次，仍是「已達每日上傳數量上限」，沒有建立影片。昨天 A 片約中午上傳，滿 24 小時要 12:35 以後。看起來每個頻道 24 小時只過 1 支；先傳當天新題的 A 片，B 片排後面，不要繞過上限",
-   "how": "ops/video 的 v.html 已更新成審議會結果（12/16 不調整）；照 mk.sh 第一行做 zhB、enB。檔名用主題字",
+   "d": "2026-12-17",
+   "why": "今天 22:00 那趟上傳。A 片中文 12:40、英文 12:51 公開。每個頻道之前 24 小時只過 1 支，22:00 可能被擋；各試 1 次，被擋就留到隔天，不繞過",
+   "how": "工作區會清掉，用 ops/video 的 v.html、r.js、mk.sh 重做 zhB、enB（頭像複製成 az.jpg、ae.jpg），說明欄與標籤照 A 片",
    "zh": {
-    "title": "拿出電費單，找 1,000 度這個數字",
+    "title": "核二、核三重啟，台灣的電就夠了嗎？",
     "style": "B",
-    "style_note": "數字開頭＋電費單實景感"
+    "style_note": "問句開頭，其餘和 A 相同"
    },
    "en": {
-    "title": "Home in Taiwan? Find 1,000 kWh on your power bill",
+    "title": "If Taiwan restarts nuclear power, is it enough?",
     "style": "B",
-    "style_note": "數字開頭＋電費單實景感"
+    "style_note": "問句開頭，其餘和 A 相同"
    },
-   "music": "音樂庫清單 Jazz In Paris 往下選，開頭要飽滿"
+   "music": "中文 Beat Your Competition、英文 Bike Rides（開頭要飽滿，不合就往下選）"
+  },
+  {
+   "k": "舊 B 片（電價 500 度）",
+   "d": "2026-12-16",
+   "why": "A 片 24 小時只有 20 次，上傳名額有限，先擱著不傳"
   },
   {
    "k": "sitemap",
    "d": "2026-12-18",
-   "why": "12-17 又提交一次；查是否還是無法擷取"
+   "why": "12-17 12:20 讀取仍無法擷取，檔案本身 200、格式正確；12-18 再查"
   },
   {
    "k": "threads",
    "d": "2026-12-15",
-   "why": "12-17 09:20 仍是登出，畫面要按「twpowergo」繼續並同意條款，留給創辦人。登入後一天只發 1 則，先發電價這則",
+   "why": "12-17 12:07 仍是登出，按「twpowergo」繼續等於同意條款，留給創辦人。登入後一天只發 1 則，先發 draft_1217",
    "draft": "賣螺絲到歐洲，碳關稅不是台灣工廠直接繳，是歐盟的進口商繳。\n\n但買家要算碳排，就會回頭跟工廠要資料。環境部估計台灣大約 2,600 家業者會碰到，多是中小企業。\n\n50 公噸的免繳門檻，算的是買家一年總共進口多少，不是你自己出多少。\n\n家裡或公司有做出口的，客戶開始跟你要碳排資料了嗎？\n\n（資料：環境部氣候變遷署，12/15 查）",
-   "draft_1216": "你家這個月用幾度電？\n\n電價審議會 12/16 決定，下半年電價不調整。\n\n電費單多半兩個月一期，上面寫 1,000 度，等於每月 500 度。立法院要求每月 500 度以下的住宅凍漲到 2028 年 1 月底。這是要求，明年還要再開兩次審議會。\n\n翻一下最近那張電費單，你家是幾度？\n\n（資料：中央社 12/16）"
+   "draft_1216": "你家這個月用幾度電？\n\n電價審議會 12/16 決定，下半年電價不調整。\n\n電費單多半兩個月一期，上面寫 1,000 度，等於每月 500 度。立法院要求每月 500 度以下的住宅凍漲到 2028 年 1 月底。這是要求，明年還要再開兩次審議會。\n\n翻一下最近那張電費單，你家是幾度？\n\n（資料：中央社 12/16）",
+   "draft_1217": "核二、核三如果都重啟，台灣的電就夠了嗎？\n\n台電估，四部機組全開大約占台電一年供電的 11%，約 300 億度。\n\n同一時間，晶片業的用電到 2035 年估計會多 580 億度。\n\n時間也要算：核三最快 2028 年，核二再晚一年多，兩座都還要過安全審查。\n\n剩下的電，你覺得該從哪裡來？\n\n（資料：自由時報 11/22、聯合報 7/27、工商時報 12/9）"
   },
   {
    "k": "YouTube 手機驗證",
@@ -518,19 +624,19 @@
   {
    "k": "查收錄",
    "d": "2026-12-18",
-   "why": "12-17 查 8 篇文章都未編入索引。6 篇已要求建立索引；en-cbam-taiwan-sme、en-low-use-homes-taiwan 碰到當日配額，12-18 補；12-19 複查全部。新文章當天就送"
+   "why": "12-18 補要求建立索引 4 篇：nuclear-restart-enough-power、en-nuclear-restart-enough-power、en-cbam-taiwan-sme、en-low-use-homes-taiwan；12-19 複查全部"
   }
  ],
  "run": {
-  "d": "2026-12-16",
-  "slot": "22:00（延到 12-17 09:10 執行）",
+  "d": "2026-12-17",
+  "slot": "12:00",
   "ok": false,
-  "why": "中英 B 片仍被每日上傳上限擋住；文章 2 篇、A 片 2 支（加音樂）已完成；審議會結果已補上",
+  "why": "中英文章、A 片加音樂都完成；缺中英 B 片（規定隔 1 小時以上，22:00 上傳）",
   "urls": [
-   "https://tw-power-go.github.io/articles/electricity-bill-500-kwh.html",
-   "https://tw-power-go.github.io/articles/en-electricity-bill-500-kwh.html",
-   "https://youtube.com/shorts/l__58D4UZvA",
-   "https://youtube.com/shorts/LlS0TgzLvWo"
+   "https://tw-power-go.github.io/articles/nuclear-restart-enough-power.html",
+   "https://tw-power-go.github.io/articles/en-nuclear-restart-enough-power.html",
+   "https://youtube.com/shorts/boHKKIV4XRc",
+   "https://youtube.com/shorts/VKx2w8hQNME"
   ]
  },
  "music_used": [
@@ -563,6 +669,16 @@
    "d": "2026-12-16",
    "v": "LlS0TgzLvWo",
    "m": "If I Had a Chicken"
+  },
+  {
+   "d": "2026-12-17",
+   "v": "boHKKIV4XRc",
+   "m": "Blue Skies"
+  },
+  {
+   "d": "2026-12-17",
+   "v": "VKx2w8hQNME",
+   "m": "Sugar Zone"
   }
  ],
  "music_missing": 0,
@@ -576,8 +692,8 @@
    "pos": null,
    "tag": "⚪",
    "read": "2026-12-17",
-   "gsc_to": "2026-12-14",
-   "note": "Search Console 資料只到 12-14；12-17 查未編入索引，已要求建立索引"
+   "gsc_to": "2026-12-15",
+   "note": "Search Console 資料只到 12-15；12-17 查未編入索引，已要求建立索引"
   },
   {
    "title": "How many homes in Taiwan sit empty?",
@@ -588,8 +704,8 @@
    "pos": null,
    "tag": "⚪",
    "read": "2026-12-17",
-   "gsc_to": "2026-12-14",
-   "note": "Search Console 資料只到 12-14；12-17 查未編入索引，要求建立索引時超過當日配額，待補"
+   "gsc_to": "2026-12-15",
+   "note": "Search Console 資料只到 12-15；12-17 查未編入索引，要求建立索引時超過當日配額，待補"
   },
   {
    "title": "台灣第一年碳費收多少？",
@@ -600,8 +716,8 @@
    "pos": null,
    "tag": "⚪",
    "read": "2026-12-17",
-   "gsc_to": "2026-12-14",
-   "note": "Search Console 資料只到 12-14；12-17 查未編入索引，已要求建立索引"
+   "gsc_to": "2026-12-15",
+   "note": "Search Console 資料只到 12-15；12-17 查未編入索引，已要求建立索引"
   },
   {
    "title": "Taiwan's first carbon fee",
@@ -612,8 +728,8 @@
    "pos": null,
    "tag": "⚪",
    "read": "2026-12-17",
-   "gsc_to": "2026-12-14",
-   "note": "Search Console 資料只到 12-14；12-17 查未編入索引，已要求建立索引"
+   "gsc_to": "2026-12-15",
+   "note": "Search Console 資料只到 12-15；12-17 查未編入索引，已要求建立索引"
   },
   {
    "title": "CBAM 是誰要繳？",
@@ -624,8 +740,8 @@
    "pos": null,
    "tag": "⚪",
    "read": "2026-12-17",
-   "gsc_to": "2026-12-14",
-   "note": "Search Console 資料只到 12-14；12-17 查未編入索引，已要求建立索引"
+   "gsc_to": "2026-12-15",
+   "note": "Search Console 資料只到 12-15；12-17 查未編入索引，已要求建立索引"
   },
   {
    "title": "Who pays CBAM?",
@@ -636,8 +752,8 @@
    "pos": null,
    "tag": "⚪",
    "read": "2026-12-17",
-   "gsc_to": "2026-12-14",
-   "note": "Search Console 資料只到 12-14；12-17 查未編入索引，要求建立索引時超過當日配額，待補"
+   "gsc_to": "2026-12-15",
+   "note": "Search Console 資料只到 12-15；12-17 查未編入索引，要求建立索引時超過當日配額，待補"
   },
   {
    "title": "電費會漲嗎？先看你家每月有沒有超過 500 度",
@@ -648,8 +764,8 @@
    "pos": null,
    "tag": "⚪",
    "read": "2026-12-17",
-   "gsc_to": "2026-12-14",
-   "note": "Search Console 資料只到 12-14；12-17 查未編入索引，已要求建立索引"
+   "gsc_to": "2026-12-15",
+   "note": "Search Console 資料只到 12-15；12-17 查未編入索引，已要求建立索引"
   },
   {
    "title": "Will Taiwan's power bills go up?",
@@ -660,8 +776,32 @@
    "pos": null,
    "tag": "⚪",
    "read": "2026-12-17",
-   "gsc_to": "2026-12-14",
-   "note": "Search Console 資料只到 12-14；12-17 查未編入索引，已要求建立索引"
+   "gsc_to": "2026-12-15",
+   "note": "Search Console 資料只到 12-15；12-17 查未編入索引，已要求建立索引"
+  },
+  {
+   "title": "核二、核三重啟，台灣的電就夠了嗎？",
+   "url": "https://tw-power-go.github.io/articles/nuclear-restart-enough-power.html",
+   "d": "2026-12-17",
+   "impr": 0,
+   "clicks": 0,
+   "pos": null,
+   "tag": "⚪",
+   "read": "2026-12-17",
+   "gsc_to": "2026-12-15",
+   "note": "當天上線；要求建立索引超過當日配額，12-18 補"
+  },
+  {
+   "title": "If Taiwan restarts its nuclear plants, will it have enough power?",
+   "url": "https://tw-power-go.github.io/articles/en-nuclear-restart-enough-power.html",
+   "d": "2026-12-17",
+   "impr": 0,
+   "clicks": 0,
+   "pos": null,
+   "tag": "⚪",
+   "read": "2026-12-17",
+   "gsc_to": "2026-12-15",
+   "note": "當天上線；要求建立索引超過當日配額，12-18 補"
   }
  ],
  "subs": {
