@@ -4,11 +4,13 @@
 
 - 首頁（全台 368 鄉鎮市區地圖：建設、沒人常住的住宅比率、工業用電、跳電回報、綠電討論）：https://tw-power-go.github.io/
 - 追蹤細節（六條線：供電、建設、電價、碳費與節能、空屋與綠電、誰在推動）：https://tw-power-go.github.io/track.html
+- 最新（2026-12-15）：離岸風電第三期 3-3 選商結果公布，大肚一號第一序位，目標 2031 年併網：https://tw-power-go.github.io/track.html
 - 文章：https://tw-power-go.github.io/articles/
   - 台灣有多少空屋？89 萬宅每月用電不到 60 度：https://tw-power-go.github.io/articles/low-use-homes-taiwan.html
   - 台灣第一年碳費收多少？49.7 億元：https://tw-power-go.github.io/articles/carbon-fee-first-year.html
   - CBAM 是誰要繳？歐盟買家繳，台灣約 2,600 家業者受影響：https://tw-power-go.github.io/articles/cbam-taiwan-sme.html
   - 電費會漲嗎？先看你家每月有沒有超過 500 度（12/16 決議：下半年電價不調整）：https://tw-power-go.github.io/articles/electricity-bill-500-kwh.html
+  - AI 資料中心要用多少電？台灣的電夠嗎？台電已核供 1,441 MW（2026 年新增 750 MW），約核三裝置容量四分之三；難在送到那一區：https://tw-power-go.github.io/articles/ai-data-center-power-taiwan.html
   - 核二、核三重啟，台灣的電就夠了嗎？四部機組一年約 300 億度、約占 11%；晶片業到 2035 年估多用 580 億度：https://tw-power-go.github.io/articles/nuclear-restart-enough-power.html
 - 方法：只用官方公告、公開資料與主要媒體；所有黨派同一套方法，不評分、不排名。
 
@@ -19,4 +21,5 @@ Power Go is a bilingual, non-partisan tracker of Taiwan's electricity: supply, b
 - Taiwan's first carbon fee: https://tw-power-go.github.io/articles/en-taiwan-carbon-fee.html
 - Who pays CBAM? EU importers do, but about 2,600 Taiwan firms are affected: https://tw-power-go.github.io/articles/en-cbam-taiwan-sme.html
 - Will Taiwan's power bills go up? Check if your home uses over 500 kWh a month (16 Dec decision: prices unchanged): https://tw-power-go.github.io/articles/en-electricity-bill-500-kwh.html
+- How much power do AI data centres need in Taiwan? Taipower has approved 1,441 MW (750 MW in 2026), about three-quarters of Maanshan’s capacity; the hard part is local delivery: https://tw-power-go.github.io/articles/en-ai-data-center-power-taiwan.html
 - If Taiwan restarts its nuclear plants, will it have enough power? About 30 TWh a year, 11% of supply; chipmakers need about 58 TWh more by 2035: https://tw-power-go.github.io/articles/en-nuclear-restart-enough-power.html
