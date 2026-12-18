@@ -314,6 +314,27 @@
     "複查 vOQwUCkfdlY 音軌、補 4 篇索引與 sitemap"
    ],
    "fix": "影片對照：12-17 A（數字開頭 11%）1,087 次／B（問句開頭）約 14 小時 3 次，數字開頭大勝；前三名 電價 12.83% 1,288、核三 1,208、核電 11% 1,087，全是「具體數字＋為什麼」。今天 A 用數字開頭（1,441 MW），B 改試「對比開頭」（商辦 2 MW vs AI 40 MW）。採用旁觀意見：之後補工廠老闆角度（工業電價、分區供電對工廠的影響）、英文稿補發電結構基準；「一年＞一半」已附 691／750 原始數字。追蹤：離岸風電 3-3 結果 12-15 公布（略超過 48 小時，追蹤頁原本沒有，補上）；886news 又出現「核三最快 2027 年底併聯」，仍無具名來源，不採用。"
+  },
+  {
+   "d": "2026-12-18",
+   "slot": "22:00 補跑",
+   "done": [
+    "中文 B 片 N5cVWRWw3ME 公開（未發現任何問題）＋Bright Future",
+    "複查 vOQwUCkfdlY 音軌在",
+    "補各片觀看"
+   ],
+   "stuck": [
+    {
+     "id": "threads",
+     "why": "Chrome 的 Threads 仍登出，今天貼文草稿留在 queue"
+    }
+   ],
+   "next": [
+    "12-19 週六長片＋2 支 Shorts",
+    "12-19 比 AI 資料中心 A／B 24 小時觀看",
+    "查 vOQwUCkfdlY 為何約 11 小時 0 觀看"
+   ],
+   "fix": "B 片要的 mp4 不在新的工作區，用 ops/video/v-ai.html＋r-ai.js 重做（約 2 分鐘），以後 22:00 的 B 片都照這樣重做即可。12-17 B（問句開頭）24 小時 4 次 vs A（數字開頭）1,175 次，數字開頭確定勝出。AI 資料中心 A 片約 11 小時 Studio 顯示 0 觀看，比核電 A 差很多，原因待查（可能題目或處理延遲）。"
   }
  ],
  "channel_en": {
@@ -429,8 +450,8 @@
    "style_note": "問句開頭＋指針表與階梯圖",
    "views_24h": 20,
    "views_7d": null,
-   "views": 38,
-   "views_asof": "2026-12-18 12:05",
+   "views": 40,
+   "views_asof": "2026-12-18 23:45",
    "views_21h": 19,
    "avg_watched": "144%"
   },
@@ -443,8 +464,8 @@
    "style_note": "數字開頭（11%＋100 格圖）",
    "views_24h": 1087,
    "views_7d": null,
-   "views": 1087,
-   "views_asof": "2026-12-18 12:05",
+   "views": 1175,
+   "views_asof": "2026-12-18 23:45",
    "views_9h": 946
   },
   {
@@ -454,10 +475,10 @@
    "topic": "核電重啟夠不夠",
    "style": "B",
    "style_note": "問句開頭，其餘和 A 相同",
-   "views_24h": null,
+   "views_24h": 4,
    "views_7d": null,
-   "views": 3,
-   "views_asof": "2026-12-18 12:05",
+   "views": 4,
+   "views_asof": "2026-12-18 23:45",
    "views_14h": 3
   },
   {
@@ -477,6 +498,7 @@
      2,
      3,
      4,
+     5,
      6
     ],
     "miss": [
@@ -487,6 +509,37 @@
      {
       "n": 7,
       "why": "發片後沒有留在平台互動 10 分鐘（本趟時間用在文章與音樂）"
+     }
+    ]
+   },
+   "views": 0,
+   "views_asof": "2026-12-18 23:45",
+   "views_11h": 0
+  },
+  {
+   "d": "2026-12-18",
+   "id": "N5cVWRWw3ME",
+   "ch": "zh",
+   "topic": "AI 資料中心用電",
+   "style": "B",
+   "style_note": "對比開頭（商辦 2 MW vs AI 40 MW），其餘和 A 相同",
+   "views_24h": null,
+   "views_7d": null,
+   "title": "一樣大的樓，AI 資料中心用電多 10–20 倍？",
+   "music": "Bright Future",
+   "check7": {
+    "ok": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "miss": [
+     {
+      "n": 7,
+      "why": "22:00 補跑沒停留互動 10 分鐘"
      }
     ]
    }
@@ -799,22 +852,18 @@
    "d": "2026-12-15",
    "why": "12-18 12:10 Chrome 的 Threads 仍是登出，畫面只剩按「twpowergo」繼續，留給創辦人登入",
    "draft_1218": "AI 資料中心到底要多少電？\n\n台電說，已經答應供電給 AI 資料中心 1,441 MW，大約是核三兩部機組裝置容量的四分之三。其中 750 MW 是今年一年加上的。\n\n一棟大型商辦約用 2 MW，同樣大的 AI 資料中心要 20–40 MW。\n\n答應供電不等於已經在用。難的是電能不能送到資料中心那一區。\n\n你住的地方附近，有在蓋資料中心嗎？\n\n（資料：中國時報 10/15、TechNews 12/15）"
-  },
-  {
-   "k": "B 片（AI 資料中心）",
-   "d": "2026-12-18",
-   "why": "22:00 那趟上傳 /home/claude/ai-data-center-power-taiwan_B.mp4（對比開頭：商辦 2 MW vs AI 40 MW），標題建議「一樣大的樓，AI 資料中心用電多 10–20 倍？」，加音樂（不要用 Summer Smile）。影片檔若不在了就用 ops/video/v-ai.html＋r-ai.js 重做"
   }
  ],
  "run": {
   "d": "2026-12-18",
-  "slot": "12:00",
-  "ok": false,
-  "why": "中英文章、A 片＋音樂完成；B 片要隔 1 小時以上，排 22:00 補",
+  "slot": "22:00 補跑",
+  "ok": true,
+  "why": "中午缺 B 片；23:40 補上 B 片＋Bright Future（編輯器顯示處理中）。A 片 vOQwUCkfdlY 音軌已確認在",
   "urls": [
    "https://tw-power-go.github.io/articles/ai-data-center-power-taiwan.html",
    "https://tw-power-go.github.io/articles/en-ai-data-center-power-taiwan.html",
-   "https://youtube.com/shorts/vOQwUCkfdlY"
+   "https://youtube.com/shorts/vOQwUCkfdlY",
+   "https://youtube.com/shorts/N5cVWRWw3ME"
   ]
  },
  "music_used": [
@@ -867,6 +916,11 @@
    "d": "2026-12-18",
    "v": "vOQwUCkfdlY",
    "m": "Summer Smile"
+  },
+  {
+   "d": "2026-12-18",
+   "v": "N5cVWRWw3ME",
+   "m": "Bright Future"
   }
  ],
  "music_missing": 0,
