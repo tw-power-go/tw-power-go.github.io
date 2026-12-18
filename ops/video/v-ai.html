@@ -1,0 +1,45 @@
+<!DOCTYPE html><meta charset="utf-8"><style>
+*{box-sizing:border-box;margin:0}body{width:720px;height:1280px;overflow:hidden;position:relative;background:#ffc400;font-family:"Noto Sans CJK TC",sans-serif;font-weight:900;color:#111}
+#ray{position:absolute;inset:-600px;background:repeating-conic-gradient(#ffd21f 0 9deg,#ffb300 9deg 18deg)}
+.s{position:absolute;left:0;top:0;width:720px;height:1280px}
+.T{position:absolute;left:24px;right:24px;text-align:center;color:#fff;line-height:1.12;-webkit-text-stroke:18px #111;paint-order:stroke fill;filter:drop-shadow(8px 9px 0 #7b3ff2)}
+.T i{font-style:normal;color:#ffe04a}.T u{text-decoration:none;color:#ff2d3d}
+.cap{top:1010px;font-size:60px}
+.box{position:absolute;background:#fff;border:9px solid #111;border-radius:26px;box-shadow:10px 11px 0 #7b3ff2}
+.tag{position:absolute;background:#ff2d3d;color:#fff;border:7px solid #111;border-radius:16px;padding:6px 22px;font-size:40px;white-space:nowrap}
+.src{position:absolute;bottom:56px;left:30px;right:30px;text-align:center;font-size:20px;font-weight:700;color:#3a2a00}
+.bar{position:absolute;bottom:0;background:#111;border-radius:14px 14px 0 0}
+.bl{position:absolute;width:100%;text-align:center}
+.row{position:absolute;left:40px;right:40px;display:flex;justify-content:space-between;align-items:center;font-size:36px;border-bottom:4px dashed #999;height:84px}
+.cell{position:absolute;width:52px;height:46px;border:5px solid #111;border-radius:10px}</style><body><div id="ray"></div><div id="A"></div><script>
+const q=new URLSearchParams(location.search),K=q.get('k')||'A',E=document.getElementById('A'),cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)),ez=x=>1-Math.pow(1-cl(x),3),
+pop=(t,a)=>{const x=cl((t-a)/.28);return x<=0?0:1+Math.sin(x*Math.PI)*.12-(1-ez(x))};
+const CAP=[[1.4,'台電已答應給<br>AI 資料中心的電'],[3.1,'約 <i>3/4 座核三</i><br>（裝置容量）'],[4.8,'其中 <i>750 MW</i><br>是今年才加的'],[6.4,'一年就<br>超過<i>一半</i>'],[8.1,'一棟商辦<br>約 <i>2 MW</i>'],[9.3,'同樣大的 AI 資料中心<br><u>20–40 MW</u>'],[10.9,'答應 <u>≠</u> 已經在用'],[11.8,'難在電能不能<br><i>送到那一區</i>']];
+const END=12.6;
+const cap=t=>{let r=null;for(const x of CAP)if(t>=x[0])r=x;return r?`<div class="T cap" style="font-size:64px;transform:scale(${pop(t,r[0])})">${r[1]}</div>`:''};
+const box=(t,a,h)=>`<div class="box" style="left:40px;top:330px;width:640px;height:620px;transform:scale(${pop(t,a)})">${h}</div>`;
+const bar=(x,w,hpx,col,k)=>`<div style="position:absolute;left:${x}px;width:${w}px;bottom:110px;height:${hpx*k}px;background:${col};border:8px solid #111;border-bottom:0;border-radius:16px 16px 0 0"></div>`;
+function nuc(t){const a=ez((t-1.5)/.6),b=ez((t-2.4)/.7);
+ return box(t,1.2,`<div class="bl" style="top:16px;font-size:44px">核三兩部機組 vs AI 資料中心</div>`+bar(80,210,330,'#7b3ff2',a)+(t>2.3?bar(350,210,330*1441/1900,'#ff2d3d',b):'')+
+ `<div class="bl" style="left:30px;width:300px;bottom:${118+330*a}px;font-size:58px;line-height:1">1,900<span style="font-size:30px"> MW</span></div>`+
+ (t>2.6?`<div class="bl" style="left:300px;width:310px;bottom:${118+330*1441/1900*b}px;font-size:58px;line-height:1">1,441<span style="font-size:30px"> MW</span></div>`:'')+
+ `<div style="position:absolute;left:30px;right:30px;bottom:102px;height:8px;background:#111"></div><div class="bl" style="left:30px;width:300px;bottom:30px;font-size:34px">核三</div><div class="bl" style="left:300px;width:310px;bottom:30px;font-size:34px">AI 資料中心</div>`+
+ (t>3.1?`<div class="tag" style="left:50%;top:300px;background:#7b3ff2;font-size:84px;transform:translateX(-50%) rotate(-4deg) scale(${pop(t,3.1)})">≈ 3/4</div>`:''))}
+function yr(t){const a=ez((t-4.8)/.5),b=ez((t-5.5)/.7),H=340/1441;
+ return box(t,4.6,`<div class="bl" style="top:16px;font-size:44px">累積 1,441 MW 怎麼來</div>`+
+ `<div style="position:absolute;left:200px;width:240px;bottom:110px;height:${691*H*a}px;background:#bbb;border:8px solid #111;border-bottom:0"></div>`+
+ (t>5.5?`<div style="position:absolute;left:200px;width:240px;bottom:${110+691*H}px;height:${750*H*b}px;background:#ff2d3d;border:8px solid #111;border-radius:16px 16px 0 0"></div>`:'')+
+ `<div class="bl" style="left:440px;width:200px;bottom:${110+691*H*.4}px;font-size:36px">以前<br>691</div>`+(t>5.8?`<div class="bl" style="left:440px;width:200px;bottom:${110+691*H+750*H*.35}px;font-size:40px;color:#ff2d3d">2026<br>750</div>`:'')+
+ `<div style="position:absolute;left:30px;right:30px;bottom:102px;height:8px;background:#111"></div>`+
+ (t>6.4?`<div class="tag" style="left:40px;top:140px;background:#111;font-size:46px;transform:rotate(-4deg) scale(${pop(t,6.4)})">一年 &gt; 一半</div>`:''))}
+function bld(t){const a=ez((t-8.2)/.5),b=ez((t-9.4)/.8);const tower=(x,w,hp,col,k,lab,val)=>`<div style="position:absolute;left:${x}px;width:${w}px;bottom:110px;height:${hp*k}px;background:${col};border:8px solid #111;border-bottom:0;border-radius:10px 10px 0 0;background-image:repeating-linear-gradient(0deg,transparent 0 30px,rgba(0,0,0,.25) 30px 36px)"></div><div class="bl" style="left:${x-40}px;width:${w+80}px;bottom:${118+hp*k}px;font-size:56px;line-height:1">${val}</div><div class="bl" style="left:${x-60}px;width:${w+120}px;bottom:30px;font-size:32px">${lab}</div>`;
+ return box(t,7.9,`<div class="bl" style="top:16px;font-size:44px">一樣大的一棟樓</div>`+tower(90,160,22,'#7b3ff2',a,'大型商辦','2 MW')+(t>9.3?tower(340,220,330,'#ff2d3d',b,'AI 資料中心','20–40 MW'):'')+`<div style="position:absolute;left:30px;right:30px;bottom:102px;height:8px;background:#111"></div>`+(t>10?`<div class="tag" style="left:60%;top:250px;background:#7b3ff2;font-size:64px;transform:translateX(-50%) rotate(-4deg) scale(${pop(t,10)})">10–20 倍</div>`:''))}
+function last(t){return box(t,10.8,`<div class="bl" style="top:40px;font-size:58px">要追的三個數字</div>`+[['① 答應供的電','1,441 MW'],['② 真的蓋好的','？'],['③ 每天實際用的','？']].map((r,i)=>t<10.9+i*.35?'':`<div style="position:absolute;left:30px;right:30px;top:${150+i*140}px;height:115px;border:7px solid #111;border-radius:18px;background:${i?'#fff':'#ffe04a'};display:flex;justify-content:space-between;align-items:center;padding:0 24px;font-size:40px;white-space:nowrap;transform:scale(${pop(t,10.9+i*.35)})"><span>${r[0]}</span><span style="color:#ff2d3d;font-size:46px;white-space:nowrap">${r[1]}</span></div>`).join('')+(t>11.8?`<div class="tag" style="left:50%;top:560px;background:#111;font-size:40px;transform:translateX(-50%) rotate(-3deg) scale(${pop(t,11.8)})">再加：送不送得到那一區</div>`:''))}
+function end(t){const b=t-END,tap=cl((b-1)/.4),pr=b>1.4&&b<1.65?.92:1;return `<div class="T" style="top:120px;font-size:84px;transform:scale(${pop(t,END)})">查你那一區？<br><i>點頭像</i></div><img src="az.jpg" style="position:absolute;left:200px;top:400px;width:320px;height:320px;border-radius:50%;border:12px solid #111;transform:scale(${pr*(b>0?1:0)})">${b>1.4?`<div style="position:absolute;left:${360-170-(b-1.4)*60}px;top:${560-170-(b-1.4)*60}px;width:${340+(b-1.4)*120}px;height:${340+(b-1.4)*120}px;border:10px solid #7b3ff2;border-radius:50%;opacity:${cl(1-(b-1.4)/.9)}"></div>`:''}<svg width="170" height="210" viewBox="0 0 80 100" style="position:absolute;left:${620-tap*230}px;top:${880-tap*260}px"><path d="M28 6c6 0 9 4 9 9v28l26 6c8 2 11 7 10 14l-4 24c-1 6-5 9-11 9H36c-5 0-8-2-11-6L7 66c-3-5 2-11 8-8l5 4V15c0-5 3-9 8-9z" fill="#fff" stroke="#111" stroke-width="6" stroke-linejoin="round"/></svg><div class="T" style="top:880px;font-size:68px;transform:scale(${pop(t,END+.5)})">首頁有地圖連結</div><div class="tag" style="left:50%;top:1010px;transform:translateX(-50%) scale(${pop(t,END+1.6)});font-size:46px">你那區電夠嗎？</div>`}
+window.setT=t=>{document.getElementById('ray').style.transform=`rotate(${t*6}deg)`;let h='';
+ if(t>=END)h=end(t);
+ else if(t<1.2){h=K==='A'?`<div class="T" style="top:130px;font-size:96px">AI 資料中心</div><div class="T" style="top:300px;font-size:230px;transform:scale(${1+.04*Math.sin(t*9)})"><i>1,441</i></div><div class="T" style="top:560px;font-size:120px"><i>MW</i></div><div class="tag" style="left:50%;top:740px;background:#111;font-size:44px;transform:translateX(-50%)">台電已答應供的電</div><div class="T" style="top:870px;font-size:118px">電夠嗎<u>？</u></div>`
+  :`<div class="T" style="top:110px;font-size:92px">一樣大的樓</div><div class="T" style="top:290px;font-size:84px">商辦 <i>2 MW</i></div><div class="T" style="top:430px;font-size:66px">vs</div><div class="T" style="top:540px;font-size:84px">AI 資料中心<br><u>40 MW</u></div><div class="T" style="top:880px;font-size:110px">電夠嗎<u>？</u></div>`}
+ else{h=`<div class="T" style="top:90px;font-size:84px">AI 資料中心<br>電夠嗎<u>？</u></div>`;h+=t<4.6?nuc(t):t<7.9?yr(t):t<10.8?bld(t):last(t);h+=cap(t)}
+ h+=`<div class="src">來源：台電董事長 10-14（中國時報）、TechNews 12-15、報導者；3/4 為自行換算（12-18 查閱）</div>`;E.innerHTML=h};setT(+q.get('t')||0);
+</script>
