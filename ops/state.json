@@ -87,6 +87,12 @@
    "t": "核二、核三重啟，台灣的電就夠了嗎？（11%、300 對 580 億度、2028）",
    "url": "https://youtube.com/shorts/boHKKIV4XRc",
    "page": "articles/nuclear-restart-enough-power.html"
+  },
+  {
+   "d": "2026-12-18",
+   "t": "AI 資料中心要用多少電？（1,441 MW ≈ 3/4 座核三裝置容量、2026 年 750 MW、商辦 2 MW vs 20–40 MW）",
+   "url": "https://youtube.com/shorts/vOQwUCkfdlY",
+   "page": "articles/ai-data-center-power-taiwan.html"
   }
  ],
  "log": [
@@ -282,6 +288,32 @@
     "12-19 週六長片準備"
    ],
    "fix": "A 片（數字開頭 11%）約 9.5 小時 946 次，昨天電價 500 度同一階段以後 21 小時只有 19 次；具體數字＋核電題明顯較好，原因是題目還是開頭要等 B 片 24 小時數字才分得出來。追蹤：今日無新進度；網路又出現「核三最快 2027 年底併聯」的報導，沒有指名誰說的，與經濟部「最快 2028」不同，不採用。音樂：Beat Your Competition 開頭太小聲，以後跳過；編輯器的「復原」按了沒反應，要用音軌右邊選單的「移除」。"
+  },
+  {
+   "d": "2026-12-18",
+   "slot": "12:00",
+   "done": [
+    "AI 資料中心中英文章（ChatGPT 一家辯論）",
+    "中文 A 片 vOQwUCkfdlY＋Summer Smile（編輯器顯示正在處理）",
+    "追蹤頁：離岸風電 3-3 選商結果、AI 資料中心審查新制",
+    "補各片觀看"
+   ],
+   "stuck": [
+    {
+     "id": "threads",
+     "why": "Chrome 仍登出"
+    },
+    {
+     "id": "debate",
+     "why": "Gemini、Grok 送出被自動模式擋下"
+    }
+   ],
+   "next": [
+    "22:00 傳 B 片＋音樂",
+    "12-19 週六長片＋2 支 Shorts",
+    "複查 vOQwUCkfdlY 音軌、補 4 篇索引與 sitemap"
+   ],
+   "fix": "影片對照：12-17 A（數字開頭 11%）1,087 次／B（問句開頭）約 14 小時 3 次，數字開頭大勝；前三名 電價 12.83% 1,288、核三 1,208、核電 11% 1,087，全是「具體數字＋為什麼」。今天 A 用數字開頭（1,441 MW），B 改試「對比開頭」（商辦 2 MW vs AI 40 MW）。採用旁觀意見：之後補工廠老闆角度（工業電價、分區供電對工廠的影響）、英文稿補發電結構基準；「一年＞一半」已附 691／750 原始數字。追蹤：離岸風電 3-3 結果 12-15 公布（略超過 48 小時，追蹤頁原本沒有，補上）；886news 又出現「核三最快 2027 年底併聯」，仍無具名來源，不採用。"
   }
  ],
  "channel_en": {
@@ -326,30 +358,64 @@
    "zh": "https://tw-power-go.github.io/articles/nuclear-restart-enough-power.html",
    "en": "https://tw-power-go.github.io/articles/en-nuclear-restart-enough-power.html",
    "t": "核電重啟夠不夠"
+  },
+  {
+   "d": "2026-12-18",
+   "zh": "https://tw-power-go.github.io/articles/ai-data-center-power-taiwan.html",
+   "en": "https://tw-power-go.github.io/articles/en-ai-data-center-power-taiwan.html",
+   "t": "AI 資料中心用電",
+   "shorts": [
+    "vOQwUCkfdlY"
+   ],
+   "debate": {
+    "d": "2026-12-18",
+    "ais": [
+     "ChatGPT"
+    ],
+    "rounds": 1,
+    "missing": "Gemini、Grok：送出被自動模式擋下（未經同意的對外傳訊），未辯論完整",
+    "idea": "1,441 MW 約核三裝置容量 3/4（明標裝置容量比較）＋缺的是送得到那一區的電；追蹤核供／已建／實際用三個數字",
+    "killed": [
+     {
+      "idea": "把 1,441 MW 寫成全是圈地",
+      "why": "台電只說部分申請者是場域提供者，不能推論全部"
+     },
+     {
+      "idea": "拿核三比較時不標裝置容量",
+      "why": "核三目前停機，裝置容量不等於可用供電"
+     }
+    ],
+    "score": {
+     "原創": 9,
+     "可查證": 9,
+     "有人搜": 9,
+     "能追蹤": 10
+    }
+   }
   }
  ],
  "shorts": [
   {
    "d": "2026-12-13",
    "id": "Zd4V0dppPJQ",
-   "views": 1205,
-   "views_asof": "2026-12-17 22:15",
+   "views": 1208,
+   "views_asof": "2026-12-18 12:05",
    "ch": "zh",
    "topic": "核三"
   },
   {
    "d": "2026-12-14",
    "id": "buKLQbtm_e4",
-   "views": 1284,
-   "views_asof": "2026-12-17 22:15",
+   "views": 1288,
+   "views_asof": "2026-12-18 12:05",
    "ch": "zh",
    "topic": "電價"
   },
   {
    "d": "2026-12-15",
    "id": "j5IPEnOFdyI",
-   "views": 291,
-   "views_asof": "2026-12-17 22:15",
+   "views": 289,
+   "views_asof": "2026-12-18 12:05",
    "ch": "zh",
    "topic": "CBAM",
    "views_24h": 229
@@ -363,8 +429,8 @@
    "style_note": "問句開頭＋指針表與階梯圖",
    "views_24h": 20,
    "views_7d": null,
-   "views": 35,
-   "views_asof": "2026-12-17 22:15",
+   "views": 38,
+   "views_asof": "2026-12-18 12:05",
    "views_21h": 19,
    "avg_watched": "144%"
   },
@@ -375,10 +441,10 @@
    "topic": "核電重啟夠不夠",
    "style": "A",
    "style_note": "數字開頭（11%＋100 格圖）",
-   "views_24h": null,
+   "views_24h": 1087,
    "views_7d": null,
-   "views": 946,
-   "views_asof": "2026-12-17 22:15",
+   "views": 1087,
+   "views_asof": "2026-12-18 12:05",
    "views_9h": 946
   },
   {
@@ -389,7 +455,41 @@
    "style": "B",
    "style_note": "問句開頭，其餘和 A 相同",
    "views_24h": null,
-   "views_7d": null
+   "views_7d": null,
+   "views": 3,
+   "views_asof": "2026-12-18 12:05",
+   "views_14h": 3
+  },
+  {
+   "d": "2026-12-18",
+   "id": "vOQwUCkfdlY",
+   "ch": "zh",
+   "topic": "AI 資料中心用電",
+   "style": "A",
+   "style_note": "數字開頭（1,441 MW 大字＋核三長條比較）",
+   "views_24h": null,
+   "views_7d": null,
+   "title": "AI 資料中心 1,441 MW，台灣的電夠嗎？",
+   "music": "Summer Smile",
+   "check7": {
+    "ok": [
+     1,
+     2,
+     3,
+     4,
+     6
+    ],
+    "miss": [
+     {
+      "n": 5,
+      "why": "背景分頁的檢查跑很慢，看到「影片已發布」但沒等到「未發現任何問題」"
+     },
+     {
+      "n": 7,
+      "why": "發片後沒有留在平台互動 10 分鐘（本趟時間用在文章與音樂）"
+     }
+    ]
+   }
   }
  ],
  "shorts_en": [
@@ -634,15 +734,45 @@
     "followers": null,
     "insights": "讀不到（未登入）"
    }
+  },
+  {
+   "d": "2026-12-18",
+   "at": "12:05",
+   "visits_today": 2,
+   "visits_2026-12-17": 29,
+   "yt": {
+    "subs": 3,
+    "views_28d": 3459,
+    "views_48h": 1245,
+    "top": 1288,
+    "monthly_viewers": 1112,
+    "new_viewers": "99%",
+    "from_threads": "讀不到（資料不足）",
+    "asof": "28 天資料到 12-16；單片 12-18 12:05"
+   },
+   "yt_en": "停更",
+   "gsc": "本趟未讀（時間用在文章、影片、音樂）",
+   "votes": 0,
+   "renew": 0,
+   "leads": {
+    "home": 0,
+    "biz": 0,
+    "vendor": 0
+   },
+   "outages24h": 0,
+   "threads": {
+    "followers": null,
+    "insights": "讀不到（Chrome 仍登出）"
+   }
   }
  ],
  "gate": {
-  "d": "2026-12-17",
+  "d": "2026-12-18",
   "passed": false,
-  "web": "29／1,000（12-17 到 22:05）",
-  "yt_day": "讀不到單日（48 小時 1,162）",
+  "web": "2／1,000（12-18 到 12:05；12-17 全天 29）",
+  "yt_day": "48 小時 1,245",
   "streak_days": 0,
-  "top_video": "1,284／10,000"
+  "top_video": "1,288／10,000"
  },
  "money_step": {
   "n": 0,
@@ -660,29 +790,31 @@
    "why": "12-17 12:20 讀取仍無法擷取，檔案本身 200、格式正確；12-18 再查"
   },
   {
-   "k": "threads",
-   "d": "2026-12-15",
-   "why": "12-17 22:05 仍是登出，按「twpowergo」繼續等於同意條款，留給創辦人。登入後一天只發 1 則，先發 draft_1217",
-   "draft": "賣螺絲到歐洲，碳關稅不是台灣工廠直接繳，是歐盟的進口商繳。\n\n但買家要算碳排，就會回頭跟工廠要資料。環境部估計台灣大約 2,600 家業者會碰到，多是中小企業。\n\n50 公噸的免繳門檻，算的是買家一年總共進口多少，不是你自己出多少。\n\n家裡或公司有做出口的，客戶開始跟你要碳排資料了嗎？\n\n（資料：環境部氣候變遷署，12/15 查）",
-   "draft_1216": "你家這個月用幾度電？\n\n電價審議會 12/16 決定，下半年電價不調整。\n\n電費單多半兩個月一期，上面寫 1,000 度，等於每月 500 度。立法院要求每月 500 度以下的住宅凍漲到 2028 年 1 月底。這是要求，明年還要再開兩次審議會。\n\n翻一下最近那張電費單，你家是幾度？\n\n（資料：中央社 12/16）",
-   "draft_1217": "核二、核三如果都重啟，台灣的電就夠了嗎？\n\n台電估，四部機組全開大約占台電一年供電的 11%，約 300 億度。\n\n同一時間，晶片業的用電到 2035 年估計會多 580 億度。\n\n時間也要算：核三最快 2028 年，核二再晚一年多，兩座都還要過安全審查。\n\n剩下的電，你覺得該從哪裡來？\n\n（資料：自由時報 11/22、聯合報 7/27、工商時報 12/9）"
-  },
-  {
    "k": "查收錄",
    "d": "2026-12-18",
    "why": "12-18 補要求建立索引 4 篇：nuclear-restart-enough-power、en-nuclear-restart-enough-power、en-cbam-taiwan-sme、en-low-use-homes-taiwan；12-19 複查全部"
+  },
+  {
+   "k": "threads",
+   "d": "2026-12-15",
+   "why": "12-18 12:10 Chrome 的 Threads 仍是登出，畫面只剩按「twpowergo」繼續，留給創辦人登入",
+   "draft_1218": "AI 資料中心到底要多少電？\n\n台電說，已經答應供電給 AI 資料中心 1,441 MW，大約是核三兩部機組裝置容量的四分之三。其中 750 MW 是今年一年加上的。\n\n一棟大型商辦約用 2 MW，同樣大的 AI 資料中心要 20–40 MW。\n\n答應供電不等於已經在用。難的是電能不能送到資料中心那一區。\n\n你住的地方附近，有在蓋資料中心嗎？\n\n（資料：中國時報 10/15、TechNews 12/15）"
+  },
+  {
+   "k": "B 片（AI 資料中心）",
+   "d": "2026-12-18",
+   "why": "22:00 那趟上傳 /home/claude/ai-data-center-power-taiwan_B.mp4（對比開頭：商辦 2 MW vs AI 40 MW），標題建議「一樣大的樓，AI 資料中心用電多 10–20 倍？」，加音樂（不要用 Summer Smile）。影片檔若不在了就用 ops/video/v-ai.html＋r-ai.js 重做"
   }
  ],
  "run": {
-  "d": "2026-12-17",
-  "slot": "22:00 補跑",
-  "ok": true,
-  "why": "中午只缺 B 片（兩支要隔 1 小時以上）；22:00 補上並加音樂，今天成功",
+  "d": "2026-12-18",
+  "slot": "12:00",
+  "ok": false,
+  "why": "中英文章、A 片＋音樂完成；B 片要隔 1 小時以上，排 22:00 補",
   "urls": [
-   "https://tw-power-go.github.io/articles/nuclear-restart-enough-power.html",
-   "https://tw-power-go.github.io/articles/en-nuclear-restart-enough-power.html",
-   "https://youtube.com/shorts/boHKKIV4XRc",
-   "https://youtube.com/shorts/Xom84EJ_tac"
+   "https://tw-power-go.github.io/articles/ai-data-center-power-taiwan.html",
+   "https://tw-power-go.github.io/articles/en-ai-data-center-power-taiwan.html",
+   "https://youtube.com/shorts/vOQwUCkfdlY"
   ]
  },
  "music_used": [
@@ -730,6 +862,11 @@
    "d": "2026-12-17",
    "v": "Xom84EJ_tac",
    "m": "Bike Rides"
+  },
+  {
+   "d": "2026-12-18",
+   "v": "vOQwUCkfdlY",
+   "m": "Summer Smile"
   }
  ],
  "music_missing": 0,
@@ -853,11 +990,34 @@
    "read": "2026-12-17",
    "gsc_to": "2026-12-15",
    "note": "當天上線；要求建立索引超過當日配額，12-18 補"
+  },
+  {
+   "title": "AI 資料中心要用多少電？台灣的電夠嗎？",
+   "url": "https://tw-power-go.github.io/articles/ai-data-center-power-taiwan.html",
+   "d": "2026-12-18",
+   "impr": 0,
+   "clicks": 0,
+   "pos": null,
+   "tag": "⚪",
+   "read": "2026-12-18",
+   "note": "今天上線"
+  },
+  {
+   "title": "How much power do AI data centres need in Taiwan?",
+   "url": "https://tw-power-go.github.io/articles/en-ai-data-center-power-taiwan.html",
+   "d": "2026-12-18",
+   "impr": 0,
+   "clicks": 0,
+   "pos": null,
+   "tag": "⚪",
+   "read": "2026-12-18",
+   "note": "今天上線"
   }
  ],
  "subs": {
-  "d": "2026-12-17",
+  "d": "2026-12-18",
   "zh": 3,
-  "en": "停更"
+  "en": "停更",
+  "vs_prev": "→"
  }
 }
