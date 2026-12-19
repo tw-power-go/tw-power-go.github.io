@@ -1,0 +1,2 @@
+const {chromium}=require('playwright'),fs=require('fs');
+(async()=>{const b=await chromium.launch();const d='/home/claude/work2/f';fs.rmSync(d,{recursive:true,force:true});fs.mkdirSync(d);const p=await b.newPage({viewport:{width:720,height:1280}});p.on('pageerror',e=>console.log(e.message));await p.goto('file:///home/claude/work2/v.html');await p.waitForTimeout(800);for(let i=0;i<30*15.5;i++){await p.evaluate(t=>setT(t),i/30);await p.screenshot({path:`${d}/${String(i).padStart(5,'0')}.jpg`,type:'jpeg',quality:88})}await b.close()})()

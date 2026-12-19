@@ -1,0 +1,42 @@
+<!DOCTYPE html><meta charset="utf-8"><style>
+*{box-sizing:border-box;margin:0}body{width:720px;height:1280px;overflow:hidden;position:relative;background:#ffc400;font-family:"Noto Sans CJK TC",sans-serif;font-weight:900;color:#111}
+#ray{position:absolute;inset:-600px;background:repeating-conic-gradient(#ffd21f 0 9deg,#ffb300 9deg 18deg)}
+.s{position:absolute;left:0;top:0;width:720px;height:1280px}
+.T{position:absolute;left:24px;right:24px;text-align:center;color:#fff;line-height:1.12;-webkit-text-stroke:18px #111;paint-order:stroke fill;filter:drop-shadow(8px 9px 0 #7b3ff2)}
+.T i{font-style:normal;color:#ffe04a}.T u{text-decoration:none;color:#ff2d3d}
+.cap{top:1010px;font-size:60px}
+.box{position:absolute;background:#fff;border:9px solid #111;border-radius:26px;box-shadow:10px 11px 0 #7b3ff2}
+.tag{position:absolute;background:#ff2d3d;color:#fff;border:7px solid #111;border-radius:16px;padding:6px 22px;font-size:40px;white-space:nowrap}
+.src{position:absolute;bottom:56px;left:30px;right:30px;text-align:center;font-size:20px;font-weight:700;color:#3a2a00}
+.bar{position:absolute;bottom:0;background:#111;border-radius:14px 14px 0 0}
+.bl{position:absolute;width:100%;text-align:center}
+.row{position:absolute;left:40px;right:40px;display:flex;justify-content:space-between;align-items:center;font-size:36px;border-bottom:4px dashed #999;height:84px}
+.cell{position:absolute;width:52px;height:46px;border:5px solid #111;border-radius:10px}</style><body><div id="ray"></div><div id="A"></div><script>
+const q=new URLSearchParams(location.search),K=q.get('k')||'A',E=document.getElementById('A'),cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)),ez=x=>1-Math.pow(1-cl(x),3),
+pop=(t,a)=>{const x=cl((t-a)/.28);return x<=0?0:1+Math.sin(x*Math.PI)*.12-(1-ez(x))};
+const CAP=[[1.4,'目標 <i>20 GW</i><br>原本是 2025 年'],[3.0,'現在約 <i>16.3 GW</i><br>還差 <u>3.7 GW</u>'],[4.8,'2025 一整年<br>只多約 <i>1 GW</i>'],[6.4,'照這個速度<br>還要 <u>3–4 年</u>'],[8.1,'送件 <i>80.5 GW</i>'],[9.3,'真的在發電<br><u>15.2 GW</u>'],[10.9,'卡在<br><i>送件 → 發電</i>'],[11.8,'你那區<br>適合裝光電嗎<u>？</u>']];
+const END=12.6;
+const cap=t=>{let r=null;for(const x of CAP)if(t>=x[0])r=x;return r?`<div class="T cap" style="font-size:64px;transform:scale(${pop(t,r[0])})">${r[1]}</div>`:''};
+const box=(t,a,h)=>`<div class="box" style="left:40px;top:330px;width:640px;height:620px;transform:scale(${pop(t,a)})">${h}</div>`;
+function prog(t){const a=ez((t-1.5)/.9),g=ez((t-3.0)/.5),W=480;
+ return box(t,1.2,`<div class="bl" style="top:16px;font-size:44px">光電目標 20 GW</div>`+
+ `<div style="position:absolute;left:70px;top:160px;width:${W}px;height:300px;border:9px solid #111;border-radius:20px;background:#eee;overflow:hidden"><div style="position:absolute;left:0;bottom:0;width:100%;height:${300*16.3/20*a}px;background:#ffc400"></div>${t>3?`<div style="position:absolute;left:0;top:0;width:100%;height:${300*3.7/20*g}px;background:#ff2d3d"></div>`:''}</div>`+
+ `<div class="bl" style="top:${470}px;font-size:64px">${(16.3*a).toFixed(1)} <span style="font-size:34px">GW</span></div>`+
+ (t>3.1?`<div class="tag" style="left:50%;top:180px;font-size:72px;transform:translateX(-50%) rotate(-4deg) scale(${pop(t,3.1)})">差 3.7</div>`:''))}
+function yr(t){const D=[['2024 底',14.22],['2025 底',15.2],['2026-12',16.3]],H=v=>(v-12)*70;
+ return box(t,4.6,`<div class="bl" style="top:16px;font-size:44px">一年多多少？</div>`+D.map((d,i)=>{const k=ez((t-4.8-i*.35)/.5);return `<div style="position:absolute;left:${70+i*180}px;width:140px;bottom:110px;height:${H(d[1])*k}px;background:${i==2?'#ff2d3d':'#7b3ff2'};border:8px solid #111;border-bottom:0;border-radius:14px 14px 0 0"></div><div class="bl" style="left:${40+i*180}px;width:200px;bottom:${118+H(d[1])*k}px;font-size:44px;line-height:1">${d[1]}</div><div class="bl" style="left:${40+i*180}px;width:200px;bottom:40px;font-size:30px">${d[0]}</div>`}).join('')+
+ `<div style="position:absolute;left:30px;right:30px;bottom:102px;height:8px;background:#111"></div>`+
+ (t>6.4?`<div class="tag" style="left:40px;top:110px;background:#111;font-size:46px;transform:rotate(-4deg) scale(${pop(t,6.4)})">一年 ≈ 1 GW</div>`:''))}
+function fun(t){const a=ez((t-8.2)/.6),b=ez((t-9.4)/.6);
+ return box(t,7.9,`<div class="bl" style="top:16px;font-size:44px">2018–2025 光電案</div>`+
+ `<div style="position:absolute;left:60px;top:120px;width:${520*a}px;height:130px;background:#7b3ff2;border:8px solid #111;border-radius:16px"></div><div class="bl" style="top:150px;font-size:56px;color:#fff;-webkit-text-stroke:0">${t>8.4?'送件 80.5 GW':''}</div>`+
+ (t>9.3?`<div style="position:absolute;left:60px;top:330px;width:${520*15.2/80.5*b}px;height:130px;background:#ff2d3d;border:8px solid #111;border-radius:16px"></div><div style="position:absolute;left:190px;top:355px;font-size:56px">發電 15.2</div>`:'')+
+ (t>10?`<div class="tag" style="left:50%;top:500px;background:#111;font-size:40px;transform:translateX(-50%) rotate(-3deg) scale(${pop(t,10)})">不是同一批，但很多還在路上</div>`:''))}
+function last(t){return box(t,10.8,`<div class="bl" style="top:40px;font-size:58px">卡在哪四關</div>`+[['① 土地變更','1'],['② 農業容許','2'],['③ 環評','3'],['④ 接上電網','4']].map((r,i)=>t<10.9+i*.3?'':`<div style="position:absolute;left:30px;right:30px;top:${140+i*112}px;height:96px;border:7px solid #111;border-radius:18px;background:${i==3?'#ffe04a':'#fff'};display:flex;justify-content:space-between;align-items:center;padding:0 24px;font-size:42px;white-space:nowrap;transform:scale(${pop(t,10.9+i*.3)})"><span>${r[0]}</span><span style="width:44px;height:44px;border-radius:50%;background:${i==3?'#ff2d3d':'#7b3ff2'};border:6px solid #111"></span></div>`).join(''))}
+function end(t){const b=t-END,tap=cl((b-1)/.4),pr=b>1.4&&b<1.65?.92:1;return `<div class="T" style="top:120px;font-size:84px;transform:scale(${pop(t,END)})">查你那一區？<br><i>點頭像</i></div><img src="az.jpg" style="position:absolute;left:200px;top:400px;width:320px;height:320px;border-radius:50%;border:12px solid #111;transform:scale(${pr*(b>0?1:0)})">${b>1.4?`<div style="position:absolute;left:${360-170-(b-1.4)*60}px;top:${560-170-(b-1.4)*60}px;width:${340+(b-1.4)*120}px;height:${340+(b-1.4)*120}px;border:10px solid #7b3ff2;border-radius:50%;opacity:${cl(1-(b-1.4)/.9)}"></div>`:''}<svg width="170" height="210" viewBox="0 0 80 100" style="position:absolute;left:${620-tap*230}px;top:${880-tap*260}px"><path d="M28 6c6 0 9 4 9 9v28l26 6c8 2 11 7 10 14l-4 24c-1 6-5 9-11 9H36c-5 0-8-2-11-6L7 66c-3-5 2-11 8-8l5 4V15c0-5 3-9 8-9z" fill="#fff" stroke="#111" stroke-width="6" stroke-linejoin="round"/></svg><div class="T" style="top:880px;font-size:68px;transform:scale(${pop(t,END+.5)})">首頁有地圖連結</div><div class="tag" style="left:50%;top:1010px;transform:translateX(-50%) scale(${pop(t,END+1.6)});font-size:46px">你那區電夠嗎？</div>`}
+window.setT=t=>{document.getElementById('ray').style.transform=`rotate(${t*6}deg)`;let h='';
+ if(t>=END)h=end(t);
+ else if(t<1.2){h=`<div class="T" style="top:120px;font-size:96px">台灣光電</div><div class="T" style="top:290px;font-size:230px;transform:scale(${1+.04*Math.sin(t*9)})"><i>16.3</i></div><div class="T" style="top:550px;font-size:120px"><i>GW</i></div><div class="tag" style="left:50%;top:730px;background:#111;font-size:48px;transform:translateX(-50%)">目標 20 GW</div><div class="T" style="top:860px;font-size:104px">今年達標<u>？</u></div>`}
+ else{h=`<div class="T" style="top:90px;font-size:84px">光電 20GW<br>達標了嗎<u>？</u></div>`;h+=t<4.6?prog(t):t<7.9?yr(t):t<10.8?fun(t):last(t);h+=cap(t)}
+ h+=`<div class="src">來源：能源署 12-04（自由時報）、中央社 2025-01-11、工商時報 2025-12-23；3.7GW、3–4 年為自行推算（12-19 查閱）</div>`;E.innerHTML=h};setT(+q.get('t')||0);
+</script>
