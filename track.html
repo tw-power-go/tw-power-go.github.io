@@ -89,11 +89,13 @@ a{color:var(--gold2)}
 </style>
 <section class="top" aria-label="結構 Outline">
   <div class="goal">
-    <div class="ring" id="ring" style="--v:0%"><span class="num" id="ringNum">0/5<small lang="zh-Hant">推進中</small><small lang="en">moving</small></span></div>
+    <div class="gwrap"><div class="ring" id="ring" style="--v:0%"><span class="num" id="ringNum">0/5<small lang="zh-Hant">推進中</small><small lang="en">moving</small></span></div><small class="rl"><span lang="zh-Hant">五大建設<br>有進度</span><span lang="en">big builds<br>moving</span></small></div>
     <div>
       <div class="tag"><span lang="zh-Hant">目標</span><span lang="en">The goal</span></div>
       <h2><span lang="zh-Hant">台灣真的有電，撐得起 AI 時代</span><span lang="en">Enough power for Taiwan's AI era</span></h2>
       <p><span lang="zh-Hant">電不夠就說不夠，進度落後就寫落後。吵沒有用，進度要公開。</span><span lang="en">If it's short, we say so. If it's late, we write it down. Arguing doesn't add a single kWh.</span></p>
+      <div class="gbars" id="gbars" aria-label="六站進度 Progress by station"></div>
+      <div class="glg"><span><i class="d g"></i><span lang="zh-Hant">有進度</span><span lang="en">moving</span></span><span><i class="d r"></i><span lang="zh-Hant">落後</span><span lang="en">late</span></span><span class="kb">← → <span lang="zh-Hant">換頁</span><span lang="en">pages</span></span></div>
     </div>
   </div>
   <nav class="grid" aria-label="六條追蹤線">
@@ -159,6 +161,73 @@ a{color:var(--gold2)}
 .pane h4{margin:0 0 6px;color:var(--gold2);font-size:15px}
 .pane dl{margin:0}.pane dt{font-weight:700;margin-top:8px}.pane dd{margin:2px 0 0;color:var(--mute)}
 .pane ol{margin:0;padding-left:20px}.pane li{margin:4px 0}
+
+.goal{align-items:flex-start}.goal>div:last-child{flex:1;min-width:0}
+.goal h2{font-size:clamp(15px,1.3vw,20px)}.goal p{font-size:12px}
+.gwrap{flex:none;display:flex;flex-direction:column;align-items:center;gap:4px}.gwrap .rl{font-size:10px;color:var(--mute);text-align:center;line-height:1.2}
+.gbars{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px 8px;margin-top:8px}
+.gbars button{display:flex;flex-direction:column;gap:3px;padding:4px 6px;border:1px solid #2e2a24;border-radius:8px;background:#141216;color:var(--mute);text-align:left;cursor:pointer;transition:.2s}
+.gbars button:hover{border-color:var(--gold);color:#fff;transform:translateY(-2px)}
+.gbars button.on{border-color:var(--gold);color:var(--gold2);box-shadow:0 0 12px #c9a35c55}
+.gbars .bl{font-size:11px;font-weight:900;white-space:nowrap}
+.gbars .bt{display:flex;height:5px;border-radius:3px;background:#2a251c;overflow:hidden}
+.gbars .bt i{display:block;height:100%;background:linear-gradient(90deg,var(--gold3),var(--gold2))}
+.gbars .bt i.lt{background:#e0566b}
+.glg{display:flex;gap:10px;margin-top:6px;font-size:11px;color:var(--mute);align-items:center}
+.glg .d{display:inline-block;width:8px;height:8px;border-radius:2px;margin-right:4px;vertical-align:middle}.glg .g{background:var(--gold2)}.glg .r{background:#e0566b}
+.glg .kb{margin-left:auto;border:1px solid #3a342a;border-radius:6px;padding:0 6px;font-family:Inter,sans-serif}
+.st .n{position:relative;width:42px;height:42px;border-radius:12px}
+.st .n svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linejoin:round;stroke-linecap:round}
+.st .n i{position:absolute;top:-6px;left:-6px;min-width:17px;height:17px;border-radius:9px;background:#0f0e11;border:1px solid var(--gold3);color:var(--gold2);font:900 10px/15px Inter,sans-serif;font-style:normal;text-align:center}
+.st .n em{position:absolute;top:-6px;right:-7px;min-width:16px;height:16px;border-radius:8px;background:#e0566b;color:#fff;font:900 10px/16px Inter,sans-serif;font-style:normal;text-align:center;box-shadow:0 0 8px #e0566b}
+.st>button.t{cursor:pointer}.st>button.t:hover .n{transform:translateY(-3px) scale(1.08);box-shadow:0 0 18px #f0d49a88}
+.st.on .n{animation:pulse 1.8s ease-in-out infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 7px #c9a35c22,0 0 30px #f0d49acc}}
+.st .tt{display:flex;flex-direction:column}
+.st .kv{font:900 clamp(13px,1.1vw,17px)/1.1 Inter,"Noto Sans TC",sans-serif;color:var(--gold2)}
+.st:nth-child(even) .kv{color:#cdb8ff}
+.st:not(.on) .tt{opacity:.85}
+.subs button{display:inline-flex;align-items:center;gap:5px;cursor:pointer;transition:.18s}
+.subs button:hover{border-color:var(--gold);color:#fff;transform:translateY(-1px)}
+.subs button .c{min-width:16px;height:16px;border-radius:8px;background:#26222b;color:var(--mute);font:800 10px/16px Inter,sans-serif;text-align:center}
+.subs button.on .c{background:#000;color:#f0d49a}
+.wire{top:38px}.spark{top:31px}
+@media(max-width:820px){.gbars{grid-template-columns:repeat(6,minmax(0,1fr));gap:3px}.gbars .bl{font-size:10px}.glg{display:none}}
+@media(max-height:520px) and (max-width:900px){.goal p,.goal h2,.goal .tag,.glg{display:none}.top{grid-template-columns:minmax(0,1fr) minmax(0,2.2fr);padding-top:4px}.gbars{grid-template-columns:repeat(2,1fr);margin:0}.st .n{width:32px;height:32px}.st .n svg{width:18px;height:18px}.subs{margin-top:2px}.subs button{min-height:22px;padding:1px 7px;font-size:11px}.st .kv{display:none}}
+@media (prefers-reduced-motion:reduce){.st.on .n{animation:none}}
+
+@media(max-width:820px),(max-height:520px) and (max-width:900px){
+.top{grid-template-columns:1fr!important;gap:6px;padding:6px 10px 4px!important}
+.goal{padding:6px 10px;align-items:center;gap:10px}
+.goal .tag,.goal p,.glg,.gbars,.gwrap .rl{display:none!important}
+.goal h2{margin:0;font-size:15px!important;display:block!important}
+.ring{width:44px!important}.ring::before{inset:5px}.ring span{font-size:13px}.ring span small{display:none}
+.grid{padding:6px 6px 44px}
+.sts{grid-template-columns:repeat(6,minmax(0,1fr))!important;gap:2px}
+.st>button.t{flex-direction:column;gap:2px;align-items:center;text-align:center}
+.st .n{width:34px!important;height:34px!important;border-radius:10px}.st .n svg{width:19px!important;height:19px!important}
+.st .tt{font-size:12px!important;padding:0!important;background:none!important;align-items:center}.st .kv{display:none!important}
+.st:not(.on) .subs{display:none}
+.st.on .subs{position:absolute;left:6px;right:6px;bottom:6px;margin:0;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
+.st.on .subs::-webkit-scrollbar{display:none}
+.st.on .subs button{flex:none;min-height:30px!important;font-size:12.5px!important}
+.wire,.spark{display:none!important}
+.sts,.st{position:static!important}.grid{position:relative!important}
+}
+
+@media(max-width:820px),(max-height:520px) and (max-width:900px){
+.work{display:grid!important;grid-template-rows:auto minmax(0,1fr);overflow:hidden!important;min-height:0}
+.left{min-height:0!important}
+.cards{display:flex!important;flex:none!important;overflow-x:auto!important;overflow-y:hidden!important;scroll-snap-type:x mandatory;gap:8px;padding-bottom:4px;scrollbar-width:none}
+.cards::-webkit-scrollbar{display:none}
+.card{flex:0 0 74%;scroll-snap-align:start}
+.right{min-height:0!important;overflow:auto!important}
+}
+@media(max-height:520px) and (max-width:900px){
+.work{grid-template-rows:none;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr)}
+.goal{display:none!important}.top{padding-top:2px!important}.st>button.t{flex-direction:row;gap:4px}.st .n{width:28px!important;height:28px!important}.grid{padding:4px 6px 38px}
+.card p,#hl .who{display:none}.card{flex-basis:46%;padding:8px 10px;gap:3px}.card .big{font-size:22px}
+}
 </style>
 <footer class="rows">
   <div class="row" id="r1">
@@ -299,8 +368,11 @@ let L='zh',cur=[0,0],sel=0;
 const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const tx=v=>esc(typeof v==='object'?v[L]:v);
+const ICO={"0": "<path d=\"M3 16h18l-2 4H5z\"/><path d=\"M6 16V9h5v7M11 12h5l2 4\"/><path d=\"M8 9V5h1v4\"/>", "1": "<path d=\"M4 21V11l5 3V11l5 3V7h6v14z\"/><path d=\"M15 7V3h3v4\"/>", "2": "<path d=\"M12 2l-5 20M12 2l5 20M8 9h8M7 14h10M5 6h14\"/>", "3": "<path d=\"M4 17a8 8 0 0 1 16 0\"/><path d=\"M12 17l4-5\"/><circle cx=\"12\" cy=\"17\" r=\"1.2\"/>", "4": "<path d=\"M9 3v5M15 3v5M6 8h12v3a6 6 0 0 1-12 0z\"/><path d=\"M12 17v4\"/>", "5": "<path d=\"M3 11l9-7 9 7\"/><path d=\"M5 10v10h14V10\"/><rect x=\"10\" y=\"14\" width=\"4\" height=\"6\"/>"};
+const KEY=['97%','53%','43','11%','49.7億','89萬'];
+const cnt=(i,b)=>S[i].subs.reduce((a,u)=>a+u.cards.filter(c=>!b||c.b===b).length,0);
 function nav(){
- $('sts').innerHTML=S.map((s,i)=>`<div class="st${i===cur[0]?' on':''}"><button class="t" data-s="${i}" data-u="0"><span class="n">${s.id}</span><span class="tt">${tx(s.t)}</span></button><div class="subs">${s.subs.map((u,j)=>`<button data-s="${i}" data-u="${j}" class="${i===cur[0]&&j===cur[1]?'on':''}">${tx(u.t)}</button>`).join('')}</div></div>`).join('');
+ $('sts').innerHTML=S.map((s,i)=>`<div class="st${i===cur[0]?' on':''}"><button class="t" data-s="${i}" data-u="0"><span class="n"><svg viewBox="0 0 24 24" aria-hidden="true">${ICO[i]}</svg><i>${s.id}</i>${cnt(i,'late')?`<em title="落後 late">${cnt(i,'late')}</em>`:''}</span><span class="tt">${tx(s.t)}<b class="kv">${KEY[i]}</b></span></button><div class="subs">${s.subs.map((u,j)=>`<button data-s="${i}" data-u="${j}" class="${i===cur[0]&&j===cur[1]?'on':''}">${tx(u.t)}<span class="c">${u.cards.length}</span></button>`).join('')}</div></div>`).join('');
  requestAnimationFrame(()=>{const n=$('sts').querySelectorAll('.n')[cur[0]],g=$('sts').parentElement;if(!n)return;const a=n.getBoundingClientRect(),b=g.getBoundingClientRect();$('spark').style.left=(a.left-b.left+a.width/2-9)+'px'});
 }
 function page(){
@@ -313,9 +385,11 @@ function det(){
  const c=S[cur[0]].subs[cur[1]].cards[sel],d=c.d;
  $('detail').innerHTML=`<h3>${tx(c.t)}</h3><p class="q">${tx(d.q)}</p>${d.k.length?`<div class="kpis">${d.k.map(k=>`<div class="kpi"><div class="v">${tx(k[0])}</div><div class="l">${tx(k[1])}</div></div>`).join('')}</div>`:''}${d.tl.length?`<ol class="tl">${d.tl.map(t=>`<li class="${t[2]?'next':''}"><b>${tx(t[0])}</b>${tx(t[1])}</li>`).join('')}</ol>`:''}<div class="src">${L==='zh'?'資料來源（查閱 2026-12-15 至 12-20）：':'Sources (accessed 15–20 Dec 2026): '}${d.src.length?d.src.map(s=>`<a href="${esc(s[1])}" target="_blank" rel="noopener">${esc(s[0])}</a>`).join('、'):(L==='zh'?'本站方法說明':'Site method')}</div>`;
 }
+function bars(){$('gbars').innerHTML=S.map((st,i)=>{const t=cnt(i),g=cnt(i,'go'),l=cnt(i,'late');return `<button data-s="${i}" class="${i===cur[0]?'on':''}" title="${tx(st.t)}"><span class="bl">${i+1} ${tx(st.t)}</span><span class="bt"><i style="width:${g/t*100}%"></i><i class="lt" style="width:${l/t*100}%"></i></span></button>`}).join('')}
 function ring(){const c=S[1].subs.find(u=>u.t.zh==='五大追蹤').cards,ok=c.filter(x=>x.b==='go').length;$('ring').style.setProperty('--v',ok/c.length*100+'%');$('ringNum').firstChild.nodeValue=ok+'/'+c.length}
-function go(s,u,c=0){cur=[s,u];sel=c;history.replaceState(null,'','#s'+(s+1)+'-'+(u+1));nav();page()}
-function lang(l){L=l;document.documentElement.dataset.lang=l;document.documentElement.lang=l==='zh'?'zh-Hant-TW':'en';$('bZh').setAttribute('aria-pressed',l==='zh');$('bEn').setAttribute('aria-pressed',l==='en');try{localStorage.setItem('pg-lang',l)}catch(e){}nav();page()}
+function go(s,u,c=0){cur=[s,u];sel=c;history.replaceState(null,'','#s'+(s+1)+'-'+(u+1));nav();page();bars()}
+function lang(l){setTimeout(()=>{try{bars()}catch(e){}});L=l;document.documentElement.dataset.lang=l;document.documentElement.lang=l==='zh'?'zh-Hant-TW':'en';$('bZh').setAttribute('aria-pressed',l==='zh');$('bEn').setAttribute('aria-pressed',l==='en');try{localStorage.setItem('pg-lang',l)}catch(e){}nav();page()}
+$('gbars').addEventListener('click',e=>{const b=e.target.closest('button');if(b)go(+b.dataset.s,0)});
 $('sts').addEventListener('click',e=>{const b=e.target.closest('button');if(b)go(+b.dataset.s,+b.dataset.u)});
 $('cards').addEventListener('click',e=>{const b=e.target.closest('.card');if(!b)return;sel=+b.dataset.c;$('cards').querySelectorAll('.card').forEach((x,i)=>x.classList.toggle('on',i===sel));det()});
 $('bZh').onclick=()=>lang('zh');$('bEn').onclick=()=>lang('en');
@@ -325,8 +399,8 @@ addEventListener('keydown',e=>{if(e.key==='Escape')document.querySelectorAll('.r
 addEventListener('resize',nav);
 function fromHash(){const m=location.hash.match(/^#s(\d)-(\d)(?:-c(\d))?$/);if(m&&S[m[1]-1]&&S[m[1]-1].subs[m[2]-1]){cur=[m[1]-1,m[2]-1];const c=+(m[3]||0);sel=S[cur[0]].subs[cur[1]].cards[c]?c:0}}
 let saved='zh';try{saved=localStorage.getItem('pg-lang')||'zh'}catch(e){}
-if(!location.hash)cur=[0,0];fromHash();ring();lang(saved);
-addEventListener('hashchange',()=>{fromHash();nav();page()});
+if(!location.hash)cur=[0,0];fromHash();ring();lang(saved);bars();
+addEventListener('hashchange',()=>{fromHash();nav();page();bars()});
 }
 </script>
 <script>(function(){try{var S='powergo',q=location.search;if(/[?&]nt=1/.test(q))localStorage.setItem('vc-nt','1');if(localStorage.getItem('vc-nt'))return;var d=new Date().toLocaleDateString('sv-SE',{timeZone:'Asia/Taipei'}),k='vc-'+S+'-'+d;if(localStorage.getItem(k))return;localStorage.setItem(k,'1');fetch('https://script.google.com/macros/s/AKfycbwaaGDeiywcLvpfQLHhl3dVi9zabM7cCq-796dW2G9WqoSPL6oQMo26179zSe8xPeps/exec',{method:'POST',mode:'no-cors',keepalive:true,body:JSON.stringify({s:S})});}catch(e){}})();</script>
