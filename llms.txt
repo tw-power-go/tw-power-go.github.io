@@ -4,7 +4,7 @@
 
 - 首頁（全台 368 鄉鎮市區地圖：建設、沒人常住的住宅比率、工業用電、跳電回報、綠電討論）：https://tw-power-go.github.io/
 - 追蹤細節（六條線：供電、建設、電價、碳費與節能、空屋與綠電、誰在推動）：https://tw-power-go.github.io/track.html
-- 最新（2026-12-04）：太陽光電約 16.3GW，離 20GW 還差約 3.7GW，能源署改衝屋頂型：https://tw-power-go.github.io/track.html#s5-2-c0
+- 最新（2026-12-04）：太陽光電約 16.3GW，離 20GW 還差約 3.7GW，能源署改衝屋頂型：https://tw-power-go.github.io/track.html#s2-4-c0
 - 2026-12-15：離岸風電第三期 3-3 選商結果公布，大肚一號第一序位，目標 2031 年併網：https://tw-power-go.github.io/track.html
 - 文章：https://tw-power-go.github.io/articles/
   - 台灣有多少空屋？89 萬宅每月用電不到 60 度：https://tw-power-go.github.io/articles/low-use-homes-taiwan.html
