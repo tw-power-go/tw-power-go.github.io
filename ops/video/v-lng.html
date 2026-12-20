@@ -1,0 +1,38 @@
+<!DOCTYPE html><meta charset="utf-8"><style>
+*{box-sizing:border-box;margin:0}body{width:720px;height:1280px;overflow:hidden;position:relative;background:radial-gradient(circle at 50% 58%,#14244a,#060a16 72%);font-family:"Noto Sans CJK TC",sans-serif;font-weight:900;color:#fff}
+.T{position:absolute;left:24px;right:24px;text-align:center;line-height:1.14;-webkit-text-stroke:14px #000;paint-order:stroke fill;text-shadow:0 6px 18px rgba(0,0,0,.6)}
+.T i{font-style:normal;color:#ffd21f}.T u{text-decoration:none;color:#ff4d4d}
+.src{position:absolute;bottom:40px;left:30px;right:30px;text-align:center;font-size:21px;font-weight:700;color:#9fb3d9}
+.big{position:absolute;left:0;right:0;text-align:center;font-family:Inter,"Noto Sans CJK TC";line-height:1}
+#map{position:absolute;left:150px;top:300px}
+</style><body><svg id="map" width="420" height="700" viewBox="0 0 300 500"><path d="M210,17 L237,38 L268,56 L249,114 L252,135 L221,198 L200,281 L163,371 L132,434 L125,490 L111,485 L94,424 L53,392 L32,337 L39,274 L63,198 L88,156 L132,86 L156,52 L194,34 Z" fill="#0f1d3d" stroke="#4fe3ff" stroke-width="2.5"/><g id="dots"></g></svg><div id="A"></div><script>
+const E=document.getElementById('A'),D=document.getElementById('dots'),M=document.getElementById('map'),cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)),ez=x=>1-Math.pow(1-cl(x),3),
+pop=(t,a)=>{const x=cl((t-a)/.28);return x<=0?0:1+Math.sin(x*Math.PI)*.12-(1-ez(x))};
+// 接收站：台中、永安（亮），觀塘（暗）
+const ST=[[78,178,'台中'],[66,368,'永安']];
+const CAP=[[0,'台灣的天然氣<br>剩<i>幾天</i>？'],[1.4,'現在法定<br>至少 <i>11 天</i>'],[3.0,'1 月 1 日起<br>要 <u>14 天</u>'],[4.7,'中油預估 2027<br>平均只有 <i>11.4</i>'],[6.9,'3 座接收站<br>已超過<u>設計量</u>'],[8.9,'台電的電<br><i>53.3%</i> 燒天然氣'],[10.7,'<i>每天早上</i><br>都要守住 <u>14</u>']];
+const END=12.3;
+const cap=t=>{let r=null;for(const x of CAP)if(t>=x[0])r=x;return r?`<div class="T" style="top:${t<1.4?120:96}px;font-size:${t<1.4?84:70}px;transform:scale(${r[0]==0?1:pop(t,r[0])})">${r[1]}</div>`:''};
+function setT(t){let h='';M.style.opacity=t<END?1:0;
+ // 地圖亮點
+ let g='';const lit=t>=6.9&&t<END;ST.forEach((s,i)=>{const k=lit?ez((t-6.9-i*.25)/.4):0.25;g+=`<circle cx=${s[0]} cy=${s[1]} r=${8+6*k} fill="#ffd21f" opacity="${.35+.65*k}"/>`;if(lit){const rr=(t*40+i*20)%60;g+=`<circle cx=${s[0]} cy=${s[1]} r=${14+rr} fill="none" stroke="#ffd21f" stroke-width="2" opacity="${(1-rr/60)*.8}"/><text x=${s[0]+24} y=${s[1]+6} font-size="20" fill="#fff" font-weight="900">${s[2]}</text>`}});
+ g+=`<circle cx=150 cy=78 r=6 fill="#4fe3ff" opacity=".5"/>`;D.innerHTML=g;
+ if(t<END){h+=cap(t);
+  // 大數字
+  if(t>=1.4&&t<3.0)h+=`<div class="big" style="top:640px;font-size:250px;color:#ffd21f;transform:scale(${pop(t,1.4)})">11<span style="font-size:70px"> 天</span></div>`;
+  if(t>=3.0&&t<4.7){const n=11+Math.round(3*ez((t-3.1)/.6));h+=`<div class="big" style="top:640px;font-size:270px;color:#ff4d4d;transform:scale(${pop(t,3.0)})">${n}<span style="font-size:70px"> 天</span></div>`}
+  if(t>=4.7&&t<6.9){const a=ez((t-4.9)/.6),W=520;h+=`<div style="position:absolute;left:100px;top:640px;width:${W}px">
+   <div style="font-size:34px;margin-bottom:6px">法定 14 天</div><div style="height:70px;width:${W}px;background:#ff4d4d;border-radius:12px"></div>
+   <div style="font-size:34px;margin:26px 0 6px">中油預估 11.4 天</div><div style="height:70px;width:${W*11.4/14*a}px;background:#ffd21f;border-radius:12px"></div>
+   ${t>5.6?`<div style="margin-top:24px;font-size:64px;color:#ff4d4d;transform:scale(${pop(t,5.6)})">差 2.6 天</div>`:''}</div>`}
+  if(t>=8.9&&t<10.7){const a=ez((t-9)/.7);h+=`<div class="big" style="top:660px;font-size:220px;color:#ffd21f">${(53.3*a).toFixed(1)}<span style="font-size:80px">%</span></div><div class="big" style="top:900px;font-size:36px;color:#cfe">2025 年 台電系統燃氣發電</div>`}
+  if(t>=10.7)h+=`<div class="big" style="top:660px;font-size:120px;color:#fff;transform:scale(${pop(t,10.7)})"><span style="color:#ffd21f">11.4</span> → <span style="color:#ff4d4d">14</span></div>`;
+  h+=`<div class="src">來源：經濟部公告、審計部（中油預估）、能源署、台電｜報新聞、中央社、風傳媒 2026</div>`;
+ }else{const k=pop(t,END),tap=((t-END-.6)%1.2+1.2)%1.2,press=tap<.25;
+  h+=`<div class="T" style="top:150px;font-size:72px;transform:scale(${k})">查你那一區<i>？</i></div>
+  <div style="position:absolute;left:210px;top:420px;width:300px;height:300px;border-radius:50%;overflow:hidden;border:10px solid #ffd21f;box-shadow:0 0 50px #ffd21f88;transform:scale(${k*(press?.93:1)})"><img src="az.jpg" style="width:100%;height:100%;object-fit:cover"></div>
+  <div style="position:absolute;left:400px;top:${640-(press?0:30)}px;font-size:150px;transform:rotate(-15deg)">👆</div>
+  <div class="T" style="top:820px;font-size:64px;transform:scale(${pop(t,END+.4)})">點頭像<br><i>首頁有地圖連結</i></div>`}
+ E.innerHTML=h}
+setT(0);
+</script>
