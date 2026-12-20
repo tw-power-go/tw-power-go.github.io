@@ -99,6 +99,12 @@
    "t": "台灣光電 20GW 目標會達標嗎？（16.3GW、差 3.7GW、2025 只多 1GW、送件 80.5 vs 發電 15.2）",
    "url": "https://youtube.com/shorts/NdB8rp2MwBQ",
    "page": "articles/solar-20gw-target-taiwan.html"
+  },
+  {
+   "d": "2026-12-20",
+   "t": "台灣天然氣存量剩幾天？（法定 11→14 天、2024 實際 10.9、中油舊預估 2027 11.4、每天早上 8 點的底線）",
+   "url": "https://youtube.com/shorts/aT85K5nFg9U",
+   "page": "articles/lng-reserve-days-taiwan.html"
   }
  ],
  "log": [
@@ -367,6 +373,32 @@
     "複查索引：cbam、low-use-homes、carbon-fee 中文 4 天 0 曝光"
    ],
    "fix": "影片規則 V7：一天 1 支、不做 A／B。前三名 電價 12.83% 1,288、核三 2028 1,208、核電 11% 1,188，全是政策題＋具體數字＋期限；AI 資料中心兩支 0／13 次，題目離民眾遠。今天往前三名靠：選有官方目標與期限的光電 20GW，數字開頭 16.3GW。旁觀意見採用：答案句改成「照官方數字推算，今年底很難」標明是推算；註明 20GW 出自經濟部光電推動目標；80.5 與 15.2 不同批已註明。下次可做「高雄工業區屋頂光電」給工廠老闆。Search Console 28 天：點擊 1、曝光 3（首頁 1 點擊）。"
+  },
+  {
+   "d": "2026-12-20",
+   "slot": "12:00",
+   "done": [
+    "天然氣存量中英文章（ChatGPT、Gemini、Grok 三家 2 輪）",
+    "Shorts aT85K5nFg9U 公開＋Sunny Travel，背景 B 深色地圖",
+    "補各片觀看、Search Console 28 天、seo_plan 10 題",
+    "追蹤：12/16 電價審議（已在電費文）、核三安檢 18–24 個月（12/9）、ETS 試行平台 12/11 上線、天然氣存量 12/16 質詢"
+   ],
+   "stuck": [
+    {
+     "id": "threads",
+     "why": "Chrome 的 Threads 仍登出"
+    },
+    {
+     "id": "upload",
+     "why": "Chrome 上傳第一次按「完成」只存成草稿／私人，要從「編輯草稿」重進瀏覽權限選公開再按「發布」，看到「影片已發布」"
+    }
+   ],
+   "next": [
+    "22:00 確認 aT85K5nFg9U 音軌在、補 24 小時觀看",
+    "12-23 起讀 aT85K5nFg9U 的「選擇觀看的比例」寫進 bgtest",
+    "12-21 背景 C（文件證據）"
+   ],
+   "fix": "前三名：電價 12.83% 1,288、核二核三 11% 1,262、核三 2028 1,208，都是政策題＋具體數字＋期限；光電 16.3GW 一天 136 次、平均觀看 89%（往上走）；AI 資料中心 0／38 最差。今天選有法定期限（1/1 起 14 天）＋新聞熱度（12/16 質詢）的天然氣存量，數字開頭＋問句。背景改 B 深色地圖。旁觀採用：永安標明高雄、觀塘桃園；「只有 10.9」改「約 10.9」避免評價語氣。下一篇可補「天然氣與電價、碳費的關係」給工廠老闆。"
   }
  ],
  "channel_en": {
@@ -473,6 +505,45 @@
     },
     "note": "只有 ChatGPT 一家；Gemini、Grok 本趟未開（時間優先給成功標準），不算完整辯論"
    }
+  },
+  {
+   "d": "2026-12-20",
+   "slug": "lng-reserve-days-taiwan",
+   "en": "en-lng-reserve-days-taiwan",
+   "t": "台灣天然氣存量剩幾天？1 月 1 日起法定要 14 天",
+   "station": "能源",
+   "short": "aT85K5nFg9U",
+   "debate": {
+    "d": "2026-12-20",
+    "ais": [
+     "ChatGPT",
+     "Gemini",
+     "Grok"
+    ],
+    "rounds": 2,
+    "idea": "14 天是每天早上 8 點的底線不是平均；中油說戰後有時 12–14 天，但 2024 平均 10.9、舊預估 2027 11.4，1 月起要看最低那天",
+    "killed": [
+     {
+      "idea": "接收站卸收是真正瓶頸（ChatGPT）",
+      "why": "超過 100% 是年平均口徑，不等於無法卸船，因果證據不足"
+     },
+     {
+      "idea": "法定跳升＋儲槽工期錯配推給中小廠氣價風險（Gemini）",
+      "why": "氣價傳導沒有數據"
+     },
+     {
+      "idea": "接收站長期超載（Grok）",
+      "why": "單看利用率已有人寫，留作輔助數字"
+     }
+    ],
+    "score": {
+     "原創": "5–6（三家）",
+     "可查證": "6–9",
+     "有人搜": "9",
+     "能追蹤": "4–8"
+    },
+    "claude": "三家都說合成版原創偏低、且實際天數沒有每日公開；改成「底線 vs 平均」框架、11.4 標明舊預估、利用率標明出處，追蹤改為質詢／考成／審計報告出現時記錄"
+   }
   }
  ],
  "shorts": [
@@ -511,7 +582,7 @@
    "views_24h": 20,
    "views_7d": null,
    "views": 40,
-   "views_asof": "2026-12-19 09:10",
+   "views_asof": "2026-12-20 12:07",
    "views_21h": 19,
    "avg_watched": "144%"
   },
@@ -524,8 +595,8 @@
    "style_note": "數字開頭（11%＋100 格圖）",
    "views_24h": 1087,
    "views_7d": null,
-   "views": 1188,
-   "views_asof": "2026-12-19 09:10",
+   "views": 1262,
+   "views_asof": "2026-12-20 12:07",
    "views_9h": 946
   },
   {
@@ -538,7 +609,7 @@
    "views_24h": 4,
    "views_7d": null,
    "views": 4,
-   "views_asof": "2026-12-19 09:10",
+   "views_asof": "2026-12-20 12:07",
    "views_14h": 3
   },
   {
@@ -573,7 +644,7 @@
     ]
    },
    "views": 0,
-   "views_asof": "2026-12-19 09:10",
+   "views_asof": "2026-12-20 12:07",
    "views_11h": 0
   },
   {
@@ -603,8 +674,8 @@
      }
     ]
    },
-   "views": 13,
-   "views_asof": "2026-12-19 09:10"
+   "views": 38,
+   "views_asof": "2026-12-20 12:07"
   },
   {
    "d": "2026-12-19",
@@ -612,7 +683,7 @@
    "ch": "zh",
    "topic": "光電 20GW 目標",
    "style_note": "數字開頭（16.3 GW 大字＋目標 20GW 進度條、年增長條、送件 vs 發電）",
-   "views_24h": null,
+   "views_24h": 136,
    "views_7d": null,
    "title": "台灣光電目標 20GW，還差 3.7GW？",
    "music": "Spring In My Step",
@@ -639,6 +710,48 @@
      {
       "n": 7,
       "why": "發片後未停留互動 10 分鐘（時間留給音樂與文章）"
+     }
+    ]
+   },
+   "views": 108,
+   "views_asof": "2026-12-20 12:07",
+   "views_24h_note": "發布後 1 天 2 小時，分析頁 136、平均觀看 89%"
+  },
+  {
+   "d": "2026-12-20",
+   "id": "aT85K5nFg9U",
+   "ch": "zh",
+   "topic": "天然氣存量 14 天",
+   "style_note": "問句開頭＋深色台灣地圖亮台中、永安接收站，大數字 11→14、11.4 vs 14 長條",
+   "bg": "B",
+   "title": "台灣天然氣存量剩幾天？1 月起法定要 14 天",
+   "music": "Sunny Travel",
+   "tags": [
+    "天然氣",
+    "能源安全",
+    "台灣電力",
+    "LNG",
+    "安全存量"
+   ],
+   "views_24h": null,
+   "views_7d": null,
+   "check7": {
+    "ok": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "miss": [
+     {
+      "n": 5,
+      "why": "看到「影片已發布」，檢查仍在跑沒等到「未發現任何問題」"
+     },
+     {
+      "n": 7,
+      "why": "沒停留互動 10 分鐘"
      }
     ]
    }
@@ -971,13 +1084,78 @@
     "followers": null,
     "insights": "讀不到（Chrome 的 Threads 仍登出）"
    }
+  },
+  {
+   "d": "2026-12-20",
+   "at": "12:06",
+   "visits_today": 1,
+   "visits_2026-12-19": 5,
+   "visits_2026-12-18": 7,
+   "yt": {
+    "subs": 4,
+    "views_28d": 4100,
+    "views_48h": 352,
+    "top": 1288,
+    "monthly_viewers": 1349,
+    "new_viewers": "99%",
+    "from_threads": "讀不到（資料不足）",
+    "single": {
+     "NdB8rp2MwBQ": 108,
+     "N5cVWRWw3ME": 38,
+     "vOQwUCkfdlY": 0,
+     "boHKKIV4XRc": 1262,
+     "Xom84EJ_tac": 4,
+     "l__58D4UZvA": 40,
+     "j5IPEnOFdyI": 290,
+     "buKLQbtm_e4": 1288,
+     "Zd4V0dppPJQ": 1208
+    },
+    "asof": "28 天到 2026-12-18；單片 2026-12-20 12:07"
+   },
+   "yt_en": "停更",
+   "gsc": {
+    "asof": "28 天到 2026-12-18",
+    "clicks": 1,
+    "impr": 11,
+    "pos": 6.5,
+    "pages": {
+     "/": [
+      1,
+      1
+     ],
+     "electricity-bill-500-kwh": [
+      0,
+      5
+     ],
+     "low-use-homes-taiwan": [
+      0,
+      3
+     ],
+     "en-taiwan-carbon-fee": [
+      0,
+      2
+     ]
+    }
+   },
+   "votes": 0,
+   "renew": 0,
+   "leads": {
+    "home": 0,
+    "biz": 0,
+    "vendor": 0
+   },
+   "outages24h": 0,
+   "threads": {
+    "followers": "0（公開頁）",
+    "insights": "讀不到（Chrome 的 Threads 仍登出）"
+   }
   }
  ],
  "gate": {
-  "d": "2026-12-19",
+  "d": "2026-12-20",
   "passed": false,
-  "web": "7／1,000（12-18 全天）",
-  "yt_day": "單片最高 1,288",
+  "web": "5／1,000（12-19 全天）",
+  "yt_day": "28 天 4,100（日均約 146）",
   "streak_days": 0,
   "top_video": "1,288／10,000"
  },
@@ -998,21 +1176,25 @@
   },
   {
    "k": "threads",
-   "d": "2026-12-19",
-   "why": "12-19 09:20 Chrome 的 Threads 仍是登出，留給創辦人登入",
-   "draft_1218": "AI 資料中心到底要多少電？\n\n台電說，已經答應供電給 AI 資料中心 1,441 MW，大約是核三兩部機組裝置容量的四分之三。其中 750 MW 是今年一年加上的。\n\n一棟大型商辦約用 2 MW，同樣大的 AI 資料中心要 20–40 MW。\n\n答應供電不等於已經在用。難的是電能不能送到資料中心那一區。\n\n你住的地方附近，有在蓋資料中心嗎？\n\n（資料：中國時報 10/15、TechNews 12/15）",
-   "draft_1219": "台灣的光電，目標 20GW，現在做到多少？\n\n能源署 12/4 說：約 16.3GW，還差約 3.7GW。2025 年一整年只多了約 1GW。\n\n業者統計，2018 到 2025 年送件 80.5GW，真的在發電的 15.2GW。很多案子卡在土地、農業容許、環評、接電網。\n\n你家或你工廠的屋頂，有人來問過裝光電嗎？\n\n（資料：自由時報 12/4、工商時報 2025/12/23）"
+   "d": "2026-12-20",
+   "why": "Chrome 的 Threads 仍登出，留給創辦人登入",
+   "draft_1220": "台灣的天然氣，存量剩幾天？\n\n現在法定至少 11 天，2027 年 1 月 1 日起要 14 天，而且是每天早上 8 點都要到，不是平均。\n\n2024 年中油實際平均約 10.9 天；審計部報告引中油舊預估，2027 年約 11.4 天。\n\n台電系統一半以上的電靠燒天然氣。你覺得存量要幾天才夠？\n\n（資料：經濟部公告、行政院考成報告、審計部；報新聞 12/17）"
+  },
+  {
+   "k": "音軌複查",
+   "d": "2026-12-20",
+   "why": "aT85K5nFg9U 已存 Sunny Travel，編輯器處理中，22:00 確認音軌在"
   }
  ],
  "run": {
-  "d": "2026-12-19",
-  "slot": "12:00（09:07 提早觸發）",
+  "d": "2026-12-20",
+  "slot": "12:00",
   "ok": true,
-  "why": "中英光電文章上線、Shorts NdB8rp2MwBQ 公開＋Spring In My Step（編輯器顯示處理中）。長片暫停不做",
+  "why": "中英天然氣存量文章上線（三方辯論 2 輪）、Shorts aT85K5nFg9U 公開（背景 B）＋Sunny Travel（編輯處理中）",
   "urls": [
-   "https://tw-power-go.github.io/articles/solar-20gw-target-taiwan.html",
-   "https://tw-power-go.github.io/articles/en-solar-20gw-target-taiwan.html",
-   "https://youtube.com/shorts/NdB8rp2MwBQ"
+   "https://tw-power-go.github.io/articles/lng-reserve-days-taiwan.html",
+   "https://tw-power-go.github.io/articles/en-lng-reserve-days-taiwan.html",
+   "https://youtube.com/shorts/aT85K5nFg9U"
   ]
  },
  "music_used": [
@@ -1075,6 +1257,11 @@
    "d": "2026-12-19",
    "v": "NdB8rp2MwBQ",
    "m": "Spring In My Step"
+  },
+  {
+   "d": "2026-12-20",
+   "v": "aT85K5nFg9U",
+   "m": "Sunny Travel"
   }
  ],
  "music_missing": 0,
@@ -1238,6 +1425,24 @@
    "clicks": 0,
    "pos": null,
    "tag": "⚪"
+  },
+  {
+   "title": "台灣天然氣存量剩幾天？1 月 1 日起法定要 14 天",
+   "url": "https://tw-power-go.github.io/articles/lng-reserve-days-taiwan.html",
+   "d": "2026-12-20",
+   "impr": null,
+   "clicks": null,
+   "pos": null,
+   "tag": "⚪ 新"
+  },
+  {
+   "title": "How many days of natural gas does Taiwan have? From Jan 1 the legal floor is 14",
+   "url": "https://tw-power-go.github.io/articles/en-lng-reserve-days-taiwan.html",
+   "d": "2026-12-20",
+   "impr": null,
+   "clicks": null,
+   "pos": null,
+   "tag": "⚪ 新"
   }
  ],
  "subs": {
@@ -1246,5 +1451,60 @@
   "en": "停更",
   "vs_prev": "→",
   "2026-12-19": 4
- }
+ },
+ "bgtest": [
+  {
+   "d": "2026-12-20",
+   "v": "aT85K5nFg9U",
+   "type": "B",
+   "shown": null,
+   "chose": null,
+   "avgpct": null,
+   "views": null,
+   "read_after": "2026-12-23 12:00 之後"
+  }
+ ],
+ "seo_plan": [
+  {
+   "t": "台灣天然氣存量剩幾天？",
+   "st": "done 2026-12-20"
+  },
+  {
+   "t": "電價 2027 年 3 月會漲嗎？（應有 4.142 vs 3.7823、住宅每度吸收 1.39 元）",
+   "why": "12/16 新決議＋下次 3 月審議，電費文已有 5 曝光"
+  },
+  {
+   "t": "台灣碳交易 ETS 什麼時候開始？（2027-03 試行拍賣、19 家 127 廠、無真實金流）",
+   "why": "12/11 平台上線，工廠老闆會搜"
+  },
+  {
+   "t": "碳費 2.5 萬噸門檻：我的工廠要繳嗎？",
+   "why": "變現階梯主力受眾"
+  },
+  {
+   "t": "台電備轉容量率怎麼看？跳電前會亮什麼燈？",
+   "why": "對應今日供電站"
+  },
+  {
+   "t": "台灣天然氣從哪裡來？卡達、澳洲、美國各多少",
+   "why": "接續今天的題，追 Hormuz 34%"
+  },
+  {
+   "t": "台中電廠 2030 無煤可能嗎？",
+   "why": "12/9 經長說有挑戰"
+  },
+  {
+   "t": "強韌電網 5,645 億在做什麼？",
+   "why": "變電、輸電站"
+  },
+  {
+   "t": "台電 2026 年會虧損嗎？711 億撥補之後",
+   "why": "電價延伸"
+  },
+  {
+   "t": "屋頂光電工廠划算嗎？（高雄工業區）",
+   "why": "上次旁觀建議"
+  }
+ ],
+ "seo_plan_note": "2026-12-20 由 Claude 依新聞與 Search Console 排出（未經三方辯論排序；每題寫之前仍照 seo-ai-debate）"
 }

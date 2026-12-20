@@ -82,5 +82,13 @@
    "link_clicks": null,
    "note": "Chrome 仍登出，未發文未互動"
   }
+ ],
+ "log": [
+  {
+   "d": "2026-12-20",
+   "slot": "12:00",
+   "status": "Chrome 的 Threads 登出，未發文未互動",
+   "draft_topic": "天然氣存量 14 天"
+  }
  ]
 }
