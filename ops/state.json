@@ -105,6 +105,12 @@
    "t": "台灣天然氣存量剩幾天？（法定 11→14 天、2024 實際 10.9、中油舊預估 2027 11.4、每天早上 8 點的底線）",
    "url": "https://youtube.com/shorts/aT85K5nFg9U",
    "page": "articles/lng-reserve-days-taiwan.html"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "備轉容量率綠燈，為什麼還會停電？（2025 綠燈 342 天、303 時備轉 24.61% 仍 549 萬戶停電、2025-09-17 夜間約 4%、2029 夜間備用容量率預估 7.1%）",
+   "url": "https://youtube.com/shorts/JPO4joP7Xkw",
+   "page": "articles/operating-reserve-green-light-blackout.html"
   }
  ],
  "log": [
@@ -434,6 +440,33 @@
     "12-23 起讀 aT85K5nFg9U 選擇觀看比例"
    ],
    "fix": "切頻道改用 Studio 右上頭像 → 切換帳戶，比 channel_switcher 穩（其他項目排程會在同一個 Chrome 切走）"
+  },
+  {
+   "d": "2026-12-21",
+   "slot": "12:00",
+   "done": [
+    "備轉容量率中英文章（ChatGPT、Gemini、Grok 2 輪）",
+    "Shorts JPO4joP7Xkw 公開＋Statement，背景 B 深色地圖",
+    "追蹤：12/18 台電送核二再運轉計畫、12/21 核安會說明審查流程，已寫進 track 核二卡",
+    "IndexNow 送 4 個網址"
+   ],
+   "stuck": [
+    {
+     "id": "threads",
+     "why": "Chrome 的 Threads 仍登出"
+    },
+    {
+     "id": "taipower-csv",
+     "why": "台電未來二個月供需預測 CSV 在瀏覽器會變下載、工作區連不到，沒抓到 12 月預測數字"
+    }
+   ],
+   "next": [
+    "22:00 確認 JPO4joP7Xkw 音軌在、補 24 小時觀看",
+    "12-22 背景 C（文件證據）",
+    "12-23 起讀 aT85K5nFg9U 選擇觀看比例",
+    "seo_plan 第 3 題 南電北送 或 第 2 題 AI 資料中心升級"
+   ],
+   "fix": "前三名仍是電價 1,288、核電 1,281、核三 1,208（政策題＋具體數字＋期限）；aT85K5nFg9U 天然氣 24 小時 48 次（深色 B 第 1 支），光電 156。今天選 seo_plan 第 1 題，數字開頭改成「綠燈 vs 停電」反差問句。旁觀採用：「只剩」改「為」、「只回答」改「只反映」、影片「問題是電送不到」改「其中一個原因」；工廠老闆要的 UPS／需量反應清單留給下一篇需量反應。12/20 用 B、今天照單日規則也用 B，12/22 起 C。"
   }
  ],
  "channel_en": {
@@ -579,6 +612,70 @@
     },
     "claude": "三家都說合成版原創偏低、且實際天數沒有每日公開；改成「底線 vs 平均」框架、11.4 標明舊預估、利用率標明出處，追蹤改為質詢／考成／審計報告出現時記錄"
    }
+  },
+  {
+   "d": "2026-12-21",
+   "slug": "operating-reserve-green-light-blackout",
+   "lang": "zh",
+   "url": "https://tw-power-go.github.io/articles/operating-reserve-green-light-blackout.html",
+   "topic": "備轉容量率綠燈為什麼還會停電",
+   "station": "s4",
+   "short": "JPO4joP7Xkw",
+   "debate": {
+    "d": "2026-12-21",
+    "ais": [
+     "ChatGPT",
+     "Gemini",
+     "Grok"
+    ],
+    "rounds": 2,
+    "idea": "綠燈只反映當天全台總量；另看晚上（2029 夜間備用容量率 7.1%）、電送不送得到（303 備轉 24.61% 仍停電）、同時少幾部大機組（2025-09-17 約 4%）",
+    "killed": [
+     "2021 年 513「可快速啟動只 2%」：查不到官方來源（ChatGPT 指出）",
+     "夜尖峰 <10% 117 天：只有 PChome 轉述，查不到官方（Grok 提出）",
+     "Gemini 爬坡速度與續航力：有道理但缺公開數字，留作下篇（儲能、需量反應）"
+    ],
+    "score": {
+     "原創": "7–8",
+     "可查證": 9,
+     "有人搜": 9,
+     "能追蹤": 8
+    },
+    "note": "ChatGPT 第 2 輪沒送出（輸入框清空），只評了第 1 輪；Gemini 指出備轉公式只扣當下已停機機組，已改寫"
+   },
+   "indexnow": "2026-12-21"
+  },
+  {
+   "d": "2026-12-21",
+   "slug": "en-operating-reserve-green-light-blackout",
+   "lang": "en",
+   "url": "https://tw-power-go.github.io/articles/en-operating-reserve-green-light-blackout.html",
+   "topic": "備轉容量率綠燈為什麼還會停電",
+   "station": "s4",
+   "short": "JPO4joP7Xkw",
+   "debate": {
+    "d": "2026-12-21",
+    "ais": [
+     "ChatGPT",
+     "Gemini",
+     "Grok"
+    ],
+    "rounds": 2,
+    "idea": "綠燈只反映當天全台總量；另看晚上（2029 夜間備用容量率 7.1%）、電送不送得到（303 備轉 24.61% 仍停電）、同時少幾部大機組（2025-09-17 約 4%）",
+    "killed": [
+     "2021 年 513「可快速啟動只 2%」：查不到官方來源（ChatGPT 指出）",
+     "夜尖峰 <10% 117 天：只有 PChome 轉述，查不到官方（Grok 提出）",
+     "Gemini 爬坡速度與續航力：有道理但缺公開數字，留作下篇（儲能、需量反應）"
+    ],
+    "score": {
+     "原創": "7–8",
+     "可查證": 9,
+     "有人搜": 9,
+     "能追蹤": 8
+    },
+    "note": "ChatGPT 第 2 輪沒送出（輸入框清空），只評了第 1 輪；Gemini 指出備轉公式只扣當下已停機機組，已改寫"
+   },
+   "indexnow": "2026-12-21"
   }
  ],
  "shorts": [
@@ -630,8 +727,8 @@
    "style_note": "數字開頭（11%＋100 格圖）",
    "views_24h": 1087,
    "views_7d": null,
-   "views": 1262,
-   "views_asof": "2026-12-20 12:07",
+   "views": 1281,
+   "views_asof": "2026-12-21 12:08",
    "views_9h": 946
   },
   {
@@ -644,7 +741,7 @@
    "views_24h": 4,
    "views_7d": null,
    "views": 4,
-   "views_asof": "2026-12-20 12:07",
+   "views_asof": "2026-12-21 12:08",
    "views_14h": 3
   },
   {
@@ -679,7 +776,7 @@
     ]
    },
    "views": 0,
-   "views_asof": "2026-12-20 12:07",
+   "views_asof": "2026-12-21 12:08",
    "views_11h": 0
   },
   {
@@ -709,8 +806,8 @@
      }
     ]
    },
-   "views": 38,
-   "views_asof": "2026-12-20 12:07"
+   "views": 45,
+   "views_asof": "2026-12-21 12:08"
   },
   {
    "d": "2026-12-19",
@@ -748,8 +845,8 @@
      }
     ]
    },
-   "views": 108,
-   "views_asof": "2026-12-20 12:07",
+   "views": 156,
+   "views_asof": "2026-12-21 12:08",
    "views_24h_note": "發布後 1 天 2 小時，分析頁 136、平均觀看 89%"
   },
   {
@@ -768,7 +865,7 @@
     "LNG",
     "安全存量"
    ],
-   "views_24h": null,
+   "views_24h": 48,
    "views_7d": null,
    "check7": {
     "ok": [
@@ -792,8 +889,45 @@
    },
    "views_13h": 49,
    "avgpct_13h": 78.5,
-   "views_asof": "2026-12-21 01:40",
-   "music_ok": "2026-12-21 01:40 編輯器音訊軌在"
+   "views_asof": "2026-12-21 12:08",
+   "music_ok": "2026-12-21 01:40 編輯器音訊軌在",
+   "views": 48
+  },
+  {
+   "d": "2026-12-21",
+   "id": "JPO4joP7Xkw",
+   "ch": "zh",
+   "topic": "備轉容量率綠燈為什麼還會停電",
+   "style_note": "問句開頭＋深色台灣地圖：綠燈亮點→342 天→高雄興達紅點 24.61%→549 萬戶→南往北虛線打叉→2026–2029 夜間備用容量率長條→片尾點頭像",
+   "bg": "B",
+   "title": "備轉容量率綠燈，為什麼還會停電？",
+   "music": "Statement",
+   "tags": [
+    "備轉容量率",
+    "停電",
+    "台灣電力",
+    "夜尖峰",
+    "電網"
+   ],
+   "views_24h": null,
+   "views_7d": null,
+   "check7": {
+    "ok": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "miss": [
+     {
+      "n": 7,
+      "why": "發片後未停留互動 10 分鐘（時間用在音樂與狀態檔）"
+     }
+    ]
+   },
+   "music_ok": "2026-12-21 12:30 送出儲存，看到「編輯的影片正在處理中」；22:00 再確認音軌"
   }
  ],
  "shorts_en": [
@@ -1188,6 +1322,76 @@
     "followers": "0（公開頁）",
     "insights": "讀不到（Chrome 的 Threads 仍登出）"
    }
+  },
+  {
+   "d": "2026-12-21",
+   "at": "12:08",
+   "visits_2026-12-20": 6,
+   "visits_today": 1,
+   "yt": {
+    "subs": 4,
+    "top": 1288,
+    "single": {
+     "JPO4joP7Xkw": 0,
+     "aT85K5nFg9U": 48,
+     "NdB8rp2MwBQ": 156,
+     "N5cVWRWw3ME": 45,
+     "vOQwUCkfdlY": 0,
+     "boHKKIV4XRc": 1281,
+     "Xom84EJ_tac": 4,
+     "l__58D4UZvA": 40,
+     "j5IPEnOFdyI": 290,
+     "buKLQbtm_e4": 1288,
+     "Zd4V0dppPJQ": 1208
+    },
+    "from_threads": "讀不到（沒進分析頁）",
+    "asof": "單片 2026-12-21 12:08"
+   },
+   "yt_en": "停更",
+   "gsc": {
+    "asof": "28 天到 2026-12-19",
+    "clicks": 1,
+    "impr": 18,
+    "pos": 6.9,
+    "pages": {
+     "/": [
+      1,
+      2
+     ],
+     "electricity-bill-500-kwh": [
+      0,
+      6
+     ],
+     "en-taiwan-carbon-fee": [
+      0,
+      4
+     ],
+     "low-use-homes-taiwan": [
+      0,
+      3
+     ],
+     "cbam-taiwan-sme": [
+      0,
+      2
+     ],
+     "en-electricity-bill-500-kwh": [
+      0,
+      1
+     ]
+    }
+   },
+   "votes": 0,
+   "renew": 0,
+   "leads": {
+    "home": 0,
+    "biz": 0,
+    "vendor": 0
+   },
+   "outages24h": 0,
+   "threads": {
+    "followers": "0（公開頁）",
+    "insights": "讀不到（Chrome 的 Threads 仍登出）"
+   }
   }
  ],
  "gate": {
@@ -1216,19 +1420,20 @@
   {
    "k": "threads",
    "d": "2026-12-21",
-   "why": "12-21 01:40 再查：Chrome 的 Threads 仍登出（頁面出現「繼續以 twpowergo 登入」），留給創辦人登入",
-   "draft_1220": "台灣的天然氣，存量剩幾天？\n\n現在法定至少 11 天，2027 年 1 月 1 日起要 14 天，而且是每天早上 8 點都要到，不是平均。\n\n2024 年中油實際平均約 10.9 天；審計部報告引中油舊預估，2027 年約 11.4 天。\n\n台電系統一半以上的電靠燒天然氣。你覺得存量要幾天才夠？\n\n（資料：經濟部公告、行政院考成報告、審計部；報新聞 12/17）"
+   "why": "12-21 12:10 再查：Chrome 的 Threads 仍登出，留給創辦人登入",
+   "draft_1220": "台灣的天然氣，存量剩幾天？\n\n現在法定至少 11 天，2027 年 1 月 1 日起要 14 天，而且是每天早上 8 點都要到，不是平均。\n\n2024 年中油實際平均約 10.9 天；審計部報告引中油舊預估，2027 年約 11.4 天。\n\n台電系統一半以上的電靠燒天然氣。你覺得存量要幾天才夠？\n\n（資料：經濟部公告、行政院考成報告、審計部；報新聞 12/17）",
+   "draft_1221": "備轉容量率綠燈，就不會停電嗎？\n\n2025 年台電有 342 天是綠燈（備轉 10% 以上）。\n\n但 2022 年 3 月 3 日，備轉有 24.61%，還是約 549 萬戶停電，其中一個原因是電送不到。\n\n經濟部預估，太陽下山後的夜間備用容量率，2029 年是 7.1%。\n\n你家上一次停電是什麼時候？\n\n（資料：台電年報、經濟部供需報告、公視、中央社）"
   }
  ],
  "run": {
-  "d": "2026-12-20",
+  "d": "2026-12-21",
   "slot": "12:00",
   "ok": true,
-  "why": "中英天然氣存量文章上線（三方辯論 2 輪）、Shorts aT85K5nFg9U 公開（背景 B）＋Sunny Travel（編輯處理中）",
+  "why": "中英備轉容量率文章上線（三方辯論 2 輪）、Shorts JPO4joP7Xkw 公開（背景 B）＋Statement（處理中，22:00 確認音軌）",
   "urls": [
-   "https://tw-power-go.github.io/articles/lng-reserve-days-taiwan.html",
-   "https://tw-power-go.github.io/articles/en-lng-reserve-days-taiwan.html",
-   "https://youtube.com/shorts/aT85K5nFg9U"
+   "https://tw-power-go.github.io/articles/operating-reserve-green-light-blackout.html",
+   "https://tw-power-go.github.io/articles/en-operating-reserve-green-light-blackout.html",
+   "https://youtube.com/shorts/JPO4joP7Xkw"
   ]
  },
  "music_used": [
@@ -1296,6 +1501,11 @@
    "d": "2026-12-20",
    "v": "aT85K5nFg9U",
    "m": "Sunny Travel"
+  },
+  {
+   "d": "2026-12-21",
+   "v": "JPO4joP7Xkw",
+   "m": "Statement"
   }
  ],
  "music_missing": 0,
@@ -1479,14 +1689,7 @@
    "tag": "⚪ 新"
   }
  ],
- "subs": {
-  "d": "2026-12-18",
-  "zh": 3,
-  "en": "停更",
-  "vs_prev": "→",
-  "2026-12-19": 4,
-  "2026-12-21": 4
- },
+ "subs": 4,
  "bgtest": [
   {
    "d": "2026-12-20",
@@ -1497,6 +1700,16 @@
    "avgpct": null,
    "views": null,
    "read_after": "2026-12-23 12:00 之後"
+  },
+  {
+   "d": "2026-12-21",
+   "v": "JPO4joP7Xkw",
+   "type": "B",
+   "shown": null,
+   "chose": null,
+   "avgpct": null,
+   "views": null,
+   "read_after": "2026-12-24 12:30 之後"
   }
  ],
  "seo_plan": {
@@ -1508,7 +1721,9 @@
     "zh": "台灣備轉容量夠，為什麼還可能缺電？",
     "en": "Taiwan's reserve margin looks fine — so why can power still run short?",
     "st": "s4",
-    "type": "new"
+    "type": "new",
+    "done": "2026-12-21",
+    "slug": "operating-reserve-green-light-blackout"
    },
    {
     "n": 2,
