@@ -1,0 +1,36 @@
+<!DOCTYPE html><meta charset="utf-8"><style>
+*{box-sizing:border-box;margin:0}body{width:720px;height:1280px;overflow:hidden;position:relative;background:radial-gradient(circle at 50% 58%,#14244a,#060a16 72%);font-family:"Noto Sans CJK TC",sans-serif;font-weight:900;color:#fff}
+.T{position:absolute;left:24px;right:24px;text-align:center;line-height:1.14;-webkit-text-stroke:14px #000;paint-order:stroke fill;text-shadow:0 6px 18px rgba(0,0,0,.6)}
+.T i{font-style:normal;color:#ffd21f}.T u{text-decoration:none;color:#ff4d4d}.T g{color:#3ee07a}
+.src{position:absolute;bottom:40px;left:30px;right:30px;text-align:center;font-size:21px;font-weight:700;color:#9fb3d9}
+.big{position:absolute;left:0;right:0;text-align:center;font-family:Inter,"Noto Sans CJK TC";line-height:1;-webkit-text-stroke:10px #000;paint-order:stroke fill}
+#map{position:absolute;left:150px;top:300px}
+</style><body><svg id="map" width="420" height="700" viewBox="0 0 300 500"><path d="M210,17 L237,38 L268,56 L249,114 L252,135 L221,198 L200,281 L163,371 L132,434 L125,490 L111,485 L94,424 L53,392 L32,337 L39,274 L63,198 L88,156 L132,86 L156,52 L194,34 Z" fill="#0f1d3d" stroke="#4fe3ff" stroke-width="2.5"/><g id="dots"></g></svg><div id="A"></div><script>
+const E=document.getElementById('A'),D=document.getElementById('dots'),M=document.getElementById('map'),cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)),ez=x=>1-Math.pow(1-cl(x),3),
+pop=(t,a)=>{const x=cl((t-a)/.28);return x<=0?0:1+Math.sin(x*Math.PI)*.12-(1-ez(x))};
+const CAP=[[0,'備轉<g>綠燈</g><br>為什麼還會<u>停電</u>？'],[1.4,'2025 年綠燈<br><i>342 天</i>'],[3.2,'2022/3/3 備轉<br><i>24.61%</i>'],[5.0,'還是有<br><u>549 萬戶</u>停電'],[6.9,'其中一個原因<br>電<u>送不到</u>'],[8.4,'太陽下山後<br>2029 年預估 <u>7.1%</u>'],[10.6,'綠燈之外<br>要看<i>晚上</i>和<i>電網</i>']];
+const END=12.4;
+const cap=t=>{let r=null;for(const x of CAP)if(t>=x[0])r=x;return r?`<div class="T" style="top:${t<1.4?110:96}px;font-size:${t<1.4?82:70}px;transform:scale(${r[0]==0?1:pop(t,r[0])})">${r[1]}</div>`:''};
+function setT(t){let h='';M.style.opacity=t<END?(t>=8.4&&t<10.6?.25:1):0;
+ let g='';
+ // 興達（高雄）
+ const HX=70,HY=372,NX=200,NY=48;
+ if(t<1.4||(t>=1.4&&t<3.2)){const k=.6+.4*Math.sin(t*6);g+=`<circle cx=150 cy=240 r=${46+6*k} fill="#3ee07a" opacity=".85"/><circle cx=150 cy=240 r=${70+20*k} fill="none" stroke="#3ee07a" stroke-width="4" opacity=".5"/>`}
+ if(t>=3.2&&t<8.4){const k=ez((t-3.3)/.4);g+=`<circle cx=${HX} cy=${HY} r=${6+8*k} fill="#ff4d4d"/>`;const rr=(t*45)%70;g+=`<circle cx=${HX} cy=${HY} r=${14+rr} fill="none" stroke="#ff4d4d" stroke-width="3" opacity="${(1-rr/70)*.9}"/><text x=${HX+22} y=${HY+8} font-size="22" fill="#fff" font-weight="900">興達</text>`}
+ if(t>=6.9&&t<8.4){const a=ez((t-6.9)/.8);const x=HX+(NX-HX)*a,y=HY+(NY-HY)*a;g+=`<line x1=${HX} y1=${HY} x2=${x} y2=${y} stroke="#ffd21f" stroke-width="6" stroke-dasharray="14 10"/>`;if(a>.95)g+=`<text x=${NX-40} y=${NY+40} font-size="46" fill="#ff4d4d" font-weight="900">✕</text><circle cx=${NX} cy=${NY} r=10 fill="#ffd21f"/>`}
+ D.innerHTML=g;
+ if(t<END){h+=cap(t);
+  if(t>=1.4&&t<3.2)h+=`<div class="big" style="top:700px;font-size:240px;color:#3ee07a;transform:scale(${pop(t,1.4)})">${Math.round(342*ez((t-1.5)/.7))}<span style="font-size:70px"> 天</span></div>`;
+  if(t>=3.2&&t<5.0)h+=`<div class="big" style="top:930px;font-size:170px;color:#3ee07a;transform:scale(${pop(t,3.2)})">24.61<span style="font-size:80px">%</span></div>`;
+  if(t>=5.0&&t<6.9)h+=`<div class="big" style="top:930px;font-size:180px;color:#ff4d4d;transform:scale(${pop(t,5.0)})">549<span style="font-size:70px"> 萬戶</span></div>`;
+  if(t>=8.4&&t<10.6){const Y=[['2026',12.8],['2027',12.5],['2028',8.0],['2029',7.1]];let s='';Y.forEach((y,i)=>{const a=ez((t-8.6-i*.25)/.5),W=440*y[1]/12.8*a;s+=`<div style="display:flex;align-items:center;gap:14px;margin:16px 0"><span style="width:110px;font-size:40px">${y[0]}</span><div style="height:70px;width:${W}px;background:${y[1]<10?'#ff4d4d':'#ffd21f'};border-radius:12px"></div><span style="font-size:44px;color:${y[1]<10?'#ff4d4d':'#ffd21f'}">${a>.9?y[1]+'%':''}</span></div>`});h+=`<div style="position:absolute;left:50px;top:470px;width:640px">${s}<div style="font-size:30px;color:#cfe;margin-top:18px">夜間備用容量率（經濟部預估）</div></div>`}
+  if(t>=10.6)h+=`<div class="big" style="top:640px;font-size:130px;color:#fff;transform:scale(${pop(t,10.6)})">🌙 ＋ ⚡</div>`;
+  h+=`<div class="src">來源：台電 114 年電業年報、經濟部電力供需報告、公視、中央社、聯合報</div>`;
+ }else{const k=pop(t,END),tap=((t-END-.6)%1.2+1.2)%1.2,press=tap<.25;
+  h+=`<div class="T" style="top:150px;font-size:72px;transform:scale(${k})">查你那一區<i>？</i></div>
+  <div style="position:absolute;left:210px;top:420px;width:300px;height:300px;border-radius:50%;overflow:hidden;border:10px solid #ffd21f;box-shadow:0 0 50px #ffd21f88;transform:scale(${k*(press?.93:1)})"><img src="az.jpg" style="width:100%;height:100%;object-fit:cover"></div>
+  <div style="position:absolute;left:400px;top:${640-(press?0:30)}px;font-size:150px;transform:rotate(-15deg)">👆</div>
+  <div class="T" style="top:820px;font-size:64px;transform:scale(${pop(t,END+.4)})">點頭像<br><i>首頁有地圖連結</i></div>`}
+ E.innerHTML=h}
+setT(0);
+</script>
