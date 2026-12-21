@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>備轉容量率綠燈，為什麼還會停電？｜Power Go</title>
+<meta name="description" content="台電 2025 年有 342 天備轉容量率 10% 以上（綠燈），但綠燈只看當天全台總量。還要看三件事：晚上（2029 年夜間備用容量率預估 7.1%）、電送不送得到（303 停電時備轉 24.61%）、同時少幾部大機組。">
+<link rel="canonical" href="https://tw-power-go.github.io/articles/operating-reserve-green-light-blackout.html">
+<link rel="alternate" hreflang="zh-Hant-TW" href="https://tw-power-go.github.io/articles/operating-reserve-green-light-blackout.html">
+<link rel="alternate" hreflang="en" href="https://tw-power-go.github.io/articles/en-operating-reserve-green-light-blackout.html">
+<meta property="og:title" content="備轉容量率綠燈，為什麼還會停電？｜Power Go"><meta property="og:description" content="台電 2025 年有 342 天備轉容量率 10% 以上（綠燈），但綠燈只看當天全台總量。還要看三件事：晚上（2029 年夜間備用容量率預估 7.1%）、電送不送得到（303 停電時備轉 24.61%）、同時少幾部大機組。"><meta property="og:type" content="article"><meta property="og:url" content="https://tw-power-go.github.io/articles/operating-reserve-green-light-blackout.html">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@700;900&family=Noto+Sans+TC:wght@500;900&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "備轉容量率綠燈，為什麼還會停電？", "description": "台電 2025 年有 342 天備轉容量率 10% 以上（綠燈），但綠燈只看當天全台總量。還要看三件事：晚上（2029 年夜間備用容量率預估 7.1%）、電送不送得到（303 停電時備轉 24.61%）、同時少幾部大機組。", "datePublished": "2026-12-21", "dateModified": "2026-12-21", "inLanguage": "zh-Hant-TW", "mainEntityOfPage": "https://tw-power-go.github.io/articles/operating-reserve-green-light-blackout.html", "author": {"@type": "Organization", "name": "Power Go", "url": "https://tw-power-go.github.io/"}, "publisher": {"@type": "Organization", "name": "Power Go"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "備轉容量率綠燈，為什麼還會停電？", "acceptedAnswer": {"@type": "Answer", "text": "綠燈只代表當天全台可調度的發電比最高用電多 10% 以上。停電常常是電送不到（電網事故）或同時少了好幾部大機組，例如 2022-03-03 備轉 24.61%，仍有約 549 萬戶停電。"}}, {"@type": "Question", "name": "備轉容量率和備用容量率差在哪？", "acceptedAnswer": {"@type": "Answer", "text": "備轉容量率是每天的實際餘裕，已扣除當下正在歲修或故障停機的機組（之後才突然跳機的，要等事故發生才會反映）；備用容量率是規劃未來幾年用的預估。經濟部預估的 2029 年夜間 7.1% 是備用容量率。"}}, {"@type": "Question", "name": "晚上比白天容易缺電嗎？", "acceptedAnswer": {"@type": "Answer", "text": "白天最高用電比較高，但有光電幫忙；太陽下山後光電退場，要靠燃氣、燃煤、水力和儲能，所以夜尖峰比較吃緊。經濟部預估 2026–2035 年夜尖峰用電每年成長約 2.7%，高於整體的 2.5%。"}}, {"@type": "Question", "name": "2028、2029 年會缺電嗎？", "acceptedAnswer": {"@type": "Answer", "text": "經濟部預估夜間備用容量率 2028 年 8.0%、2029 年 7.1%，台電說仍有 300 萬瓩以上，約等於兩部大型機組。會不會不夠，要看新機組能不能如期上線、用電成長和事故，我們會照日期追蹤。"}}]}]}</script>
+<style>
+:root{--bg:#0b0b0c;--gold:#c9a35c;--gold2:#f0d49a;--gold3:#7a5e30;--pur:#9a7bd8;--pur2:#d9c8ff;--ink:#f4efe4;--mute:#a49d8f;color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html,body{height:100%;margin:0}
+body{height:100dvh;overflow:hidden;display:flex;flex-direction:column;background:radial-gradient(900px 600px at 80% 0%,#2a2036,transparent 60%),var(--bg);color:var(--ink);font:clamp(15px,.75vw + 1.05vh,23px)/1.6 "Noto Sans TC",Inter,sans-serif;padding:0 clamp(14px,3vw,48px)}
+a{color:var(--gold2)}button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--gold2);outline-offset:2px}
+.bar{display:flex;align-items:center;gap:10px;padding:10px 0}
+.logo{font:900 1.05em Inter,sans-serif;color:var(--gold2);text-decoration:none}.logo i{display:inline-block;width:.6em;height:1em;margin-right:6px;vertical-align:-.15em;background:var(--gold2);clip-path:polygon(60% 0,0 58%,45% 58%,30% 100%,100% 38%,55% 38%)}
+.sp{flex:1}.pill{border:2px solid var(--gold3);border-radius:99px;padding:4px 14px;font-weight:700;text-decoration:none;font-size:.85em;color:var(--ink)}
+.route{position:relative;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;padding:6px 0 10px}
+.route::before{content:"";position:absolute;left:4%;right:4%;top:24px;height:4px;background:#2a2520;border-radius:2px}
+.route .fillr{position:absolute;left:4%;top:24px;height:4px;background:linear-gradient(90deg,var(--gold),var(--pur));border-radius:2px;transition:width .4s}
+.route button{position:relative;background:none;border:0;display:flex;flex-direction:column;align-items:center;gap:4px;font-weight:900;font-size:.8em;color:var(--mute)}
+.route button i{font:900 1.05em Inter;font-style:normal;width:2.2em;height:2.2em;border-radius:12px;display:grid;place-items:center;background:#151316;border:2px solid #2f2a24}
+.route button.on{color:var(--gold2)}.route button.on i{background:var(--gold);color:#120d05;border-color:var(--gold);box-shadow:0 0 20px #c9a35c88}
+.route button.done i{border-color:var(--gold3);color:var(--gold2)}
+.eyebrow{color:var(--pur2);font-weight:900;font-size:.8em;margin:0}
+h1{margin:0 0 8px;font-weight:900;font-size:clamp(22px,2.4vw,40px);line-height:1.15}
+.stage{flex:1;min-height:0;display:flex}
+.st{display:none;flex:1;min-height:0;flex-direction:column;gap:10px;animation:in .35s both}
+.st.on{display:flex}
+@keyframes in{from{opacity:0;transform:translateY(8px)}}
+.card{flex:1;min-height:0;overflow:auto;background:#141216;border:2px solid #2a2520;border-radius:18px;padding:clamp(14px,1.6vw,26px)}
+.card.ans{border-color:var(--gold);display:flex;flex-direction:column;justify-content:center}
+.ans p.big{font-weight:900;font-size:clamp(1.2em,1.5vw + .6vh,2em);line-height:1.45;margin:0 0 12px}
+.ans mark{background:none;color:var(--gold2)}
+.jump{display:flex;flex-wrap:wrap;gap:8px}
+.jump button{border:2px solid var(--gold3);background:#1b1812;border-radius:12px;padding:6px 14px;font-weight:900}
+.nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px;align-content:stretch;flex:1}
+.n{background:#141216;border:2px solid #2a2520;border-radius:16px;padding:12px 14px;display:flex;flex-direction:column;justify-content:center}
+.n b{font:900 2em/1 Inter,sans-serif;color:var(--gold2)}.n.p b{color:var(--pur2)}
+.n span{font-weight:700}.n small{color:var(--mute);font-size:.72em}
+.steps{display:flex;gap:10px;flex:1;min-height:0}
+.steps nav{display:flex;flex-direction:column;gap:6px}
+.steps nav button{width:2.6em;height:2.6em;border-radius:12px;border:2px solid #2f2a24;background:#151316;font:900 1em Inter}
+.steps nav button.on{background:var(--pur);border-color:var(--pur);color:#fff}
+.steps .card h2,.faq .card h2{margin:0 0 8px;font-size:1.15em}
+.steps .card p,.faq .card p{margin:0 0 8px}
+.one{display:none}.one.on{display:block}
+.faq{display:flex;gap:10px;flex:1;min-height:0}
+.faq nav{display:flex;flex-direction:column;gap:6px;max-width:36%}
+.faq nav button{text-align:left;border:2px solid #2f2a24;background:#151316;border-radius:12px;padding:8px 12px;font-weight:700;font-size:.85em}
+.faq nav button.on{border-color:var(--gold);color:var(--gold2)}
+.next{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;flex:1}
+.next a{display:flex;flex-direction:column;justify-content:center;gap:6px;text-decoration:none;background:#141216;border:2px solid var(--gold3);border-radius:18px;padding:16px;color:var(--ink)}
+.next a b{font-size:1.15em;color:var(--gold2)}.next a.pu{border-color:var(--pur)}.next a.pu b{color:var(--pur2)}
+.src{font-size:.68em;color:var(--mute);margin:0}
+.foot{display:flex;justify-content:space-between;padding:8px 0 12px;font-weight:900}
+.foot button{background:none;border:0;color:var(--gold2)}
+@media(max-width:700px){.route button span{display:none}.steps,.faq{flex-direction:column}.steps nav,.faq nav{flex-direction:row;max-width:none;flex-wrap:wrap}.faq nav button{width:2.6em;height:2.6em;padding:0;text-align:center;font:900 1em Inter}.faq nav button .q{display:none}.faq nav button .qn{display:inline!important}.nums{grid-template-columns:repeat(2,minmax(0,1fr))}.n b{font-size:1.5em}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head>
+<body>
+<header class="bar"><a class="logo" href="../"><i></i>Power Go</a><span class="sp"></span><a class="pill" href="./">文章</a><a class="pill" href="en-operating-reserve-green-light-blackout.html">EN</a></header>
+<nav class="route" aria-label="文章段落"><div class="fillr"></div><button type="button"><i>1</i><span>答案</span></button><button type="button"><i>2</i><span>關鍵數字</span></button><button type="button"><i>3</i><span>怎麼看</span></button><button type="button"><i>4</i><span>常問</span></button><button type="button"><i>5</i><span>下一步</span></button></nav>
+<p class="eyebrow">供需</p>
+<h1>備轉容量率綠燈，為什麼還會停電？</h1>
+<main class="stage">
+<section class="st" id="p1"><div class="card ans"><p class="big">綠燈不等於不會停電。台電 2025 年有 <mark>342 天</mark>備轉容量率在 10% 以上，但它只反映「當天全台可調度的發電，比最高用電多幾 %」。還要另外看三件事：<mark>太陽下山後</mark>（經濟部預估 2029 年夜間備用容量率為 <mark>7.1%</mark>）、<mark>電送不送得到</mark>（2022-03-03 備轉 <mark>24.61%</mark>，仍約 549 萬戶停電）、<mark>同時少幾部大機組</mark>（2025-09-17 少 290 萬瓩，夜間備轉掉到約 4%）。</p><div class="jump"><button type="button" data-go="1">關鍵數字 →</button><button type="button" data-go="2">怎麼看 →</button><button type="button" data-go="4">下一步 →</button></div></div><p class="src">資料來源（查閱 2026-12-21）：<a href="https://hc1.taipower.com.tw/media/qh5lxxaq/114年電業年報.pdf" rel="noopener" target="_blank">台電 114 年電業年報</a>、<a href="https://ec.ltn.com.tw/article/paper/1759427" rel="noopener" target="_blank">自由時報 2026-06-19（經濟部供需報告 342 天）</a>、<a href="https://www.cna.com.tw/news/afe/202509160127.aspx" rel="noopener" target="_blank">中央社 2025-09-16（公式與燈號）</a>、<a href="https://udn.com/news/story/7238/9011775" rel="noopener" target="_blank">聯合報 2025-09-17（夜間約 4%）</a>、<a href="https://news.pts.org.tw/article/570143" rel="noopener" target="_blank">公視 2022-03-03（24.61%）</a>、<a href="https://www.cna.com.tw/news/aipl/202203290028.aspx" rel="noopener" target="_blank">中央社 2022-03-29（行政院報告）</a>、<a href="https://udn.com/news/story/7238/9608655" rel="noopener" target="_blank">聯合報（經濟部供需報告：夜尖峰 2.7%、2029 年 7.1%）</a>、<a href="https://udn.com/news/story/6656/9838503" rel="noopener" target="_blank">聯合報（2026–2029 夜間備用容量率）</a>、<a href="https://wantrich.chinatimes.com/news/20260430900638-420101" rel="noopener" target="_blank">中時 2026-04-30</a></p></section>
+<section class="st" id="p2"><div class="nums"><div class="n"><b>342 天</b><span>2025 年備轉 10% 以上（綠燈）</span><small>台電年報；6–10% 黃燈 23 天</small></div><div class="n p"><b>24.61%</b><span>303 大停電當下的備轉</span><small>仍約 549 萬戶停電</small></div><div class="n"><b>約 4%</b><span>2025-09-17 夜尖峰備轉</span><small>3 部機組少 290 萬瓩，橘燈</small></div><div class="n p"><b>7.1%</b><span>2029 年夜間備用容量率（預估）</span><small>約 300 萬瓩，未來十年最低</small></div><div class="n"><b>2.7%</b><span>夜尖峰用電每年成長（預估）</span><small>2026–2035，整體是 2.5%</small></div><div class="n p"><b>6%</b><span>橘燈線</span><small>備轉 6% 以下＝供電警戒</small></div></div><p class="src">資料來源（查閱 2026-12-21）：<a href="https://hc1.taipower.com.tw/media/qh5lxxaq/114年電業年報.pdf" rel="noopener" target="_blank">台電 114 年電業年報</a>、<a href="https://ec.ltn.com.tw/article/paper/1759427" rel="noopener" target="_blank">自由時報 2026-06-19（經濟部供需報告 342 天）</a>、<a href="https://www.cna.com.tw/news/afe/202509160127.aspx" rel="noopener" target="_blank">中央社 2025-09-16（公式與燈號）</a>、<a href="https://udn.com/news/story/7238/9011775" rel="noopener" target="_blank">聯合報 2025-09-17（夜間約 4%）</a>、<a href="https://news.pts.org.tw/article/570143" rel="noopener" target="_blank">公視 2022-03-03（24.61%）</a>、<a href="https://www.cna.com.tw/news/aipl/202203290028.aspx" rel="noopener" target="_blank">中央社 2022-03-29（行政院報告）</a>、<a href="https://udn.com/news/story/7238/9608655" rel="noopener" target="_blank">聯合報（經濟部供需報告：夜尖峰 2.7%、2029 年 7.1%）</a>、<a href="https://udn.com/news/story/6656/9838503" rel="noopener" target="_blank">聯合報（2026–2029 夜間備用容量率）</a>、<a href="https://wantrich.chinatimes.com/news/20260430900638-420101" rel="noopener" target="_blank">中時 2026-04-30</a></p></section>
+<section class="st" id="p3"><div class="steps"><nav data-grp="s"><button type="button" class="on" aria-label="1">1</button><button type="button" class="" aria-label="2">2</button><button type="button" class="" aria-label="3">3</button><button type="button" class="" aria-label="4">4</button></nav><div class="card"><div class="one on" data-g="s"><h2>先分清「備轉」和「備用」</h2><p>備轉容量率＝（當天可調度的發電能力 − 最高用電）÷ 最高用電，已經扣掉當下正在歲修或停機的機組；之後才突然跳機的，事故發生才會反映。它是每天的實際餘裕。備用容量率是規劃未來幾年用的預估。2029 年 7.1% 是後者，不能直接當成某一天的燈號。</p></div><div class="one" data-g="s"><h2>時間：要看晚上</h2><p>2026 年夏天日尖峰估超過 4,100 萬瓩，但中午有光電；夜尖峰估超過 3,800 萬瓩，台電承諾夜間備轉守住 7%。光電退場後要靠燃氣、燃煤、水力和儲能，所以「晚上的數字」才是重點。</p></div><div class="one" data-g="s"><h2>地點：電送不送得到</h2><p>2022-03-03 興達電廠開關場事故時，全系統備轉 24.61%，發電明明夠，龍崎以南的機組卻接連跳脫，約 549 萬戶停電。行政院報告說這凸顯電網韌性不足。這是電網問題，備轉容量率看不出來。</p></div><div class="one" data-g="s"><h2>事故：同時少幾部</h2><p>2025 年 9 月興達新 1 號機火警、林口 2 號機與 1 號機相繼故障，3 部共少 290 萬瓩，9 月 17 日夜尖峰備轉降到約 4%（橘燈），台電啟動 5 部備用機組。台電說 2028–2029 年夜間仍有 300 萬瓩以上、約兩部大型機組，所以要追的是「會不會同時壞兩部以上」。</p></div></div></div></section>
+<section class="st" id="p4"><div class="faq"><nav data-grp="f"><button type="button" class="on"><span class="q">備轉容量率綠燈，為什麼還會停電？</span><span class="qn" style="display:none">1</span></button><button type="button" class=""><span class="q">備轉容量率和備用容量率差在哪？</span><span class="qn" style="display:none">2</span></button><button type="button" class=""><span class="q">晚上比白天容易缺電嗎？</span><span class="qn" style="display:none">3</span></button><button type="button" class=""><span class="q">2028、2029 年會缺電嗎？</span><span class="qn" style="display:none">4</span></button></nav><div class="card"><div class="one on" data-g="f"><h2>備轉容量率綠燈，為什麼還會停電？</h2><p>綠燈只代表當天全台可調度的發電比最高用電多 10% 以上。停電常常是電送不到（電網事故）或同時少了好幾部大機組，例如 2022-03-03 備轉 24.61%，仍有約 549 萬戶停電。</p></div><div class="one" data-g="f"><h2>備轉容量率和備用容量率差在哪？</h2><p>備轉容量率是每天的實際餘裕，已扣除當下正在歲修或故障停機的機組（之後才突然跳機的，要等事故發生才會反映）；備用容量率是規劃未來幾年用的預估。經濟部預估的 2029 年夜間 7.1% 是備用容量率。</p></div><div class="one" data-g="f"><h2>晚上比白天容易缺電嗎？</h2><p>白天最高用電比較高，但有光電幫忙；太陽下山後光電退場，要靠燃氣、燃煤、水力和儲能，所以夜尖峰比較吃緊。經濟部預估 2026–2035 年夜尖峰用電每年成長約 2.7%，高於整體的 2.5%。</p></div><div class="one" data-g="f"><h2>2028、2029 年會缺電嗎？</h2><p>經濟部預估夜間備用容量率 2028 年 8.0%、2029 年 7.1%，台電說仍有 300 萬瓩以上，約等於兩部大型機組。會不會不夠，要看新機組能不能如期上線、用電成長和事故，我們會照日期追蹤。</p></div></div></div></section>
+<section class="st" id="p5"><div class="next"><a href="../track.html#s4-1" class=""><b>看供需這一站</b><span>今日供電與 2029 年夜間預估，新舊說法並列</span></a><a href="../track.html#s3-2" class="pu"><b>看南電北送</b><span>303 停電與電網韌性計畫進度</span></a><a href="../" class=""><b>看 368 區地圖</b><span>你那一區的用電與建設</span></a><a href="lng-reserve-days-taiwan.html" class="pu"><b>相關：天然氣存量剩幾天？</b><span>晚上的電一半以上靠燒天然氣</span></a></div></section>
+</main>
+<footer class="foot"><button type="button" id="prev">← 上一站</button><button type="button" id="nextb">下一站 →</button></footer>
+<script>
+const S=[...document.querySelectorAll('.st')],R=[...document.querySelectorAll('.route button')],F=document.querySelector('.fillr');let i=0;
+function go(k){i=Math.max(0,Math.min(S.length-1,k));S.forEach((s,j)=>s.classList.toggle('on',j===i));R.forEach((b,j)=>{b.classList.toggle('on',j===i);b.classList.toggle('done',j<i)});F.style.width=(i/(S.length-1)*92)+'%';try{history.replaceState(null,'','#p'+(i+1))}catch(e){}}
+R.forEach((b,j)=>b.onclick=()=>go(j));document.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>go(+b.dataset.go));
+document.getElementById('prev').onclick=()=>go(i-1);document.getElementById('nextb').onclick=()=>go(i+1);
+addEventListener('keydown',e=>{if(e.key==='ArrowRight')go(i+1);if(e.key==='ArrowLeft')go(i-1)});
+document.querySelectorAll('[data-grp]').forEach(nav=>{const g=nav.dataset.grp,bs=[...nav.querySelectorAll('button')],ps=[...document.querySelectorAll('.one[data-g="'+g+'"]')];bs.forEach((b,j)=>b.onclick=()=>{bs.forEach((x,k)=>x.classList.toggle('on',k===j));ps.forEach((p,k)=>p.classList.toggle('on',k===j))})});
+const m=location.hash.match(/^#p(\d)$/);go(m?m[1]-1:0);
+</script>
+<script>(function(){try{var S='powergo',q=location.search;if(/[?&]nt=1/.test(q))localStorage.setItem('vc-nt','1');if(localStorage.getItem('vc-nt'))return;var d=new Date().toLocaleDateString('sv-SE',{timeZone:'Asia/Taipei'}),k='vc-'+S+'-'+d;if(localStorage.getItem(k))return;localStorage.setItem(k,'1');fetch('https://script.google.com/macros/s/AKfycbwaaGDeiywcLvpfQLHhl3dVi9zabM7cCq-796dW2G9WqoSPL6oQMo26179zSe8xPeps/exec',{method:'POST',mode:'no-cors',keepalive:true,body:JSON.stringify({s:S})});}catch(e){}})();</script>
+</body></html>
