@@ -111,7 +111,8 @@
    "t": "備轉容量率綠燈，為什麼還會停電？（2025 綠燈 342 天、303 時備轉 24.61% 仍 549 萬戶停電、2025-09-17 夜間約 4%、2029 夜間備用容量率預估 7.1%）",
    "url": "https://youtube.com/shorts/JPO4joP7Xkw",
    "page": "articles/operating-reserve-green-light-blackout.html"
-  }
+  },
+  "南電北送／北東電網"
  ],
  "log": [
   {
@@ -488,6 +489,29 @@
     "12-24 起讀 JPO4joP7Xkw 72 小時選擇觀看比例"
    ],
    "fix": "深色 B＋「綠燈 vs 停電」反差問句 17 小時 1,313 次，同期天然氣 B 只有 56：差別在題目反差，不全是背景；下一支維持反差問句開頭"
+  },
+  {
+   "d": "2026-12-22",
+   "slot": "12:00（14:00 才跑）",
+   "done": [
+    "南電北送中英文章（ChatGPT、Gemini、Grok 2 輪）",
+    "Shorts f8oMrqeHHyA 公開，背景 C 文件證據，音樂 Motivational Quest 已送出",
+    "track 電網站南電北送加「北東電網：缺口比路大」卡",
+    "IndexNow 送 4 個網址",
+    "讀前三名、GSC、後端、計數"
+   ],
+   "stuck": [
+    {
+     "id": "threads",
+     "why": "Chrome 的 Threads 仍登出，脆貼文與海巡沒做"
+    }
+   ],
+   "next": [
+    "15:00：確認 f8oMrqeHHyA 音軌、補 24 小時觀看",
+    "12-23 單日背景 B；12-23 起讀 aT85K5nFg9U 72 小時選擇觀看比例",
+    "seo_plan 下一題：第 2 題 AI 資料中心升級 或 第 4 題 核二核三條件"
+   ],
+   "fix": "前三名：備轉容量率 1,331（深色 B＋綠燈 vs 停電反差）、電價 1,288、核電 1,282：都是「具體數字＋反差問句」。今天第一支 C 文件證據沿用反差問句（北部有電 vs 東半部不夠），跟 B 比要等 72 小時。旁觀採用：Threads 問句由「先蓋線還是先蓋電廠」改中性在地問題；文章補「萬瓩是電力、億度是電量」；範圍寫法統一為「台北市中山以東」。"
   }
  ],
  "channel_en": {
@@ -697,6 +721,60 @@
     "note": "ChatGPT 第 2 輪沒送出（輸入框清空），只評了第 1 輪；Gemini 指出備轉公式只扣當下已停機機組，已改寫"
    },
    "indexnow": "2026-12-21"
+  },
+  {
+   "d": "2026-12-22",
+   "slug": "south-north-power-grid-bottleneck",
+   "url": "https://tw-power-go.github.io/articles/south-north-power-grid-bottleneck.html",
+   "url_en": "https://tw-power-go.github.io/articles/en-south-north-power-grid-bottleneck.html",
+   "title": "南電北送卡在哪？北部有電，為什麼大台北東半部還可能不夠？",
+   "station": "s3 電網",
+   "short": "f8oMrqeHHyA",
+   "indexnow": "2026-12-22",
+   "debate": {
+    "d": "2026-12-22",
+    "ais": [
+     "ChatGPT",
+     "Gemini",
+     "Grok"
+    ],
+    "rounds": 2,
+    "idea": "南電北送卡在最後一段：北東電網缺口約 470 萬瓩，大於從北西可送入約 420 萬瓩（路比缺口窄）；協和 2032 後仍缺逾 300 萬瓩",
+    "killed": [
+     {
+      "idea": "600−130−420＝只差 50 萬瓩",
+      "why": "三家都指出時間基準不同、未計 N-1，易誤導成只差一點"
+     },
+     {
+      "idea": "Grok：協和上線後仍缺 300 萬瓩約等於兩座和平",
+      "why": "併入正文當第三個日期，不當主軸"
+     }
+    ],
+    "fix": [
+     "Grok：5,600 億提前 2028 是 2024-08 總統裁示，2026-05 行政院重申 → 兩個來源並列",
+     "ChatGPT：130 萬瓩是協和退役後的未來情境，不是現況 → 文中寫「等協和舊機組退役」"
+    ],
+    "score": {
+     "ChatGPT": [
+      9,
+      8,
+      8,
+      9
+     ],
+     "Gemini": [
+      7,
+      8,
+      6,
+      8
+     ],
+     "Grok": [
+      6,
+      9,
+      8,
+      7
+     ]
+    }
+   }
   }
  ],
  "shorts": [
@@ -910,7 +988,7 @@
    },
    "views_13h": 49,
    "avgpct_13h": 78.5,
-   "views_asof": "2026-12-22 05:55",
+   "views_asof": "2026-12-22 14:00",
    "music_ok": "2026-12-21 01:40 編輯器音訊軌在",
    "views": 56
   },
@@ -930,7 +1008,7 @@
     "夜尖峰",
     "電網"
    ],
-   "views_24h": null,
+   "views_24h": 1347,
    "views_7d": null,
    "check7": {
     "ok": [
@@ -950,7 +1028,48 @@
    },
    "music_ok": "2026-12-22 05:55 編輯器音訊列有波形（Statement），已確認",
    "views_17h": 1313,
-   "views_asof": "2026-12-22 05:55"
+   "views_asof": "2026-12-22 14:00",
+   "avgpct_25h": 73,
+   "views": 1331
+  },
+  {
+   "d": "2026-12-22",
+   "id": "f8oMrqeHHyA",
+   "ch": "zh",
+   "topic": "南電北送：北東電網缺口 470 vs 可送入 420",
+   "style_note": "背景 C 文件證據：深灰底＋紙本表格（2023 北部用電/發電 → 北東 600/130/470/420），螢光筆標缺口、紅圈 420；問句開頭「北部有電 大台北東半部為什麼還不夠？」；片尾點頭像",
+   "bg": "C",
+   "title": "北部有電，為什麼大台北東半部還可能不夠？",
+   "music": "Motivational Quest",
+   "tags": [
+    "南電北送",
+    "台灣電力",
+    "電網",
+    "北部缺電",
+    "協和電廠"
+   ],
+   "views_24h": null,
+   "views_7d": null,
+   "check7": {
+    "ok": [
+     1,
+     2,
+     3,
+     4,
+     6
+    ],
+    "miss": [
+     {
+      "n": 5,
+      "why": "按「仍要發布」時檢查還在跑（4%），沒等到「未發現任何問題」"
+     },
+     {
+      "n": 7,
+      "why": "沒停留互動 10 分鐘"
+     }
+    ]
+   },
+   "music_ok": "2026-12-22 14:15 已儲存，編輯器顯示「編輯的影片正在處理中」；15:00 那趟確認音軌"
   }
  ],
  "shorts_en": [
@@ -1415,6 +1534,86 @@
     "followers": "0（公開頁）",
     "insights": "讀不到（Chrome 的 Threads 仍登出）"
    }
+  },
+  {
+   "d": "2026-12-22",
+   "at": "14:00",
+   "visits_2026-12-21": 8,
+   "visits_today": null,
+   "visits_note": "12-22 計數尚無資料（讀取時）",
+   "yt": {
+    "subs": 4,
+    "views_28d": 5563,
+    "views_48h": 1425,
+    "monthly_viewers": 2064,
+    "new_viewers": "99%",
+    "top": 1347,
+    "single": {
+     "JPO4joP7Xkw": 1331,
+     "aT85K5nFg9U": 56,
+     "NdB8rp2MwBQ": 159,
+     "N5cVWRWw3ME": 45,
+     "vOQwUCkfdlY": 0,
+     "Xom84EJ_tac": 4,
+     "boHKKIV4XRc": 1282,
+     "l__58D4UZvA": 42,
+     "j5IPEnOFdyI": 292,
+     "buKLQbtm_e4": 1288,
+     "Zd4V0dppPJQ": 1208
+    },
+    "from_threads": "讀不到（沒進流量來源頁）",
+    "asof": "28 天到 2026-12-20；單片 2026-12-22 14:00"
+   },
+   "yt_en": "停更",
+   "gsc": {
+    "asof": "28 天到 2026-12-20",
+    "clicks": 1,
+    "impr": 25,
+    "pos": 7.4,
+    "pages": {
+     "/": [
+      1,
+      2
+     ],
+     "electricity-bill-500-kwh": [
+      0,
+      9
+     ],
+     "en-taiwan-carbon-fee": [
+      0,
+      6
+     ],
+     "low-use-homes-taiwan": [
+      0,
+      3
+     ],
+     "cbam-taiwan-sme": [
+      0,
+      2
+     ],
+     "en-electricity-bill-500-kwh": [
+      0,
+      2
+     ],
+     "lng-reserve-days-taiwan": [
+      0,
+      1
+     ]
+    }
+   },
+   "votes": 0,
+   "renew": 1,
+   "renew_note": "10013010（嘉義縣某區）太陽光電 1 票",
+   "leads": {
+    "home": 0,
+    "biz": 0,
+    "vendor": 0
+   },
+   "outages24h": 0,
+   "threads": {
+    "followers": "讀不到",
+    "insights": "讀不到（Chrome 的 Threads 仍登出）"
+   }
   }
  ],
  "gate": {
@@ -1442,23 +1641,21 @@
   },
   {
    "k": "threads",
-   "d": "2026-12-21",
-   "why": "12-22 05:55 再查：Chrome 的 Threads 仍登出，留給創辦人登入",
-   "draft_1220": "台灣的天然氣，存量剩幾天？\n\n現在法定至少 11 天，2027 年 1 月 1 日起要 14 天，而且是每天早上 8 點都要到，不是平均。\n\n2024 年中油實際平均約 10.9 天；審計部報告引中油舊預估，2027 年約 11.4 天。\n\n台電系統一半以上的電靠燒天然氣。你覺得存量要幾天才夠？\n\n（資料：經濟部公告、行政院考成報告、審計部；報新聞 12/17）",
-   "draft_1221": "備轉容量率綠燈，就不會停電嗎？\n\n2025 年台電有 342 天是綠燈（備轉 10% 以上）。\n\n但 2022 年 3 月 3 日，備轉有 24.61%，還是約 549 萬戶停電，其中一個原因是電送不到。\n\n經濟部預估，太陽下山後的夜間備用容量率，2029 年是 7.1%。\n\n你家上一次停電是什麼時候？\n\n（資料：台電年報、經濟部供需報告、公視、中央社）"
+   "d": "2026-12-22",
+   "why": "Chrome 的 Threads 仍登出，留給創辦人登入",
+   "draft_1222": "北部有電，為什麼大台北東半部還可能不夠？\n\n台電估：北東電網（基隆、台北市中山以東、板橋以東、宜蘭）需求約 600 萬瓩，協和舊機組退役後區內只剩和平約 130 萬瓩，缺口約 470 萬瓩。\n\n從北西能送進來的，約 420 萬瓩。\n\n協和新機組最快 2032 年，台電說到時候還缺逾 300 萬瓩。\n\n你住在北東電網這一帶嗎？你家附近有線路或變電所在施工嗎？\n\n（資料：台電說明，中央社 2025-02-26；經濟部 2024-08）"
   }
  ],
  "run": {
-  "d": "2026-12-21",
-  "slot": "12:00",
+  "d": "2026-12-22",
+  "slot": "12:00（14:00 才跑）",
   "ok": true,
-  "why": "中英備轉容量率文章上線（三方辯論 2 輪）、Shorts JPO4joP7Xkw 公開（背景 B）＋Statement（處理中，22:00 確認音軌）",
+  "why": "中英南電北送文章上線（三方辯論 2 輪）、Shorts f8oMrqeHHyA 公開（背景 C）＋Motivational Quest（處理中，15:00 確認音軌）",
   "urls": [
-   "https://tw-power-go.github.io/articles/operating-reserve-green-light-blackout.html",
-   "https://tw-power-go.github.io/articles/en-operating-reserve-green-light-blackout.html",
-   "https://youtube.com/shorts/JPO4joP7Xkw"
-  ],
-  "music_confirmed": "2026-12-22 05:55"
+   "https://tw-power-go.github.io/articles/south-north-power-grid-bottleneck.html",
+   "https://tw-power-go.github.io/articles/en-south-north-power-grid-bottleneck.html",
+   "https://youtube.com/shorts/f8oMrqeHHyA"
+  ]
  },
  "music_used": [
   {
@@ -1530,6 +1727,11 @@
    "d": "2026-12-21",
    "v": "JPO4joP7Xkw",
    "m": "Statement"
+  },
+  {
+   "d": "2026-12-22",
+   "v": "f8oMrqeHHyA",
+   "m": "Motivational Quest"
   }
  ],
  "music_missing": 0,
@@ -1734,6 +1936,16 @@
    "avgpct": null,
    "views": null,
    "read_after": "2026-12-24 12:30 之後"
+  },
+  {
+   "d": "2026-12-22",
+   "v": "f8oMrqeHHyA",
+   "type": "C",
+   "shown": null,
+   "chose": null,
+   "avgpct": null,
+   "views": null,
+   "read_after": "2026-12-25 14:10 之後"
   }
  ],
  "seo_plan": {
@@ -1762,7 +1974,9 @@
     "zh": "南電北送：台灣電網到底卡在哪裡？",
     "en": "South-to-north power: where is Taiwan's grid stuck?",
     "st": "s3",
-    "type": "new"
+    "type": "new",
+    "done": "2026-12-22",
+    "slug": "south-north-power-grid-bottleneck"
    },
    {
     "n": 4,

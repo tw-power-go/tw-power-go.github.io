@@ -102,6 +102,12 @@
    "slot": "12:00",
    "status": "Chrome 的 Threads 登出，未發文未互動",
    "draft_topic": "天然氣存量 14 天"
+  },
+  {
+   "d": "2026-12-22",
+   "slot": "12:00",
+   "note": "Chrome 的 Threads 仍登出（顯示登入頁），貼文與海巡都沒做；草稿放 state.json queue（draft_1222，南電北送）",
+   "actions": 0
   }
  ]
 }
