@@ -512,6 +512,27 @@
     "seo_plan 下一題：第 2 題 AI 資料中心升級 或 第 4 題 核二核三條件"
    ],
    "fix": "前三名：備轉容量率 1,331（深色 B＋綠燈 vs 停電反差）、電價 1,288、核電 1,282：都是「具體數字＋反差問句」。今天第一支 C 文件證據沿用反差問句（北部有電 vs 東半部不夠），跟 B 比要等 72 小時。旁觀採用：Threads 問句由「先蓋線還是先蓋電廠」改中性在地問題；文章補「萬瓩是電力、億度是電量」；範圍寫法統一為「台北市中山以東」。"
+  },
+  {
+   "d": "2026-12-22",
+   "slot": "15:00",
+   "done": [
+    "今天已成功不補跑：兩篇文章線上 200",
+    "f8oMrqeHHyA 公開、音訊列有波形（Motivational Quest）",
+    "補觀看：f8oMrqeHHyA 約 1 小時 144；JPO4joP7Xkw 1,332",
+    "造訪 powergo 12-22 到 15:10 為 4"
+   ],
+   "stuck": [
+    {
+     "id": "threads",
+     "why": "Chrome 的 Threads 仍登出，脆下半天沒做"
+    }
+   ],
+   "next": [
+    "12-23 12:00 單日背景 B；讀 aT85K5nFg9U 72 小時選擇觀看比例",
+    "seo_plan 第 2 題 AI 資料中心升級 或 第 4 題 核二核三條件"
+   ],
+   "fix": "背景 C 第一支 f8oMrqeHHyA 上線約 1 小時 144 次，比同期 B 天然氣（13 小時 49）快，接近 B 備轉容量；72 小時後再比選擇觀看率"
   }
  ],
  "channel_en": {
@@ -1028,9 +1049,9 @@
    },
    "music_ok": "2026-12-22 05:55 編輯器音訊列有波形（Statement），已確認",
    "views_17h": 1313,
-   "views_asof": "2026-12-22 14:00",
+   "views_asof": "2026-12-22 15:10",
    "avgpct_25h": 73,
-   "views": 1331
+   "views": 1332
   },
   {
    "d": "2026-12-22",
@@ -1069,7 +1090,10 @@
      }
     ]
    },
-   "music_ok": "2026-12-22 14:15 已儲存，編輯器顯示「編輯的影片正在處理中」；15:00 那趟確認音軌"
+   "music_ok": "2026-12-22 15:10 編輯器音訊列有波形（Motivational Quest），已確認",
+   "views_1h": 144,
+   "views": 144,
+   "views_asof": "2026-12-22 15:10"
   }
  ],
  "shorts_en": [
@@ -1614,6 +1638,29 @@
     "followers": "讀不到",
     "insights": "讀不到（Chrome 的 Threads 仍登出）"
    }
+  },
+  {
+   "d": "2026-12-22",
+   "at": "15:10",
+   "visits_2026-12-22_partial": 4,
+   "yt": {
+    "single": {
+     "f8oMrqeHHyA": 144,
+     "JPO4joP7Xkw": 1332,
+     "aT85K5nFg9U": 56
+    }
+   },
+   "votes": 0,
+   "renew": 1,
+   "leads": {
+    "home": 0,
+    "biz": 0,
+    "vendor": 0
+   },
+   "outages24h": 0,
+   "threads": {
+    "insights": "讀不到（Chrome 的 Threads 仍登出）"
+   }
   }
  ],
  "gate": {
@@ -1655,7 +1702,13 @@
    "https://tw-power-go.github.io/articles/south-north-power-grid-bottleneck.html",
    "https://tw-power-go.github.io/articles/en-south-north-power-grid-bottleneck.html",
    "https://youtube.com/shorts/f8oMrqeHHyA"
-  ]
+  ],
+  "night": {
+   "d": "2026-12-22",
+   "at": "15:10",
+   "ok": true,
+   "why": "12:00 那趟已成功，不補跑；f8oMrqeHHyA 公開＋音軌確認；中英文章線上 200"
+  }
  },
  "music_used": [
   {
