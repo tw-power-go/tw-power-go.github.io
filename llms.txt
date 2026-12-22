@@ -14,6 +14,7 @@
   - AI 資料中心要用多少電？台灣的電夠嗎？台電已核供 1,441 MW（2026 年新增 750 MW），約核三裝置容量四分之三；難在送到那一區：https://tw-power-go.github.io/articles/ai-data-center-power-taiwan.html
   - 核二、核三重啟，台灣的電就夠了嗎？四部機組一年約 300 億度、約占 11%；晶片業到 2035 年估多用 580 億度：https://tw-power-go.github.io/articles/nuclear-restart-enough-power.html
   - 台灣光電 20GW 目標會達標嗎？2026-12 初約 16.3GW、還差約 3.7GW；2025 年只多約 1GW：https://tw-power-go.github.io/articles/solar-20gw-target-taiwan.html
+  - 南電北送卡在哪？台電估北東電網（基隆、台北東半部、板橋以東、宜蘭）缺口約 470 萬瓩，大於從北西能送進來的約 420 萬瓩；協和新機組最快 2032 年，屆時仍缺逾 300 萬瓩：https://tw-power-go.github.io/articles/south-north-power-grid-bottleneck.html
   - 備轉容量率綠燈，為什麼還會停電？2025 年綠燈 342 天，但要另看晚上（2029 年夜間備用容量率預估 7.1%）、電送不送得到（303 停電時備轉 24.61%）、同時少幾部大機組（2025-09-17 夜間約 4%）：https://tw-power-go.github.io/articles/operating-reserve-green-light-blackout.html
   - 台灣天然氣存量剩幾天？法定現在 11 天、2027-01-01 起 14 天（每天早上 8 點的底線）；2024 實際平均 10.9 天、中油舊預估 2027 約 11.4 天：https://tw-power-go.github.io/articles/lng-reserve-days-taiwan.html
 - 方法：只用官方公告、公開資料與主要媒體；所有黨派同一套方法，不評分、不排名。
@@ -28,5 +29,6 @@ Power Go is a bilingual, non-partisan tracker of Taiwan's electricity: supply, b
 - How much power do AI data centres need in Taiwan? Taipower has approved 1,441 MW (750 MW in 2026), about three-quarters of Maanshan’s capacity; the hard part is local delivery: https://tw-power-go.github.io/articles/en-ai-data-center-power-taiwan.html
 - If Taiwan restarts its nuclear plants, will it have enough power? About 30 TWh a year, 11% of supply; chipmakers need about 58 TWh more by 2035: https://tw-power-go.github.io/articles/en-nuclear-restart-enough-power.html
 - Will Taiwan hit its 20 GW solar target? About 16.3 GW in early Dec 2026, 3.7 GW short; only ~1 GW added in 2025: https://tw-power-go.github.io/articles/en-solar-20gw-target-taiwan.html
+- South-to-north power in Taiwan: where is the grid stuck? Taipower puts the northeast grid gap at ~4.7 GW, above the ~4.2 GW that can be sent in from the northwest; first new Hsieh-ho unit 2032 at the earliest: https://tw-power-go.github.io/articles/en-south-north-power-grid-bottleneck.html
 - Why does Taiwan still have blackouts when the reserve light is green? 342 green days in 2025, but check evenings (7.1% evening reserve margin forecast for 2029), delivery (24.61% reserve during the 2022 blackout) and multiple unit failures (about 4% on 17 Sep 2025): https://tw-power-go.github.io/articles/en-operating-reserve-green-light-blackout.html
 - How many days of natural gas does Taiwan have? Legal floor 11 days now, 14 from 1 Jan 2027 (every morning); 2024 actual average 10.9; older CPC forecast for 2027 about 11.4: https://tw-power-go.github.io/articles/en-lng-reserve-days-taiwan.html
