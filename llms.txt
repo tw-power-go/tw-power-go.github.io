@@ -32,3 +32,12 @@ Power Go is a bilingual, non-partisan tracker of Taiwan's electricity: supply, b
 - South-to-north power in Taiwan: where is the grid stuck? Taipower puts the northeast grid gap at ~4.7 GW, above the ~4.2 GW that can be sent in from the northwest; first new Hsieh-ho unit 2032 at the earliest: https://tw-power-go.github.io/articles/en-south-north-power-grid-bottleneck.html
 - Why does Taiwan still have blackouts when the reserve light is green? 342 green days in 2025, but check evenings (7.1% evening reserve margin forecast for 2029), delivery (24.61% reserve during the 2022 blackout) and multiple unit failures (about 4% on 17 Sep 2025): https://tw-power-go.github.io/articles/en-operating-reserve-green-light-blackout.html
 - How many days of natural gas does Taiwan have? Legal floor 11 days now, 14 from 1 Jan 2027 (every morning); 2024 actual average 10.9; older CPC forecast for 2027 about 11.4: https://tw-power-go.github.io/articles/en-lng-reserve-days-taiwan.html
+
+- [Bin Chang](https://tw-power-go.github.io/author-en.html): Bin Chang is the editor responsible for Power Go: 10 years on factory floors in 5 countries. Who he is, how this site is put together, and how to report an error.
+- [張原賓](https://tw-power-go.github.io/author.html): 台灣電夠嗎 Power Go的內容負責人張原賓：製造業現場 10 年、待過 5 個國家。這一頁說明他是誰、本站內容怎麼整理、發現錯誤怎麼回報。
+
+## Related sites (same editor)
+- [台灣住得起嗎](https://tw-home-go.github.io/): 空屋、租補與房貸試算
+- [租屋供給地圖](https://fix-map.github.io/): 社宅、包租代管與修繕師傅
+- [民代熱忱榜](https://rep-passion.github.io/): 找你的民代、追進度
+- [Power Go Indonesia](https://power-go-id.github.io/): blackouts and electricity bills
