@@ -116,6 +116,16 @@
    "slot": "12:00",
    "note": "Chrome 的 Threads 仍登出（顯示登入頁），貼文與海巡都沒做；草稿放 state.json queue（draft_1222，南電北送）",
    "actions": 0
+  },
+  {
+   "d": "2026-12-23",
+   "slot": "12:00",
+   "posted": false,
+   "likes": 0,
+   "replies": 0,
+   "why": "Chrome 的 Threads 登出，沒有發文與互動",
+   "draft": "台灣的碳交易開始了嗎？（ETS 試行 0 金流 vs 碳費 300／50／100）",
+   "followers": 0
   }
  ]
 }

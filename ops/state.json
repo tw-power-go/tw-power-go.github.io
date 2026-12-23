@@ -112,7 +112,13 @@
    "url": "https://youtube.com/shorts/JPO4joP7Xkw",
    "page": "articles/operating-reserve-green-light-blackout.html"
   },
-  "南電北送／北東電網"
+  "南電北送／北東電網",
+  {
+   "d": "2026-12-23",
+   "t": "台灣碳交易開始了嗎？一噸碳三種價（300 元表定、402/461 廠付 50/100、ETS 試行 0 金流、9 成免費、2030 雙軌）",
+   "url": "https://youtube.com/shorts/QzOgt_Exy_o",
+   "page": "articles/taiwan-ets-vs-carbon-fee.html"
+  }
  ],
  "log": [
   {
@@ -533,6 +539,34 @@
     "seo_plan 第 2 題 AI 資料中心升級 或 第 4 題 核二核三條件"
    ],
    "fix": "背景 C 第一支 f8oMrqeHHyA 上線約 1 小時 144 次，比同期 B 天然氣（13 小時 49）快，接近 B 備轉容量；72 小時後再比選擇觀看率"
+  },
+  {
+   "d": "2026-12-23",
+   "slot": "12:00",
+   "done": [
+    "量：造訪 12-22 8、12-23 中午 1；後端 票 0、登記 0、綠電 1；YT 訂閱 4、28 天 5,988；GSC 3 個月 1 點擊 37 曝光",
+    "追蹤：ETS 試行 12-11 已在 s5-3，補「2027-03 首次模擬拍賣、9 成免費、不設上限」與出處；核三自主安檢 18–24 個月、12-09 核三再運轉計畫核安會審完（已有）",
+    "三方辯論 2 輪（Grok 第 2 輪額度用完）→ 中英文章 taiwan-ets-vs-carbon-fee 上線、SHA-256 相符、IndexNow 3 個網址",
+    "Shorts QzOgt_Exy_o 公開（背景 B、看到「未發現任何問題」後才發布），音樂 Beat Your Competition 送出",
+    "bgtest：aT85K5nFg9U 72 小時 續看 50%、平均觀看 79%、58 次；動態顯示次數讀不到"
+   ],
+   "stuck": [
+    {
+     "id": "threads",
+     "why": "Chrome 的 Threads 仍登出，脆貼文與海巡沒做（第 3 天）"
+    },
+    {
+     "id": "grok",
+     "why": "Grok（x.com）第 2 輪 Free tier limit reached"
+    }
+   ],
+   "next": [
+    "15:00：確認 QzOgt_Exy_o 音軌、補 24 小時觀看",
+    "12-24 單日改背景 C；讀 JPO4joP7Xkw 72 小時選擇觀看比例",
+    "旁觀建議下一趟補：文章常問加「2.5 萬噸大約多少用電」換算（需查電力排碳係數官方值）",
+    "seo_plan 下一題：第 2 題 AI 資料中心升級 或 later 清單的需量反應／CPPA"
+   ],
+   "fix": "前三名都是「具體數字＋反差問句」；C 文件證據 f8oMrqeHHyA 22 小時 947（平均觀看 95%）接近 B 備轉 1,375，背景 B／C 都能破千，差別在題目反差。今天 B 沿用反差問句（表定 300 vs 多數付 50–100 vs 試行 0）。B 天然氣 72 小時續看 50%、平均觀看 79%，是題目弱。旁觀（高雄工廠老闆／外國記者）採用：三種價逐一列性質與來源（文章已有）、「0 元」只說是模擬沒有金流（片中已寫『沒有真錢』）；下一趟補用電換算與電費單哪一欄。"
   }
  ],
  "channel_en": {
@@ -796,6 +830,116 @@
      ]
     }
    }
+  },
+  {
+   "d": "2026-12-23",
+   "slug": "taiwan-ets-vs-carbon-fee",
+   "lang": "zh",
+   "url": "https://tw-power-go.github.io/articles/taiwan-ets-vs-carbon-fee.html",
+   "title": "台灣碳交易開始了嗎？ETS 跟碳費差在哪？一噸碳其實有三種價",
+   "topic": "碳交易 ETS vs 碳費",
+   "station": "s5 用電（碳費 s5-3）",
+   "short": "QzOgt_Exy_o",
+   "indexnow": "2026-12-23",
+   "debate": {
+    "d": "2026-12-23",
+    "ais": [
+     "ChatGPT",
+     "Gemini",
+     "Grok"
+    ],
+    "rounds": 2,
+    "idea": "一噸碳三種價：碳費表定 300 元；首期 461 廠中 402 廠（廠數 87%）適用 50／100 元；ETS 試行 2027–28 無金流。2030 前企業感受到的碳價變化看碳費費率與 CBAM；中小廠被要資料來自客戶供應鏈盤查與 CBAM，不是碳費。",
+    "killed": [
+     {
+      "idea": "ChatGPT：2.04 億噸外另有 5,120 萬噸間接排放",
+      "why": "有數字但讀者用不到，併入「碳費含用電」一句"
+     },
+     {
+      "idea": "Gemini：大廠轉 ETS 後碳費基金變集中、中小廠補助變少",
+      "why": "2030 銜接規則未定，推測成分高"
+     },
+     {
+      "idea": "Grok：拍賣量只約 2,140 萬噸、實付碳價約 32–35 元",
+      "why": "實付單價查不到官方收費排放量，不用"
+     }
+    ],
+    "fix": [
+     "ChatGPT：402/461 是廠數比例不是排放量比例；中小廠被要資料是供應鏈（範疇三），不要和碳費的用電間接排放混在一起",
+     "Gemini：碳費公式要寫 K 值 2.5 萬噸與調整係數（高碳洩漏 0.2）；「0 元」改寫成「沒有真錢的模擬」"
+    ],
+    "score": {
+     "ChatGPT": [
+      8,
+      9,
+      8,
+      9
+     ],
+     "Gemini": [
+      7,
+      6,
+      8,
+      7
+     ],
+     "Grok": null
+    },
+    "note": "Grok 第 1 輪有回答，第 2 輪顯示 Free tier limit reached；第 2 輪只有 ChatGPT、Gemini。ChatGPT 第一次送出時輸入框殘留別的項目草稿，已開新對話重送"
+   }
+  },
+  {
+   "d": "2026-12-23",
+   "slug": "en-taiwan-ets-vs-carbon-fee",
+   "lang": "en",
+   "url": "https://tw-power-go.github.io/articles/en-taiwan-ets-vs-carbon-fee.html",
+   "title": "Has Taiwan's carbon trading started? ETS vs the carbon fee: three prices for one tonne",
+   "topic": "碳交易 ETS vs 碳費",
+   "station": "s5 用電（碳費 s5-3）",
+   "short": "QzOgt_Exy_o",
+   "indexnow": "2026-12-23",
+   "debate": {
+    "d": "2026-12-23",
+    "ais": [
+     "ChatGPT",
+     "Gemini",
+     "Grok"
+    ],
+    "rounds": 2,
+    "idea": "一噸碳三種價：碳費表定 300 元；首期 461 廠中 402 廠（廠數 87%）適用 50／100 元；ETS 試行 2027–28 無金流。2030 前企業感受到的碳價變化看碳費費率與 CBAM；中小廠被要資料來自客戶供應鏈盤查與 CBAM，不是碳費。",
+    "killed": [
+     {
+      "idea": "ChatGPT：2.04 億噸外另有 5,120 萬噸間接排放",
+      "why": "有數字但讀者用不到，併入「碳費含用電」一句"
+     },
+     {
+      "idea": "Gemini：大廠轉 ETS 後碳費基金變集中、中小廠補助變少",
+      "why": "2030 銜接規則未定，推測成分高"
+     },
+     {
+      "idea": "Grok：拍賣量只約 2,140 萬噸、實付碳價約 32–35 元",
+      "why": "實付單價查不到官方收費排放量，不用"
+     }
+    ],
+    "fix": [
+     "ChatGPT：402/461 是廠數比例不是排放量比例；中小廠被要資料是供應鏈（範疇三），不要和碳費的用電間接排放混在一起",
+     "Gemini：碳費公式要寫 K 值 2.5 萬噸與調整係數（高碳洩漏 0.2）；「0 元」改寫成「沒有真錢的模擬」"
+    ],
+    "score": {
+     "ChatGPT": [
+      8,
+      9,
+      8,
+      9
+     ],
+     "Gemini": [
+      7,
+      6,
+      8,
+      7
+     ],
+     "Grok": null
+    },
+    "note": "Grok 第 1 輪有回答，第 2 輪顯示 Free tier limit reached；第 2 輪只有 ChatGPT、Gemini。ChatGPT 第一次送出時輸入框殘留別的項目草稿，已開新對話重送"
+   }
   }
  ],
  "shorts": [
@@ -927,7 +1071,7 @@
     ]
    },
    "views": 45,
-   "views_asof": "2026-12-21 12:08"
+   "views_asof": "2026-12-23 12:10"
   },
   {
    "d": "2026-12-19",
@@ -966,7 +1110,7 @@
     ]
    },
    "views": 159,
-   "views_asof": "2026-12-22 05:55",
+   "views_asof": "2026-12-23 12:10",
    "views_24h_note": "發布後 1 天 2 小時，分析頁 136、平均觀看 89%"
   },
   {
@@ -1009,7 +1153,7 @@
    },
    "views_13h": 49,
    "avgpct_13h": 78.5,
-   "views_asof": "2026-12-22 14:00",
+   "views_asof": "2026-12-23 12:10",
    "music_ok": "2026-12-21 01:40 編輯器音訊軌在",
    "views": 56
   },
@@ -1049,9 +1193,9 @@
    },
    "music_ok": "2026-12-22 05:55 編輯器音訊列有波形（Statement），已確認",
    "views_17h": 1313,
-   "views_asof": "2026-12-22 15:10",
+   "views_asof": "2026-12-23 12:10",
    "avgpct_25h": 73,
-   "views": 1332
+   "views": 1375
   },
   {
    "d": "2026-12-22",
@@ -1069,7 +1213,7 @@
     "北部缺電",
     "協和電廠"
    ],
-   "views_24h": null,
+   "views_24h": 947,
    "views_7d": null,
    "check7": {
     "ok": [
@@ -1092,8 +1236,45 @@
    },
    "music_ok": "2026-12-22 15:10 編輯器音訊列有波形（Motivational Quest），已確認",
    "views_1h": 144,
-   "views": 144,
-   "views_asof": "2026-12-22 15:10"
+   "views": 947,
+   "views_asof": "2026-12-23 12:10",
+   "views_24h_note": "約 22 小時 947（Studio 清單）；分析頁發布後 21 小時 58 分 953、平均觀看 95%"
+  },
+  {
+   "d": "2026-12-23",
+   "id": "QzOgt_Exy_o",
+   "ch": "zh",
+   "topic": "碳交易 ETS vs 碳費：一噸碳三種價",
+   "style_note": "背景 B 深色台灣地圖，只亮高雄（碳權交易所）一點；問句開頭「碳交易開始了？一噸碳多少錢？」→300 元→461 方塊亮 402→紅 0 元→90% 甜甜圈→⚡→📄 用電也算碳→2030→片尾點頭像",
+   "bg": "B",
+   "title": "台灣碳交易開始了嗎？一噸碳其實有三種價",
+   "music": "Beat Your Competition",
+   "tags": [
+    "碳交易",
+    "碳費",
+    "ETS",
+    "台灣電力",
+    "CBAM"
+   ],
+   "views_24h": null,
+   "views_7d": null,
+   "check7": {
+    "ok": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "miss": [
+     {
+      "n": 7,
+      "why": "發片後未停留互動 10 分鐘（時間用在音樂與狀態檔）"
+     }
+    ]
+   },
+   "music_ok": "2026-12-23 12:5x 已送出（編輯的影片正在處理中，約 4 分鐘），15:00 確認音軌"
   }
  ],
  "shorts_en": [
@@ -1661,6 +1842,108 @@
    "threads": {
     "insights": "讀不到（Chrome 的 Threads 仍登出）"
    }
+  },
+  {
+   "d": "2026-12-23",
+   "slot": "12:00",
+   "site_visits": {
+    "2026-12-22": 8,
+    "2026-12-23_noon": 1,
+    "2026-12-21": 8,
+    "2026-12-20": 6
+   },
+   "backend": {
+    "votes": {
+     "too": 0,
+     "fair": 0,
+     "cheap": 0
+    },
+    "outages_24h": 0,
+    "renew": {
+     "10013010": {
+      "solar": 1
+     }
+    },
+    "leads": {
+     "home": 0,
+     "biz": 0,
+     "vendor": 0
+    }
+   },
+   "yt": {
+    "subs": 4,
+    "views_28d": 5988,
+    "views_48h": 2209,
+    "monthly_viewers": 2251,
+    "asof": "Studio 2026-12-23 12:10（圖表資料到 12-21）",
+    "top3": [
+     [
+      "備轉容量率綠燈，為什麼還會停電？",
+      1375
+     ],
+     [
+      "台灣電價應該漲 12.83%，為什麼沒漲？",
+      1288
+     ],
+     [
+      "核二核三全開約占 11% 的電，台灣就夠了嗎？",
+      1282
+     ]
+    ]
+   },
+   "gsc": {
+    "range": "3 個月，資料到 2026-12-21",
+    "clicks": 1,
+    "impr": 37,
+    "ctr": "2.7%",
+    "pos": 10.6,
+    "pages": [
+     [
+      "/",
+      1,
+      2,
+      6.0
+     ],
+     [
+      "electricity-bill-500-kwh",
+      0,
+      12,
+      8.3
+     ],
+     [
+      "en-taiwan-carbon-fee",
+      0,
+      8,
+      7.2
+     ],
+     [
+      "low-use-homes-taiwan",
+      0,
+      6,
+      26.7
+     ],
+     [
+      "lng-reserve-days-taiwan",
+      0,
+      5,
+      7.4
+     ],
+     [
+      "cbam-taiwan-sme",
+      0,
+      2,
+      5.0
+     ],
+     [
+      "en-electricity-bill-500-kwh",
+      0,
+      2,
+      8.5
+     ]
+    ]
+   },
+   "threads": "讀不到（Chrome 的 Threads 登出，粉絲頁顯示 0 位粉絲）",
+   "threads_yt_views": "讀不到"
   }
  ],
  "gate": {
@@ -1688,27 +1971,21 @@
   },
   {
    "k": "threads",
-   "d": "2026-12-22",
-   "why": "Chrome 的 Threads 仍登出，留給創辦人登入",
-   "draft_1222": "北部有電，為什麼大台北東半部還可能不夠？\n\n台電估：北東電網（基隆、台北市中山以東、板橋以東、宜蘭）需求約 600 萬瓩，協和舊機組退役後區內只剩和平約 130 萬瓩，缺口約 470 萬瓩。\n\n從北西能送進來的，約 420 萬瓩。\n\n協和新機組最快 2032 年，台電說到時候還缺逾 300 萬瓩。\n\n你住在北東電網這一帶嗎？你家附近有線路或變電所在施工嗎？\n\n（資料：台電說明，中央社 2025-02-26；經濟部 2024-08）"
+   "d": "2026-12-23",
+   "why": "Chrome 的 Threads 仍登出（12-21 起），留給創辦人登入；貼文草稿見 draft_1223",
+   "draft_1223": "台灣的碳交易開始了嗎？\n\n12/11 啟動的是「試行平台」：2027–2028 年約 127 廠做模擬拍賣，沒有真錢，額度約 9 成免費。\n\n現在真正要付的是碳費：表定每噸 300 元，但第一次收費的 461 廠裡，402 廠適用 50 或 100 元。\n\n你的工廠或公司，有被客戶要過用電或碳排資料嗎？\n\n（資料：環境部、碳費收費辦法、數位時代 2026-12-11）"
   }
  ],
  "run": {
-  "d": "2026-12-22",
-  "slot": "12:00（14:00 才跑）",
+  "d": "2026-12-23",
+  "slot": "12:00",
   "ok": true,
-  "why": "中英南電北送文章上線（三方辯論 2 輪）、Shorts f8oMrqeHHyA 公開（背景 C）＋Motivational Quest（處理中，15:00 確認音軌）",
+  "why": "中英碳交易 ETS vs 碳費文章上線（ChatGPT、Gemini 2 輪＋Grok 1 輪）、Shorts QzOgt_Exy_o 公開（背景 B）＋Beat Your Competition 已送出（處理中，15:00 確認音軌）",
   "urls": [
-   "https://tw-power-go.github.io/articles/south-north-power-grid-bottleneck.html",
-   "https://tw-power-go.github.io/articles/en-south-north-power-grid-bottleneck.html",
-   "https://youtube.com/shorts/f8oMrqeHHyA"
-  ],
-  "night": {
-   "d": "2026-12-22",
-   "at": "15:10",
-   "ok": true,
-   "why": "12:00 那趟已成功，不補跑；f8oMrqeHHyA 公開＋音軌確認；中英文章線上 200"
-  }
+   "https://tw-power-go.github.io/articles/taiwan-ets-vs-carbon-fee.html",
+   "https://tw-power-go.github.io/articles/en-taiwan-ets-vs-carbon-fee.html",
+   "https://youtube.com/shorts/QzOgt_Exy_o"
+  ]
  },
  "music_used": [
   {
@@ -1785,6 +2062,11 @@
    "d": "2026-12-22",
    "v": "f8oMrqeHHyA",
    "m": "Motivational Quest"
+  },
+  {
+   "d": "2026-12-23",
+   "v": "QzOgt_Exy_o",
+   "m": "Beat Your Competition"
   }
  ],
  "music_missing": 0,
@@ -1975,10 +2257,12 @@
    "v": "aT85K5nFg9U",
    "type": "B",
    "shown": null,
-   "chose": null,
-   "avgpct": null,
-   "views": null,
-   "read_after": "2026-12-23 12:00 之後"
+   "chose": 50.0,
+   "avgpct": 79,
+   "views": 58,
+   "read_after": "2026-12-23 12:00 之後",
+   "read_at": "2026-12-23 12:10",
+   "note": "「在動態消息中顯示」未讀到（觸及頁只有流量來源，Shorts 推薦 100%）；續看觀眾比率 50%、平均觀看時間比例 79%"
   },
   {
    "d": "2026-12-21",
@@ -1999,6 +2283,16 @@
    "avgpct": null,
    "views": null,
    "read_after": "2026-12-25 14:10 之後"
+  },
+  {
+   "d": "2026-12-23",
+   "v": "QzOgt_Exy_o",
+   "type": "B",
+   "shown": null,
+   "chose": null,
+   "avgpct": null,
+   "views": null,
+   "read_after": "2026-12-26 12:30 之後"
   }
  ],
  "seo_plan": {
@@ -2046,6 +2340,16 @@
     "st": "s2",
     "type": "upgrade",
     "old": "solar-20gw-target-taiwan"
+   },
+   {
+    "n": 6,
+    "zh": "台灣碳交易開始了嗎？ETS 跟碳費差在哪？",
+    "en": "Has Taiwan's carbon trading started?",
+    "st": "s5",
+    "type": "new",
+    "done": "2026-12-23",
+    "slug": "taiwan-ets-vs-carbon-fee",
+    "why": "12-11 ETS 試行平台新進度＋變現主力（中小製造業碳費／CBAM）"
    }
   ],
   "later": [
