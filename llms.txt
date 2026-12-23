@@ -17,11 +17,13 @@
   - 南電北送卡在哪？台電估北東電網（基隆、台北東半部、板橋以東、宜蘭）缺口約 470 萬瓩，大於從北西能送進來的約 420 萬瓩；協和新機組最快 2032 年，屆時仍缺逾 300 萬瓩：https://tw-power-go.github.io/articles/south-north-power-grid-bottleneck.html
   - 備轉容量率綠燈，為什麼還會停電？2025 年綠燈 342 天，但要另看晚上（2029 年夜間備用容量率預估 7.1%）、電送不送得到（303 停電時備轉 24.61%）、同時少幾部大機組（2025-09-17 夜間約 4%）：https://tw-power-go.github.io/articles/operating-reserve-green-light-blackout.html
   - 台灣天然氣存量剩幾天？法定現在 11 天、2027-01-01 起 14 天（每天早上 8 點的底線）；2024 實際平均 10.9 天、中油舊預估 2027 約 11.4 天：https://tw-power-go.github.io/articles/lng-reserve-days-taiwan.html
+  - 台灣碳交易開始了嗎？2026-12-11 只啟動 TW ETS 試行平台，2027–2028 年約 127 廠做沒有金流的模擬拍賣、約 9 成額度免費；真正要付的是碳費，表定每噸 300 元，首期 461 廠中 402 廠適用 50 或 100 元，碳費含用電間接排放：https://tw-power-go.github.io/articles/taiwan-ets-vs-carbon-fee.html
 - 方法：只用官方公告、公開資料與主要媒體；所有黨派同一套方法，不評分、不排名。
 
 ## English
 Power Go is a bilingual, non-partisan tracker of Taiwan's electricity: supply, build progress, prices, the carbon fee and energy saving, empty homes and clean power, and public actions by legislators. The homepage maps all 368 districts. Every figure cites its source and access date; changed claims are kept, never deleted.
 
+- Has Taiwan's carbon trading started? Only a TW ETS trial platform (11 Dec 2026): 2027–28 mock auctions with no money, ~90% free allowances; the carbon fee is NT$300/t on paper but 402 of 461 plants pay NT$50 or 100, and it counts electricity use: https://tw-power-go.github.io/articles/en-taiwan-ets-vs-carbon-fee.html
 - How many homes in Taiwan sit empty?: https://tw-power-go.github.io/articles/en-low-use-homes-taiwan.html
 - Taiwan's first carbon fee: https://tw-power-go.github.io/articles/en-taiwan-carbon-fee.html
 - Who pays CBAM? EU importers do, but about 2,600 Taiwan firms are affected: https://tw-power-go.github.io/articles/en-cbam-taiwan-sme.html
