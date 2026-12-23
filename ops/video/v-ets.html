@@ -1,0 +1,34 @@
+<!DOCTYPE html><meta charset="utf-8"><style>
+*{box-sizing:border-box;margin:0}body{width:720px;height:1280px;overflow:hidden;position:relative;background:radial-gradient(circle at 50% 58%,#14244a,#060a16 72%);font-family:"Noto Sans CJK TC",sans-serif;font-weight:900;color:#fff}
+.T{position:absolute;left:24px;right:24px;text-align:center;line-height:1.14;-webkit-text-stroke:14px #000;paint-order:stroke fill;text-shadow:0 6px 18px rgba(0,0,0,.6)}
+.T i{font-style:normal;color:#ffd21f}.T u{text-decoration:none;color:#ff4d4d}.T g{color:#3ee07a}
+.src{position:absolute;bottom:40px;left:30px;right:30px;text-align:center;font-size:21px;font-weight:700;color:#9fb3d9}
+.big{position:absolute;left:0;right:0;text-align:center;font-family:Inter,"Noto Sans CJK TC";line-height:1;-webkit-text-stroke:10px #000;paint-order:stroke fill}
+#map{position:absolute;left:150px;top:300px}
+</style><body><svg id="map" width="420" height="700" viewBox="0 0 300 500"><path d="M210,17 L237,38 L268,56 L249,114 L252,135 L221,198 L200,281 L163,371 L132,434 L125,490 L111,485 L94,424 L53,392 L32,337 L39,274 L63,198 L88,156 L132,86 L156,52 L194,34 Z" fill="#0f1d3d" stroke="#4fe3ff" stroke-width="2.5"/><g id="dots"></g></svg><div id="A"></div><script>
+const E=document.getElementById('A'),D=document.getElementById('dots'),M=document.getElementById('map'),cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)),ez=x=>1-Math.pow(1-cl(x),3),
+pop=(t,a)=>{const x=cl((t-a)/.28);return x<=0?0:1+Math.sin(x*Math.PI)*.12-(1-ez(x))};
+const CAP=[[0,'<i>碳交易</i>開始了？<br>一噸碳<i>多少錢</i>？'],[1.4,'碳費表定<br>每噸'],[3.2,'461 廠裡 <i>402 廠</i><br>付 50 或 100 元'],[5.2,'碳交易試行<br>2027–28 <u>沒有真錢</u>'],[7.2,'額度約<br><i>9 成免費</i>發'],[9.0,'用電<i>也算碳</i><br>客戶會要資料'],[10.8,'2030 前<br>看<i>碳費費率</i>＋<i>CBAM</i>']];
+const END=12.6;
+const cap=t=>{let r=null;for(const x of CAP)if(t>=x[0])r=x;return r?`<div class="T" style="top:${t<1.4?110:96}px;font-size:${t<1.4?84:70}px;transform:scale(${r[0]==0?1:pop(t,r[0])})">${r[1]}</div>`:''};
+function setT(t){let h='';M.style.opacity=t<END?(t>=1.4?.22:1):0;
+ let g='';const KX=72,KY=372;
+ if(t<1.4){const k=.6+.4*Math.sin(t*6);g+=`<circle cx=${KX} cy=${KY} r=${10+4*k} fill="#ffd21f"/><circle cx=${KX} cy=${KY} r=${26+16*k} fill="none" stroke="#ffd21f" stroke-width="4" opacity=".7"/><text x=${KX+30} y=${KY-14} font-size="24" fill="#fff" font-weight="900">碳權交易所</text><text x=${KX+30} y=${KY+16} font-size="22" fill="#9fb3d9" font-weight="700">（高雄）</text>`}
+ D.innerHTML=g;
+ if(t<END){h+=cap(t);
+  if(t<1.4)h+=`<div class="big" style="top:1040px;font-size:48px;color:#9fb3d9">2026-12-11 試行平台啟動</div>`;
+  if(t>=1.4&&t<3.2)h+=`<div class="big" style="top:520px;font-size:250px;color:#ffd21f;transform:scale(${pop(t,1.4)})">${Math.round(300*ez((t-1.5)/.6))}<span style="font-size:80px">元</span></div>`;
+  if(t>=3.2&&t<5.2){let s='';for(let i=0;i<461;i++){const on=i<402&&i<402*ez((t-3.3)/1.1);s+=`<i style="display:inline-block;width:20px;height:20px;margin:2px;border-radius:4px;background:${i<402?(on?'#ffd21f':'#26324f'):'#ff4d4d'}"></i>`}h+=`<div style="position:absolute;left:46px;top:420px;width:640px;line-height:0">${s}</div><div class="big" style="top:1010px;font-size:110px;color:#ffd21f;transform:scale(${pop(t,4.4)})">402<span style="font-size:60px;color:#fff">／461 廠</span></div>`}
+  if(t>=5.2&&t<7.2)h+=`<div class="big" style="top:520px;font-size:360px;color:#ff4d4d;transform:scale(${pop(t,5.2)})">0<span style="font-size:110px"> 元</span></div><div class="big" style="top:960px;font-size:56px;color:#cfe">模擬拍賣・每月一次</div>`;
+  if(t>=7.2&&t<9.0){const a=ez((t-7.3)/.9);h+=`<div style="position:absolute;left:110px;top:470px;width:500px;height:500px;border-radius:50%;background:conic-gradient(#ffd21f 0 ${a*324}deg,#26324f ${a*324}deg 360deg)"></div><div style="position:absolute;left:210px;top:570px;width:300px;height:300px;border-radius:50%;background:#0a1226"></div><div class="big" style="top:640px;font-size:150px;color:#ffd21f">${Math.round(90*a)}<span style="font-size:70px">%</span></div><div class="big" style="top:1010px;font-size:52px;color:#cfe">免費核配（平均）</div>`}
+  if(t>=9.0&&t<10.8)h+=`<div class="big" style="top:560px;font-size:140px;transform:scale(${pop(t,9.0)})">⚡→📄</div><div class="big" style="top:820px;font-size:54px;color:#cfe;line-height:1.3">碳費＝直接排放<br>＋<i style="font-style:normal;color:#ffd21f">用電</i>間接排放</div>`;
+  if(t>=10.8)h+=`<div class="big" style="top:560px;font-size:200px;color:#ffd21f;transform:scale(${pop(t,10.8)})">2030</div><div class="big" style="top:830px;font-size:48px;color:#cfe">碳費＋碳交易 雙軌並行（規劃）</div>`;
+  h+=`<div class="src">來源：環境部、碳費收費辦法、數位時代、Reccessary、中時新聞網</div>`;
+ }else{const k=pop(t,END),tap=((t-END-.6)%1.2+1.2)%1.2,press=tap<.25;
+  h+=`<div class="T" style="top:150px;font-size:72px;transform:scale(${k})">查你那一區<i>？</i></div>
+  <div style="position:absolute;left:210px;top:420px;width:300px;height:300px;border-radius:50%;overflow:hidden;border:10px solid #ffd21f;box-shadow:0 0 50px #ffd21f88;transform:scale(${k*(press?.93:1)})"><img src="az.jpg" style="width:100%;height:100%;object-fit:cover"></div>
+  <div style="position:absolute;left:400px;top:${640-(press?0:30)}px;font-size:150px;transform:rotate(-15deg)">👆</div>
+  <div class="T" style="top:820px;font-size:64px;transform:scale(${pop(t,END+.4)})">點頭像<br><i>首頁有地圖連結</i></div>`}
+ E.innerHTML=h}
+setT(0);
+</script>
