@@ -1,0 +1,41 @@
+<!DOCTYPE html><meta charset="utf-8"><style>
+*{box-sizing:border-box;margin:0}body{width:720px;height:1280px;overflow:hidden;position:relative;background:#1d1f24;font-family:"Noto Sans CJK TC",sans-serif;font-weight:900;color:#fff}
+.T{position:absolute;left:24px;right:24px;text-align:center;line-height:1.14;-webkit-text-stroke:14px #000;paint-order:stroke fill;text-shadow:0 6px 18px rgba(0,0,0,.6);z-index:5}
+.T i{font-style:normal;color:#ffd21f}.T u{text-decoration:none;color:#ff4d4d}
+.src{position:absolute;bottom:34px;left:30px;right:30px;text-align:center;font-size:20px;font-weight:700;color:#aab;line-height:1.35}
+.big{position:absolute;left:0;right:0;text-align:center;font-family:Inter,"Noto Sans CJK TC";line-height:1;-webkit-text-stroke:10px #000;paint-order:stroke fill}
+.paper{position:absolute;left:60px;top:390px;width:600px;height:640px;background:#f4f1ea;box-shadow:0 20px 60px rgba(0,0,0,.6);padding:36px 40px;color:#222}
+.paper h3{font:900 34px "Noto Sans CJK TC"}.paper .s{font:500 20px "Noto Sans CJK TC";color:#666;margin:8px 0 18px}
+table{width:100%;border-collapse:collapse;font:700 34px Inter,"Noto Sans CJK TC"}td{padding:15px 4px;border-bottom:2px solid #ccc}
+.circ{position:absolute;border:7px solid #e0201a;border-radius:50%}
+</style><body><div id="A"></div><script>
+const E=document.getElementById('A'),cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)),ez=x=>1-Math.pow(1-cl(x),3),
+pop=(t,a)=>{const x=cl((t-a)/.28);return x<=0?0:1+Math.sin(x*Math.PI)*.12-(1-ez(x))},fmt=n=>Math.round(n).toLocaleString('en-US');
+const CAP=[[0,'電價<i>沒漲</i><br>你家電費<i>多少</i>？'],[1.4,'<i>用越多</i><br>每度越貴'],[3.6,'帳單<i>兩個月</i>一期'],[5.6,'一期 1,000 度<br>大約'],[7.8,'多用 400 度<br>多繳 <u>1,696 元</u>'],[10.0,'9 月算出應漲 12.83%<br>12/16 決議<i>不調整</i>'],[12.0,'500 度以下<br>要求凍漲到 <i>2028/1</i>']];
+const END=13.8;
+const cap=t=>{let r=null;for(const x of CAP)if(t>=x[0])r=x;return r?`<div class="T" style="top:${t<1.4?100:110}px;font-size:${t<1.4?86:r[1].length>40?60:72}px;transform:scale(${r[0]==0?1:pop(t,r[0])})">${r[1]}</div>`:''};
+const TIERS=[['120 度以下','1.78'],['121–330 度','2.26'],['331–500 度','3.13'],['501–700 度','4.24']];
+function paper(t,rot,inner){return `<div class="paper" style="transform:rotate(${rot}deg)">${inner}</div>`}
+function setT(t){let h='';
+ if(t<END){h+=cap(t);
+  if(t<3.6){const hi=t<1.4?-1:Math.min(3,Math.floor((t-1.5)/.5));
+   let rows=TIERS.map((r,i)=>`<tr><td style="${i<=hi?'background:#ffe94d':''}">${r[0]}</td><td align=right style="${i<=hi?'background:#ffe94d;':''}${i==3&&hi>=3?'color:#c00':''}">${r[1]} 元</td></tr>`).join('');
+   h+=paper(t,-2,`<h3>住宅累進電價（每月）</h3><div class="s">10 月到 5 月・每度・台電電價表</div><table>${rows}</table><div style="margin-top:34px;font:900 30px 'Noto Sans CJK TC';color:#c00">${t<1.4?'12/16 審議會：不調整':'超過的那一段才算貴價'}</div>`);
+   if(t>=2.9)h+=`<div class="circ" style="left:470px;top:772px;width:190px;height:96px;transform:rotate(-6deg) scale(${pop(t,2.9)})"></div>`}
+  if(t>=3.6&&t<5.6){h+=paper(t,1.5,`<h3>電費單（範例格式）</h3><div class="s">台電一般兩個月抄表一次</div><table><tr><td>計費期間</td><td align=right>2 個月</td></tr><tr style="background:linear-gradient(transparent 12%,#ffe94d 12%,#ffe94d 88%,transparent 88%)"><td>用電度數</td><td align=right>1,000 度</td></tr><tr><td>換算每月</td><td align=right style="color:#c00">500 度</td></tr></table>`);
+   h+=`<div class="big" style="top:1060px;font-size:64px;color:#ffd21f;transform:scale(${pop(t,4.3)})">度數 ÷ 2 ＝ 每月</div>`}
+  if(t>=5.6&&t<7.8){const v=2441*ez((t-5.7)/1.0);h+=paper(t,-1.5,`<h3>一期 1,000 度 電費試算</h3><div class="s">10 月到 5 月住宅累進・自行計算</div><table><tr><td>240 度 × 1.78</td><td align=right>427</td></tr><tr><td>420 度 × 2.26</td><td align=right>949</td></tr><tr><td>340 度 × 3.13</td><td align=right>1,064</td></tr></table><div style="margin-top:30px;text-align:right;font:900 86px Inter;color:#111">${fmt(v)}<span style="font-size:40px"> 元</span></div>`);
+   if(t>=6.8)h+=`<div class="circ" style="left:330px;top:815px;width:350px;height:150px;transform:rotate(-5deg) scale(${pop(t,6.8)})"></div>`}
+  if(t>=7.8&&t<10.0){const B=[['600 度',1241],['1,000 度',2441],['1,400 度',4137]],a=ez((t-7.9)/1.0);
+   h+=B.map((b,i)=>`<div style="position:absolute;left:${90+i*190}px;bottom:${300}px;width:150px;height:${b[1]/4137*520*a}px;background:${i==2?'#ff4d4d':i==1?'#ffd21f':'#8a93a6'};border-radius:10px 10px 0 0"></div><div class="big" style="left:${70+i*190}px;right:auto;width:190px;bottom:auto;top:${1000-b[1]/4137*520*a-70}px;font-size:40px">${fmt(b[1]*a)}</div><div class="big" style="left:${70+i*190}px;right:auto;width:190px;top:1000px;font-size:36px;color:#cfd6e4">${b[0]}</div>`).join('')}
+  if(t>=10.0&&t<12.0)h+=`<div class="big" style="top:520px;font-size:150px;color:#ff4d4d;transform:scale(${pop(t,10.0)})">12.83%</div><div class="big" style="top:700px;font-size:110px;color:#fff">↓</div><div class="big" style="top:840px;font-size:170px;color:#ffd21f;transform:scale(${pop(t,10.6)})">0%</div>`;
+  if(t>=12.0)h+=paper(t,1,`<h3>立法院主決議（2026-11-20）</h3><div class="s">是要求，不是公告電價</div><table><tr style="background:linear-gradient(transparent 12%,#ffe94d 12%,#ffe94d 88%,transparent 88%)"><td>住宅每月</td><td align=right>500 度以下</td></tr><tr><td>小商家每月</td><td align=right>1,500 度以下</td></tr><tr><td>凍漲到</td><td align=right style="color:#c00">2028/1/31</td></tr></table>`);
+  h+=`<div class="src">來源：經濟部 2026-12-16、台電電價表、工商時報 2026-11-20<br>電費依累進級距自行計算，不含其他計費項目</div>`;
+ }else{const k=pop(t,END),tap=((t-END-.6)%1.2+1.2)%1.2,press=tap<.25;
+  h+=`<div class="T" style="top:150px;font-size:72px;transform:scale(${k})">查你那一區<i>？</i></div>
+  <div style="position:absolute;left:210px;top:420px;width:300px;height:300px;border-radius:50%;overflow:hidden;border:10px solid #ffd21f;box-shadow:0 0 50px #ffd21f88;transform:scale(${k*(press?.93:1)})"><img src="az.jpg" style="width:100%;height:100%;object-fit:cover"></div>
+  <div style="position:absolute;left:400px;top:${640-(press?0:30)}px;font-size:150px;transform:rotate(-15deg)">👆</div>
+  <div class="T" style="top:820px;font-size:64px;transform:scale(${pop(t,END+.4)})">點頭像<br><i>首頁有地圖連結</i></div>`}
+ E.innerHTML=h}
+setT(0);
+</script>
