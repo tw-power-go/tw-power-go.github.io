@@ -586,6 +586,30 @@
     "12-24 12:00 單日背景 C；讀 JPO4joP7Xkw 72 小時選擇觀看比例；補 QzOgt_Exy_o 24 小時觀看"
    ],
    "fix": "QzOgt_Exy_o（B、碳交易）3 小時 7 次，遠低於 f8oMrqeHHyA 1 小時 144；碳交易題對一般觀眾反差不夠，下一支回到停電／缺電這類切身題"
+  },
+  {
+   "d": "2026-12-24",
+   "slot": "12:00",
+   "done": [
+    "量：造訪 12-23 5、12-24 中午 0；後端 票 0、登記 0、綠電 1；YT 訂閱 4、28 天 6,739；GSC 3 個月 1 點擊 46 曝光",
+    "追蹤：12-21 產發署企業綠電需求調查（2030 年 497 億度、2035 年 833 億度）加進 track s2-2 再生能源 20% 卡、llms.txt；首頁跑馬燈光電 15.68→約 16.3GW；IndexNow 首頁、追蹤頁",
+    "SEO：本週 3 題已滿；舊頁都在 14 天鎖內，只看數字",
+    "Shorts EDHyf_KtUl8 公開（背景 C、看到『未發現任何問題』才發布），音樂 Retro 送出",
+    "bgtest：JPO4joP7Xkw 72 小時 續看 56.7%、平均觀看 73%、1,435 次；動態顯示次數讀不到"
+   ],
+   "stuck": [
+    {
+     "id": "builtin-studio",
+     "why": "內建瀏覽器同時被 Home Go 排程用、停在別的頻道，Studio 編輯器顯示系統錯誤；改在自己的 Chrome 分頁（已切到 Power Go）加音樂與讀數字，沒切內建瀏覽器的頻道以免干擾"
+    }
+   ],
+   "next": [
+    "15:00：確認 EDHyf_KtUl8 音軌、補 24 小時觀看",
+    "12-25 單日背景 B；讀 f8oMrqeHHyA（C）72 小時選擇觀看比例",
+    "下週一（12-28）重新開始每週 2–3 題；seo_plan 第 2 題 AI 資料中心升級、第 4 題核二核三條件（12/18 核二送審是新事實）",
+    "12-28 照第二十三節判定背景 B／C"
+   ],
+   "fix": "前三名仍是「具體數字＋反差問句」（備轉 1,418、電價 12.83% 1,288、核電 11% 1,282）；碳交易 QzOgt_Exy_o 24 小時只有 12 次，抽象題拉不動。今天回到切身的電費題，用反差（應漲 12.83% → 0%）＋帳單金額，背景 C 紙本電價表。B 備轉 72 小時續看 56.7%、平均 73%，B 天然氣 50%／79%，題目差異大過背景差異。旁觀採用：①追蹤頁『最急』改成原報導的『需求最迫切』（已上線）；②之後電費影片第 0 秒標明『住宅』、說明欄寫適用月份（今天說明欄已寫 10 月到 5 月住宅）；③『多繳』可改『差額』、1,000 度旁補平均用電量當脈絡，下一支電費題照做。未採用：把片尾『點頭像』改掉（第十三節規定的片尾句）"
   }
  ],
  "channel_en": {
@@ -966,7 +990,7 @@
    "d": "2026-12-13",
    "id": "Zd4V0dppPJQ",
    "views": 1208,
-   "views_asof": "2026-12-19 09:10",
+   "views_asof": "2026-12-24 12:15",
    "ch": "zh",
    "topic": "核三"
   },
@@ -974,15 +998,15 @@
    "d": "2026-12-14",
    "id": "buKLQbtm_e4",
    "views": 1288,
-   "views_asof": "2026-12-19 09:10",
+   "views_asof": "2026-12-24 12:15",
    "ch": "zh",
    "topic": "電價"
   },
   {
    "d": "2026-12-15",
    "id": "j5IPEnOFdyI",
-   "views": 290,
-   "views_asof": "2026-12-19 09:10",
+   "views": 293,
+   "views_asof": "2026-12-24 12:15",
    "ch": "zh",
    "topic": "CBAM",
    "views_24h": 229
@@ -996,8 +1020,8 @@
    "style_note": "問句開頭＋指針表與階梯圖",
    "views_24h": 20,
    "views_7d": null,
-   "views": 40,
-   "views_asof": "2026-12-20 12:07",
+   "views": 42,
+   "views_asof": "2026-12-24 12:15",
    "views_21h": 19,
    "avg_watched": "144%"
   },
@@ -1010,8 +1034,8 @@
    "style_note": "數字開頭（11%＋100 格圖）",
    "views_24h": 1087,
    "views_7d": null,
-   "views": 1281,
-   "views_asof": "2026-12-21 12:08",
+   "views": 1282,
+   "views_asof": "2026-12-24 12:15",
    "views_9h": 946
   },
   {
@@ -1024,7 +1048,7 @@
    "views_24h": 4,
    "views_7d": null,
    "views": 4,
-   "views_asof": "2026-12-21 12:08",
+   "views_asof": "2026-12-24 12:15",
    "views_14h": 3
   },
   {
@@ -1059,7 +1083,7 @@
     ]
    },
    "views": 0,
-   "views_asof": "2026-12-21 12:08",
+   "views_asof": "2026-12-24 12:15",
    "views_11h": 0
   },
   {
@@ -1090,7 +1114,7 @@
     ]
    },
    "views": 45,
-   "views_asof": "2026-12-23 12:10"
+   "views_asof": "2026-12-24 12:15"
   },
   {
    "d": "2026-12-19",
@@ -1129,7 +1153,7 @@
     ]
    },
    "views": 159,
-   "views_asof": "2026-12-23 12:10",
+   "views_asof": "2026-12-24 12:15",
    "views_24h_note": "發布後 1 天 2 小時，分析頁 136、平均觀看 89%"
   },
   {
@@ -1172,7 +1196,7 @@
    },
    "views_13h": 49,
    "avgpct_13h": 78.5,
-   "views_asof": "2026-12-23 12:10",
+   "views_asof": "2026-12-24 12:15",
    "music_ok": "2026-12-21 01:40 編輯器音訊軌在",
    "views": 56
   },
@@ -1212,9 +1236,9 @@
    },
    "music_ok": "2026-12-22 05:55 編輯器音訊列有波形（Statement），已確認",
    "views_17h": 1313,
-   "views_asof": "2026-12-23 12:10",
+   "views_asof": "2026-12-24 12:15",
    "avgpct_25h": 73,
-   "views": 1375
+   "views": 1418
   },
   {
    "d": "2026-12-22",
@@ -1255,8 +1279,8 @@
    },
    "music_ok": "2026-12-22 15:10 編輯器音訊列有波形（Motivational Quest），已確認",
    "views_1h": 144,
-   "views": 947,
-   "views_asof": "2026-12-23 12:10",
+   "views": 967,
+   "views_asof": "2026-12-24 12:15",
    "views_24h_note": "約 22 小時 947（Studio 清單）；分析頁發布後 21 小時 58 分 953、平均觀看 95%",
    "views_48h_note": "2026-12-23 15:10 Studio 清單 947"
   },
@@ -1276,7 +1300,7 @@
     "台灣電力",
     "CBAM"
    ],
-   "views_24h": null,
+   "views_24h": 12,
    "views_7d": null,
    "check7": {
     "ok": [
@@ -1295,7 +1319,48 @@
     ]
    },
    "music_ok": "2026-12-23 15:10 重新載入編輯器，音訊列為連續波形（Beat Your Competition），已確認",
-   "views_3h": 7
+   "views_3h": 7,
+   "views": 12,
+   "views_asof": "2026-12-24 12:15",
+   "avgpct_24h": 77
+  },
+  {
+   "d": "2026-12-24",
+   "id": "EDHyf_KtUl8",
+   "ch": "zh",
+   "topic": "12 月電費：一期 1,000 度約 2,441 元（電價沒漲）",
+   "style_note": "背景 C 文件證據：深灰底＋紙本住宅累進電價表逐行螢光筆、紅圈 4.24 元→帳單 2 個月 1,000 度＝每月 500 度→試算三行加總 2,441 元紅圈→長條 600/1,000/1,400 度＝1,241/2,441/4,137 元→12.83%↓0%→立法院主決議表（500 度以下凍漲到 2028/1）→片尾點頭像；問句開頭「電價沒漲 你家電費多少？」",
+   "bg": "C",
+   "title": "電價沒漲，你家電費多少？兩個月 1,000 度約 2,441 元",
+   "article": "https://tw-power-go.github.io/articles/electricity-bill-500-kwh.html",
+   "music": "Retro",
+   "tags": [
+    "電價",
+    "電費",
+    "台灣電力",
+    "台電",
+    "電價審議會"
+   ],
+   "views_24h": null,
+   "views_7d": null,
+   "check7": {
+    "ok": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "miss": [
+     {
+      "n": 7,
+      "why": "發片後未停留互動 10 分鐘"
+     }
+    ]
+   },
+   "music_note": "2026-12-24 12:40 Chrome 編輯器加 Retro、確認變更後顯示『編輯的影片正在處理中』；15:00 重開編輯器確認音訊列",
+   "gen": "ops/video/v-bill.html, r-bill.js"
   }
  ],
  "shorts_en": [
@@ -1965,15 +2030,120 @@
    },
    "threads": "讀不到（Chrome 的 Threads 登出，粉絲頁顯示 0 位粉絲）",
    "threads_yt_views": "讀不到"
+  },
+  {
+   "d": "2026-12-24",
+   "slot": "12:00",
+   "site_visits": {
+    "2026-12-23": 5,
+    "2026-12-24_noon": 0,
+    "7d_12-17_to_12-23": 68
+   },
+   "backend": {
+    "votes": {
+     "too": 0,
+     "fair": 0,
+     "cheap": 0
+    },
+    "outages_24h": 0,
+    "renew": {
+     "10013010": {
+      "solar": 1
+     }
+    },
+    "leads": {
+     "home": 0,
+     "biz": 0,
+     "vendor": 0
+    }
+   },
+   "yt": {
+    "subs": 4,
+    "views_28d": 6739,
+    "views_48h": 1081,
+    "monthly_viewers": 2583,
+    "asof": "Studio 2026-12-24 12:15（圖表到 12-22）",
+    "top3": [
+     [
+      "備轉容量率綠燈，為什麼還會停電？",
+      1418
+     ],
+     [
+      "台灣電價應該漲 12.83%，為什麼沒漲？",
+      1288
+     ],
+     [
+      "核二核三全開約占 11% 的電，台灣就夠了嗎？",
+      1282
+     ]
+    ]
+   },
+   "gsc": {
+    "range": "3 個月，資料到 2026-12-22",
+    "clicks": 1,
+    "impr": 46,
+    "ctr": "2.2%",
+    "pos": 10.3,
+    "pages": [
+     [
+      "/",
+      1,
+      2,
+      6.0
+     ],
+     [
+      "electricity-bill-500-kwh",
+      0,
+      14,
+      8.6
+     ],
+     [
+      "en-taiwan-carbon-fee",
+      0,
+      8,
+      7.2
+     ],
+     [
+      "low-use-homes-taiwan",
+      0,
+      8,
+      22.0
+     ],
+     [
+      "lng-reserve-days-taiwan",
+      0,
+      6,
+      7.8
+     ],
+     [
+      "cbam-taiwan-sme",
+      0,
+      3,
+      7.0
+     ],
+     [
+      "carbon-fee-first-year",
+      0,
+      3,
+      7.7
+     ],
+     [
+      "en-electricity-bill-500-kwh",
+      0,
+      2,
+      8.5
+     ]
+    ]
+   }
   }
  ],
  "gate": {
-  "d": "2026-12-20",
+  "d": "2026-12-24",
   "passed": false,
-  "web": "5／1,000（12-19 全天）",
-  "yt_day": "28 天 4,100（日均約 146）",
+  "web": "5／1,000（12-23 全天）",
+  "yt_day": "28 天 6,739（日均約 241）",
   "streak_days": 0,
-  "top_video": "1,288／10,000"
+  "top_video": "1,418／10,000"
  },
  "money_step": {
   "n": 0,
@@ -1989,23 +2159,15 @@
    "k": "查收錄",
    "d": "2026-12-18",
    "why": "12-18 補要求建立索引 4 篇：nuclear-restart-enough-power、en-nuclear-restart-enough-power、en-cbam-taiwan-sme、en-low-use-homes-taiwan；12-19 複查全部"
-  },
-  {
-   "k": "threads",
-   "d": "2026-12-23",
-   "why": "Chrome 的 Threads 仍登出（12-21 起），留給創辦人登入；貼文草稿見 draft_1223",
-   "draft_1223": "台灣的碳交易開始了嗎？\n\n12/11 啟動的是「試行平台」：2027–2028 年約 127 廠做模擬拍賣，沒有真錢，額度約 9 成免費。\n\n現在真正要付的是碳費：表定每噸 300 元，但第一次收費的 461 廠裡，402 廠適用 50 或 100 元。\n\n你的工廠或公司，有被客戶要過用電或碳排資料嗎？\n\n（資料：環境部、碳費收費辦法、數位時代 2026-12-11）"
   }
  ],
  "run": {
-  "d": "2026-12-23",
+  "d": "2026-12-24",
   "slot": "12:00",
   "ok": true,
-  "why": "中英碳交易 ETS vs 碳費文章上線（ChatGPT、Gemini 2 輪＋Grok 1 輪）、Shorts QzOgt_Exy_o 公開（背景 B）＋Beat Your Competition 已送出（處理中，15:00 確認音軌）",
+  "why": "SEO（A 類）本週 3 題已滿（12/21、12/22、12/23），不寫新文章；改舊頁：曝光最多的 electricity-bill-500-kwh 今天 07:37 已被另一趟改過、其餘文章 12/23 剛做過 SEO 修改，都在 14 天鎖內，今天只看數字＝完成。Shorts EDHyf_KtUl8 公開（背景 C）＋Retro 已送出（處理中，15:00 確認音軌）",
   "urls": [
-   "https://tw-power-go.github.io/articles/taiwan-ets-vs-carbon-fee.html",
-   "https://tw-power-go.github.io/articles/en-taiwan-ets-vs-carbon-fee.html",
-   "https://youtube.com/shorts/QzOgt_Exy_o"
+   "https://youtube.com/shorts/EDHyf_KtUl8"
   ]
  },
  "music_used": [
@@ -2088,6 +2250,11 @@
    "d": "2026-12-23",
    "v": "QzOgt_Exy_o",
    "m": "Beat Your Competition"
+  },
+  {
+   "d": "2026-12-24",
+   "v": "EDHyf_KtUl8",
+   "m": "Retro"
   }
  ],
  "music_missing": 0,
@@ -2290,10 +2457,12 @@
    "v": "JPO4joP7Xkw",
    "type": "B",
    "shown": null,
-   "chose": null,
-   "avgpct": null,
-   "views": null,
-   "read_after": "2026-12-24 12:30 之後"
+   "chose": 56.7,
+   "avgpct": 73,
+   "views": 1435,
+   "read_after": "2026-12-24 12:30 之後",
+   "read_at": "2026-12-24 12:45",
+   "note": "「在動態消息中顯示」未讀到（觸及頁只有流量來源，Shorts 推薦 96.7%）；續看觀眾比率 56.7%、平均觀看時間比例 73%"
   },
   {
    "d": "2026-12-22",
@@ -2314,6 +2483,16 @@
    "avgpct": null,
    "views": null,
    "read_after": "2026-12-26 12:30 之後"
+  },
+  {
+   "d": "2026-12-24",
+   "v": "EDHyf_KtUl8",
+   "type": "C",
+   "shown": null,
+   "chose": null,
+   "avgpct": null,
+   "views": null,
+   "read_after": "2026-12-27 12:40 之後"
   }
  ],
  "seo_plan": {
@@ -2384,5 +2563,6 @@
   ],
   "note": "六站：1 能源 2 發電 3 電網 4 供需 5 用電 6 空屋（2026-12-20 上線）。每天 1–5 題、品質優先。"
  },
- "seo_plan_note": "2026-12-20 由 Claude 依新聞與 Search Console 排出（未經三方辯論排序；每題寫之前仍照 seo-ai-debate）"
+ "seo_plan_note": "2026-12-20 由 Claude 依新聞與 Search Console 排出（未經三方辯論排序；每題寫之前仍照 seo-ai-debate）",
+ "seo_edits": []
 }
