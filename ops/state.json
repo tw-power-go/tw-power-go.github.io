@@ -610,6 +610,29 @@
     "12-28 照第二十三節判定背景 B／C"
    ],
    "fix": "前三名仍是「具體數字＋反差問句」（備轉 1,418、電價 12.83% 1,288、核電 11% 1,282）；碳交易 QzOgt_Exy_o 24 小時只有 12 次，抽象題拉不動。今天回到切身的電費題，用反差（應漲 12.83% → 0%）＋帳單金額，背景 C 紙本電價表。B 備轉 72 小時續看 56.7%、平均 73%，B 天然氣 50%／79%，題目差異大過背景差異。旁觀採用：①追蹤頁『最急』改成原報導的『需求最迫切』（已上線）；②之後電費影片第 0 秒標明『住宅』、說明欄寫適用月份（今天說明欄已寫 10 月到 5 月住宅）；③『多繳』可改『差額』、1,000 度旁補平均用電量當脈絡，下一支電費題照做。未採用：把片尾『點頭像』改掉（第十三節規定的片尾句）"
+  },
+  {
+   "d": "2026-12-25",
+   "slot": "12:00",
+   "done": [
+    "量：造訪 12-24 2、12-25 中午 5；後端 票 0、登記 0、綠電 1；YT 訂閱 5、28 天 7,196；GSC（官方試算表）28 天 1 點擊 46 曝光、收錄 9/28",
+    "EDHyf_KtUl8 24 小時 1,138、平均看完 75%；音軌 Retro 確認",
+    "追蹤：今日無新進度（12-24 立院能源署預算：光電約 16GW、離岸約 5GW，與追蹤頁相同；15–18GW 為 7 月計畫）",
+    "SEO：本週 3 題已滿；Search Console 要求建立索引 track.html、operating-reserve-green-light-blackout",
+    "Shorts：t4-sxcJgJTk 已排 20:00（對話做，5 件事），記進 shorts、music_used、hero"
+   ],
+   "stuck": [
+    {
+     "id": "yt-account",
+     "why": "內建瀏覽器 authuser=1 的 Studio 預設進 Bin Chang 頻道，直接開 Power Go 網址會 403；要從 Studio 頭像『切換帳戶』點 @twpowergo 才進得去"
+    }
+   ],
+   "next": [
+    "12-26 12:00：讀 f8oMrqeHHyA 72 小時選擇觀看比例（14:10 後）、t4-sxcJgJTk 24 小時觀看",
+    "12-26 再送 2 頁要求建立索引（nuclear-restart-enough-power、south-north-power-grid-bottleneck）",
+    "12-28 週一：新一週 2–3 題；照第二十三節判定背景"
+   ],
+   "fix": "電費題 EDHyf_KtUl8（C、具體金額＋反差）24 小時 1,138、看完 75%，碳交易 QzOgt_Exy_o 只有 40：切身金額＋反差仍是最強。看的人採用：電費類影片說明欄寫出累進級距與費率表生效日（下一支電費題照做）；外國記者角度的英文來源清單英文文章已有，不另做"
   }
  ],
  "channel_en": {
@@ -1236,9 +1259,9 @@
    },
    "music_ok": "2026-12-22 05:55 編輯器音訊列有波形（Statement），已確認",
    "views_17h": 1313,
-   "views_asof": "2026-12-24 12:15",
+   "views_asof": "2026-12-25 12:20",
    "avgpct_25h": 73,
-   "views": 1418
+   "views": 1431
   },
   {
    "d": "2026-12-22",
@@ -1279,8 +1302,8 @@
    },
    "music_ok": "2026-12-22 15:10 編輯器音訊列有波形（Motivational Quest），已確認",
    "views_1h": 144,
-   "views": 967,
-   "views_asof": "2026-12-24 12:15",
+   "views": 1095,
+   "views_asof": "2026-12-25 12:20",
    "views_24h_note": "約 22 小時 947（Studio 清單）；分析頁發布後 21 小時 58 分 953、平均觀看 95%",
    "views_48h_note": "2026-12-23 15:10 Studio 清單 947"
   },
@@ -1320,8 +1343,8 @@
    },
    "music_ok": "2026-12-23 15:10 重新載入編輯器，音訊列為連續波形（Beat Your Competition），已確認",
    "views_3h": 7,
-   "views": 12,
-   "views_asof": "2026-12-24 12:15",
+   "views": 40,
+   "views_asof": "2026-12-25 12:20",
    "avgpct_24h": 77
   },
   {
@@ -1341,7 +1364,7 @@
     "台電",
     "電價審議會"
    ],
-   "views_24h": null,
+   "views_24h": 1138,
    "views_7d": null,
    "check7": {
     "ok": [
@@ -1360,7 +1383,32 @@
     ]
    },
    "music_note": "2026-12-24 12:40 Chrome 編輯器加 Retro、確認變更後顯示『編輯的影片正在處理中』；15:00 重開編輯器確認音訊列",
-   "gen": "ops/video/v-bill.html, r-bill.js"
+   "gen": "ops/video/v-bill.html, r-bill.js",
+   "avgpct_24h": 75,
+   "views": 1110,
+   "views_asof": "2026-12-25 12:20",
+   "music_ok": "2026-12-25 12:20 內建瀏覽器重開編輯器，音訊列有波形（Retro），已確認"
+  },
+  {
+   "d": "2026-12-25",
+   "id": "t4-sxcJgJTk",
+   "ch": "zh",
+   "topic": "日月潭一天能掉 2 公尺：抽蓄水力＝全台最大儲能 260.2 萬瓩",
+   "style_note": "12/25 對話做（RULES 第四十三節審片期，創辦人已確認）：3D 黑色電塔主角；第一個答案水放下山發電；第二個答案電用不完再抽上山，日月潭 260.2 萬瓩全台最大儲能；音樂停在 9.3 秒",
+   "bg": "3D",
+   "title": "日月潭一天能掉 2 公尺，不是乾旱，水去哪了？",
+   "music": "Electro Dollars",
+   "s5": true,
+   "five": {
+    "hero": "黑色電塔（hero/pg3d_pg.py.txt）",
+    "a1": "水放下山去發電",
+    "a2": "電用不完時再把水抽上山，全台最大儲能 260.2 萬瓩",
+    "music_stop": "9.3 秒"
+   },
+   "publish": "排程 2026-12-25 20:00",
+   "views_24h": null,
+   "views_7d": null,
+   "gen": "項目總機盤 hero/pg15.html.txt"
   }
  ],
  "shorts_en": [
@@ -2135,15 +2183,136 @@
      ]
     ]
    }
+  },
+  {
+   "d": "2026-12-25",
+   "slot": "12:00",
+   "site_visits": {
+    "2026-12-24": 2,
+    "2026-12-25_noon": 5,
+    "7d_12-18_to_12-24": 41
+   },
+   "backend": {
+    "votes": {
+     "too": 0,
+     "fair": 0,
+     "cheap": 0
+    },
+    "outages_24h": 0,
+    "renew": {
+     "10013010": {
+      "solar": 1
+     }
+    },
+    "leads": {
+     "home": 0,
+     "biz": 0,
+     "vendor": 0
+    }
+   },
+   "yt": {
+    "subs": 5,
+    "views_28d": 7196,
+    "views_48h": 1385,
+    "monthly_viewers": 2736,
+    "asof": "Studio 2026-12-25 12:20（圖表到 12-23）",
+    "top3": [
+     [
+      "備轉容量率綠燈，為什麼還會停電？",
+      1431
+     ],
+     [
+      "台灣電價應該漲 12.83%，為什麼沒漲？",
+      1288
+     ],
+     [
+      "核二核三全開約占 11% 的電，台灣就夠了嗎？",
+      1282
+     ]
+    ]
+   },
+   "gsc": {
+    "src": "SEO 官方資料試算表 2026-12-25 04:46",
+    "range": "2026-11-25～2026-12-22",
+    "clicks": 1,
+    "impr": 46,
+    "pos": 10.3,
+    "indexed": "9/28",
+    "sitemap": "等待中，上次讀取 從未",
+    "pages": [
+     [
+      "electricity-bill-500-kwh",
+      0,
+      14,
+      8.6
+     ],
+     [
+      "en-taiwan-carbon-fee",
+      0,
+      8,
+      7.3
+     ],
+     [
+      "low-use-homes-taiwan",
+      0,
+      8,
+      22.0
+     ],
+     [
+      "lng-reserve-days-taiwan",
+      0,
+      6,
+      7.8
+     ],
+     [
+      "carbon-fee-first-year",
+      0,
+      3,
+      7.7
+     ],
+     [
+      "cbam-taiwan-sme",
+      0,
+      3,
+      7.0
+     ],
+     [
+      "/",
+      1,
+      2,
+      6.0
+     ],
+     [
+      "en-electricity-bill-500-kwh",
+      0,
+      2,
+      8.5
+     ]
+    ],
+    "queries": [
+     [
+      "12月電費",
+      1,
+      0,
+      11.0
+     ],
+     [
+      "台灣房屋自有率",
+      1,
+      0,
+      66.0
+     ]
+    ]
+   }
   }
  ],
  "gate": {
-  "d": "2026-12-24",
+  "d": "2026-12-25",
   "passed": false,
-  "web": "5／1,000（12-23 全天）",
-  "yt_day": "28 天 6,739（日均約 241）",
+  "web": "2／1,000（12-24 全天）",
+  "yt_day": "28 天 7,196（日均約 257）",
   "streak_days": 0,
-  "top_video": "1,418／10,000"
+  "top_video": "1,431／10,000"
  },
  "money_step": {
   "n": 0,
@@ -2157,17 +2326,17 @@
   },
   {
    "k": "查收錄",
-   "d": "2026-12-18",
-   "why": "12-18 補要求建立索引 4 篇：nuclear-restart-enough-power、en-nuclear-restart-enough-power、en-cbam-taiwan-sme、en-low-use-homes-taiwan；12-19 複查全部"
+   "d": "2026-12-26",
+   "why": "12-25 送 track.html、operating-reserve-green-light-blackout；28 頁只收錄 9 頁，每天最多再送 2 頁，sitemap 仍顯示從未讀取"
   }
  ],
  "run": {
-  "d": "2026-12-24",
+  "d": "2026-12-25",
   "slot": "12:00",
   "ok": true,
-  "why": "SEO（A 類）本週 3 題已滿（12/21、12/22、12/23），不寫新文章；改舊頁：曝光最多的 electricity-bill-500-kwh 今天 07:37 已被另一趟改過、其餘文章 12/23 剛做過 SEO 修改，都在 14 天鎖內，今天只看數字＝完成。Shorts EDHyf_KtUl8 公開（背景 C）＋Retro 已送出（處理中，15:00 確認音軌）",
+  "why": "SEO（A 類）本週 3 題已滿，不寫；未收錄頁照第三十八節第 1 點送要求建立索引 2 頁。Shorts 照 RULES 第四十三節：今天這支 t4-sxcJgJTk 由對話做好、已加音樂 Electro Dollars、排程 20:00 公開，本趟不再做",
   "urls": [
-   "https://youtube.com/shorts/EDHyf_KtUl8"
+   "https://youtube.com/shorts/t4-sxcJgJTk"
   ]
  },
  "music_used": [
@@ -2255,6 +2424,11 @@
    "d": "2026-12-24",
    "v": "EDHyf_KtUl8",
    "m": "Retro"
+  },
+  {
+   "d": "2026-12-25",
+   "v": "t4-sxcJgJTk",
+   "m": "Electro Dollars"
   }
  ],
  "music_missing": 0,
@@ -2564,5 +2738,25 @@
   "note": "六站：1 能源 2 發電 3 電網 4 供需 5 用電 6 空屋（2026-12-20 上線）。每天 1–5 題、品質優先。"
  },
  "seo_plan_note": "2026-12-20 由 Claude 依新聞與 Search Console 排出（未經三方辯論排序；每題寫之前仍照 seo-ai-debate）",
- "seo_edits": []
+ "seo_edits": [
+  {
+   "d": "2026-12-25",
+   "url": "https://tw-power-go.github.io/track.html",
+   "w": "未收錄：Search Console 要求建立索引（不改內容）",
+   "b": "未編入（Google 無法辨識的網址）",
+   "due": "2027-01-08"
+  },
+  {
+   "d": "2026-12-25",
+   "url": "https://tw-power-go.github.io/articles/operating-reserve-green-light-blackout.html",
+   "w": "未收錄：Search Console 要求建立索引（不改內容）",
+   "b": "未編入（Google 無法辨識的網址）",
+   "due": "2027-01-08"
+  }
+ ],
+ "hero": {
+  "name": "黑色電塔",
+  "file": "項目總機盤 hero/pg3d_pg.py.txt、hero/char/powergo.js",
+  "d": "2026-12-25"
+ }
 }
