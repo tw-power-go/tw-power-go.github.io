@@ -633,6 +633,33 @@
     "12-28 週一：新一週 2–3 題；照第二十三節判定背景"
    ],
    "fix": "電費題 EDHyf_KtUl8（C、具體金額＋反差）24 小時 1,138、看完 75%，碳交易 QzOgt_Exy_o 只有 40：切身金額＋反差仍是最強。看的人採用：電費類影片說明欄寫出累進級距與費率表生效日（下一支電費題照做）；外國記者角度的英文來源清單英文文章已有，不另做"
+  },
+  {
+   "d": "2026-12-26",
+   "slot": "12:00",
+   "done": [
+    "量：造訪 12-25 12、12-26 13:00 前 2；後端 票 0、登記 0、綠電 1；YT 訂閱 5、28 天 8,313、48 小時 2,077",
+    "追蹤：今日無新進度（12/9 核三安檢 18–24 個月、天然氣 1/1 起 14 天皆已在追蹤頁）",
+    "SEO：本週 3 題已滿，舊頁在 14 天鎖內，只看數字",
+    "Shorts LgV2ASqI8dQ 公開（看到『檢查完畢，未發現任何問題』才發布），音樂 Brain Trust 送出",
+    "bgtest：f8oMrqeHHyA（C）72 小時續看 47.4%、1,104 次；QzOgt_Exy_o（B）續看 46.0%、46 次"
+   ],
+   "stuck": [
+    {
+     "id": "gh-upload",
+     "why": "GitHub 上傳頁檔案還在『Uploading』就按 Commit 會跳錯誤頁，前兩次失敗；要等進度條跑完、檔名列出現 × 才按"
+    },
+    {
+     "id": "gsc-inspect",
+     "why": "Search Console 檢查網址直連網址 404，要求建立索引沒送"
+    }
+   ],
+   "next": [
+    "15:00：確認 LgV2ASqI8dQ 音軌、補 t4-sxcJgJTk 24 小時",
+    "12-27 單日背景 B；讀 EDHyf_KtUl8 72 小時",
+    "12-28 週一：新一週 2–3 題；照第二十三節判定背景 B／C"
+   ],
+   "fix": "前三名仍是具體數字＋反差（備轉 1,445、電價 1,288、核電 1,282）；12/25 日月潭（3D 主角新做法）17 小時 929，與電費題同級。今天把 12/20 只有 56 次的天然氣題用 5 件事新做法重做（主角＋A/B 倒數＋第二個答案），隔天比較是題目還是做法的問題。看的人採用：標題去掉『只有』改『實際平均』（已改）；未採用：改掉『點頭像』片尾句與 A/B 選項（第十三、四十二節規定）。背景 C 72 小時續看 47.4% vs B 46–57%，差距小於題目差距"
   }
  ],
  "channel_en": {
@@ -1302,8 +1329,8 @@
    },
    "music_ok": "2026-12-22 15:10 編輯器音訊列有波形（Motivational Quest），已確認",
    "views_1h": 144,
-   "views": 1095,
-   "views_asof": "2026-12-25 12:20",
+   "views": 1104,
+   "views_asof": "2026-12-26 13:15",
    "views_24h_note": "約 22 小時 947（Studio 清單）；分析頁發布後 21 小時 58 分 953、平均觀看 95%",
    "views_48h_note": "2026-12-23 15:10 Studio 清單 947"
   },
@@ -1343,8 +1370,8 @@
    },
    "music_ok": "2026-12-23 15:10 重新載入編輯器，音訊列為連續波形（Beat Your Competition），已確認",
    "views_3h": 7,
-   "views": 40,
-   "views_asof": "2026-12-25 12:20",
+   "views": 46,
+   "views_asof": "2026-12-26 13:20",
    "avgpct_24h": 77
   },
   {
@@ -1385,8 +1412,8 @@
    "music_note": "2026-12-24 12:40 Chrome 編輯器加 Retro、確認變更後顯示『編輯的影片正在處理中』；15:00 重開編輯器確認音訊列",
    "gen": "ops/video/v-bill.html, r-bill.js",
    "avgpct_24h": 75,
-   "views": 1110,
-   "views_asof": "2026-12-25 12:20",
+   "views": 1185,
+   "views_asof": "2026-12-26 13:10",
    "music_ok": "2026-12-25 12:20 內建瀏覽器重開編輯器，音訊列有波形（Retro），已確認"
   },
   {
@@ -1406,9 +1433,60 @@
     "music_stop": "9.3 秒"
    },
    "publish": "排程 2026-12-25 20:00",
+   "views_24h": 929,
+   "views_7d": null,
+   "gen": "項目總機盤 hero/pg15.html.txt",
+   "views_24h_note": "約 17 小時 929（Studio 頻道總覽 2026-12-26 13:20）"
+  },
+  {
+   "d": "2026-12-26",
+   "id": "LgV2ASqI8dQ",
+   "ch": "zh",
+   "topic": "天然氣安全存量 1/1 起 14 天：每天早上 8 點都要到；天數＝存量÷去年平均每天用量",
+   "style_note": "背景 C 文件證據（紙本法定天數表、螢光筆 14 天、紅圈 10.9）＋黑色電塔主角；A/B 選項倒數；長條 3 月 11.9／4 月 11.5 對 14 虛線；揭曉前 9.3 秒音樂停；第二個答案算法卡；片尾一行點頭像",
+   "bg": "C",
+   "title": "1/1 起天然氣要存 14 天，2024 年實際平均 10.9 天？",
+   "title_first": "1/1 起天然氣要存 14 天，2024 年平均只有 10.9 天？（看的人建議去掉『只有』，13:25 改）",
+   "article": "https://tw-power-go.github.io/articles/lng-reserve-days-taiwan.html",
+   "music": "Brain Trust",
+   "music_stop": "9.3 秒（編輯器拖尾端，13:18 確認變更後顯示正在處理中；15:00 確認音軌）",
+   "tags": [
+    "天然氣",
+    "安全存量",
+    "台灣電力",
+    "能源安全",
+    "中油"
+   ],
+   "s5": true,
+   "five": {
+    "hero": "黑色電塔（hero/char/powergo.js）",
+    "a1": "每天早上 8 點都要 14 天，不是平均",
+    "a2": "天數是存量（儲槽＋到港、船上）÷去年平均每天用量，不是斷貨能撐的天數",
+    "end": 2.3,
+    "hook": "1/1 起要 14 天 vs 2024 實際平均 10.9 天",
+    "music_stop": "9.3"
+   },
+   "check7": {
+    "ok": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "miss": [
+     {
+      "n": 7,
+      "why": "發片後未停留互動 10 分鐘"
+     }
+    ]
+   },
+   "gen": "ops 外：/home/claude/yt/pg26.html（lib.js＋hero/char/powergo.js），影片檔 repo brand/pg_short_1226_lng.mp4",
+   "upload": "idforbin 內建瀏覽器，Studio 頭像切換帳戶到 Power Go；GitHub raw fetch＋DataTransfer",
    "views_24h": null,
    "views_7d": null,
-   "gen": "項目總機盤 hero/pg15.html.txt"
+   "note": "同主題 12/20 aT85K5nFg9U（B、無主角）只有 56 次；這支用 5 件事新做法重做，可直接比較做法差異"
   }
  ],
  "shorts_en": [
@@ -2304,15 +2382,64 @@
      ]
     ]
    }
+  },
+  {
+   "d": "2026-12-26",
+   "slot": "12:00",
+   "site_visits": {
+    "2026-12-25": 12,
+    "2026-12-26_13:00": 2,
+    "7d_12-19_to_12-25": 46
+   },
+   "backend": {
+    "votes": {
+     "too": 0,
+     "fair": 0,
+     "cheap": 0
+    },
+    "outages_24h": 0,
+    "renew": {
+     "10013010": {
+      "solar": 1
+     }
+    },
+    "leads": {
+     "home": 0,
+     "biz": 0,
+     "vendor": 0
+    }
+   },
+   "yt": {
+    "subs": 5,
+    "views_28d": 8313,
+    "views_48h": 2077,
+    "monthly_viewers": 3152,
+    "asof": "Studio 2026-12-26 13:20（圖表到 12-24）",
+    "top3": [
+     [
+      "備轉容量率綠燈，為什麼還會停電？",
+      1445
+     ],
+     [
+      "台灣電價應該漲 12.83%，為什麼沒漲？",
+      1288
+     ],
+     [
+      "核二核三全開約占 11% 的電，台灣就夠了嗎？",
+      1282
+     ]
+    ]
+   },
+   "gsc": "本趟未讀（Search Console 檢查網址頁 404；沿用 12-25 官方試算表 1 點擊 46 曝光、收錄 9/28）"
   }
  ],
  "gate": {
-  "d": "2026-12-25",
+  "d": "2026-12-26",
   "passed": false,
-  "web": "2／1,000（12-24 全天）",
-  "yt_day": "28 天 7,196（日均約 257）",
+  "web": "12／1,000（12-25 全天）",
+  "yt_day": "28 天 8,313（日均約 297）",
   "streak_days": 0,
-  "top_video": "1,431／10,000"
+  "top_video": "1,445／10,000"
  },
  "money_step": {
   "n": 0,
@@ -2326,17 +2453,22 @@
   },
   {
    "k": "查收錄",
+   "d": "2026-12-27",
+   "why": "12-25 送 track.html、operating-reserve-green-light-blackout；28 頁只收錄 9 頁，每天最多再送 2 頁，sitemap 仍顯示從未讀取；12-26 Search Console 檢查網址直連 404，沒送成，改從首頁進入再送 nuclear-restart-enough-power、south-north-power-grid-bottleneck"
+  },
+  {
+   "k": "音軌確認",
    "d": "2026-12-26",
-   "why": "12-25 送 track.html、operating-reserve-green-light-blackout；28 頁只收錄 9 頁，每天最多再送 2 頁，sitemap 仍顯示從未讀取"
+   "why": "15:00 重開 LgV2ASqI8dQ 編輯器確認 Brain Trust 波形、停在 9.3 秒"
   }
  ],
  "run": {
-  "d": "2026-12-25",
+  "d": "2026-12-26",
   "slot": "12:00",
   "ok": true,
-  "why": "SEO（A 類）本週 3 題已滿，不寫；未收錄頁照第三十八節第 1 點送要求建立索引 2 頁。Shorts 照 RULES 第四十三節：今天這支 t4-sxcJgJTk 由對話做好、已加音樂 Electro Dollars、排程 20:00 公開，本趟不再做",
+  "why": "SEO（A 類）本週 3 題已滿，不寫；舊頁都在 14 天鎖內。Shorts LgV2ASqI8dQ 公開（5 件事、背景 C、音樂 Brain Trust 停在 9.3 秒）",
   "urls": [
-   "https://youtube.com/shorts/t4-sxcJgJTk"
+   "https://youtube.com/shorts/LgV2ASqI8dQ"
   ]
  },
  "music_used": [
@@ -2429,6 +2561,11 @@
    "d": "2026-12-25",
    "v": "t4-sxcJgJTk",
    "m": "Electro Dollars"
+  },
+  {
+   "d": "2026-12-26",
+   "v": "LgV2ASqI8dQ",
+   "m": "Brain Trust"
   }
  ],
  "music_missing": 0,
@@ -2643,20 +2780,24 @@
    "v": "f8oMrqeHHyA",
    "type": "C",
    "shown": null,
-   "chose": null,
+   "chose": 47.4,
    "avgpct": null,
-   "views": null,
-   "read_after": "2026-12-25 14:10 之後"
+   "views": 1104,
+   "read_after": "2026-12-25 14:10 之後",
+   "read_at": "2026-12-26 13:15",
+   "note": "「在動態消息中顯示」未讀到；續看觀眾比率 47.4%；平均觀看百分比總覽頁沒有顯示（未讀到）；Shorts 推薦 97%"
   },
   {
    "d": "2026-12-23",
    "v": "QzOgt_Exy_o",
    "type": "B",
    "shown": null,
-   "chose": null,
+   "chose": 46.0,
    "avgpct": null,
-   "views": null,
-   "read_after": "2026-12-26 12:30 之後"
+   "views": 46,
+   "read_after": "2026-12-26 12:30 之後",
+   "read_at": "2026-12-26 13:20",
+   "note": "續看觀眾比率 46.0%；平均觀看百分比未讀到"
   },
   {
    "d": "2026-12-24",
@@ -2667,6 +2808,16 @@
    "avgpct": null,
    "views": null,
    "read_after": "2026-12-27 12:40 之後"
+  },
+  {
+   "d": "2026-12-26",
+   "v": "LgV2ASqI8dQ",
+   "type": "C",
+   "shown": null,
+   "chose": null,
+   "avgpct": null,
+   "views": null,
+   "read_after": "2026-12-29 13:20 之後"
   }
  ],
  "seo_plan": {
