@@ -660,6 +660,23 @@
     "12-28 週一：新一週 2–3 題；照第二十三節判定背景 B／C"
    ],
    "fix": "前三名仍是具體數字＋反差（備轉 1,445、電價 1,288、核電 1,282）；12/25 日月潭（3D 主角新做法）17 小時 929，與電費題同級。今天把 12/20 只有 56 次的天然氣題用 5 件事新做法重做（主角＋A/B 倒數＋第二個答案），隔天比較是題目還是做法的問題。看的人採用：標題去掉『只有』改『實際平均』（已改）；未採用：改掉『點頭像』片尾句與 A/B 選項（第十三、四十二節規定）。背景 C 72 小時續看 47.4% vs B 46–57%，差距小於題目差距"
+  },
+  {
+   "d": "2026-12-27",
+   "slot": "12:00",
+   "done": [
+    "量：造訪 12-25 12、12-26 3；後端 票 0、登記 0、綠電 1、跳電 0；YT 訂閱 5、28 天 9,123",
+    "追蹤：今日無新進度（12/9 核三安檢 18–24 個月、12/15 離岸 3-3 選商已在追蹤頁）",
+    "SEO：本週 3 題已滿，不寫；GSC low-use-homes 已編入",
+    "Shorts xJnv58uWwxQ 公開（背景 B、5 件事），音樂 Investigations 送出、CC 出處已寫進說明欄"
+   ],
+   "stuck": [],
+   "next": [
+    "15:00：確認 xJnv58uWwxQ 音軌",
+    "12:40 後可讀 EDHyf_KtUl8（C）72 小時；12-28 照第二十三節判定背景 B／C",
+    "12-28 週一：新一週 2–3 題；seo_plan 第 2、4、5 題升級"
+   ],
+   "fix": "天然氣題用 5 件事重做（LgV2ASqI8dQ）約 20 小時只有 20 次，12/20 舊版 56 次：做法換了也沒用，抽象題就是拉不動，證實檢討說的『題目才是主因』。高的都是看得到或切身的（備轉 1,448、電費 1,186、日月潭 927）。今天照檢討改：題目換成看得到的『整棟燈全暗』，標題用『…不是停電，為什麼？』，接空屋舊文章；下一支繼續挑看得到的東西（帳單、跳電、路燈）。看的人採用：外國記者建議畫面標明 9.44% 的分母（全台住宅）與統計時點，下一支數字題照做；說明欄已寫 60 度定義與來源。未採用：結尾加工廠節能入口（定位規定節能媒合只在用電、電價、碳費類當次要連結，這題不放）"
   }
  ],
  "channel_en": {
@@ -1286,9 +1303,9 @@
    },
    "music_ok": "2026-12-22 05:55 編輯器音訊列有波形（Statement），已確認",
    "views_17h": 1313,
-   "views_asof": "2026-12-25 12:20",
+   "views_asof": "2026-12-27 09:10",
    "avgpct_25h": 73,
-   "views": 1431
+   "views": 1448
   },
   {
    "d": "2026-12-22",
@@ -1329,8 +1346,8 @@
    },
    "music_ok": "2026-12-22 15:10 編輯器音訊列有波形（Motivational Quest），已確認",
    "views_1h": 144,
-   "views": 1104,
-   "views_asof": "2026-12-26 13:15",
+   "views": 1098,
+   "views_asof": "2026-12-27 09:10",
    "views_24h_note": "約 22 小時 947（Studio 清單）；分析頁發布後 21 小時 58 分 953、平均觀看 95%",
    "views_48h_note": "2026-12-23 15:10 Studio 清單 947"
   },
@@ -1371,7 +1388,7 @@
    "music_ok": "2026-12-23 15:10 重新載入編輯器，音訊列為連續波形（Beat Your Competition），已確認",
    "views_3h": 7,
    "views": 46,
-   "views_asof": "2026-12-26 13:20",
+   "views_asof": "2026-12-27 09:10",
    "avgpct_24h": 77
   },
   {
@@ -1412,8 +1429,8 @@
    "music_note": "2026-12-24 12:40 Chrome 編輯器加 Retro、確認變更後顯示『編輯的影片正在處理中』；15:00 重開編輯器確認音訊列",
    "gen": "ops/video/v-bill.html, r-bill.js",
    "avgpct_24h": 75,
-   "views": 1185,
-   "views_asof": "2026-12-26 13:10",
+   "views": 1186,
+   "views_asof": "2026-12-27 09:10",
    "music_ok": "2026-12-25 12:20 內建瀏覽器重開編輯器，音訊列有波形（Retro），已確認"
   },
   {
@@ -1436,7 +1453,9 @@
    "views_24h": 929,
    "views_7d": null,
    "gen": "項目總機盤 hero/pg15.html.txt",
-   "views_24h_note": "約 17 小時 929（Studio 頻道總覽 2026-12-26 13:20）"
+   "views_24h_note": "約 17 小時 929（Studio 頻道總覽 2026-12-26 13:20）",
+   "views": 927,
+   "views_asof": "2026-12-27 09:10"
   },
   {
    "d": "2026-12-26",
@@ -1486,7 +1505,59 @@
    "upload": "idforbin 內建瀏覽器，Studio 頭像切換帳戶到 Power Go；GitHub raw fetch＋DataTransfer",
    "views_24h": null,
    "views_7d": null,
-   "note": "同主題 12/20 aT85K5nFg9U（B、無主角）只有 56 次；這支用 5 件事新做法重做，可直接比較做法差異"
+   "note": "同主題 12/20 aT85K5nFg9U（B、無主角）只有 56 次；這支用 5 件事新做法重做，可直接比較做法差異",
+   "views": 20,
+   "views_asof": "2026-12-27 09:10",
+   "views_20h": 20
+  },
+  {
+   "d": "2026-12-27",
+   "id": "xJnv58uWwxQ",
+   "ch": "zh",
+   "topic": "晚上整棟燈都沒亮不是停電：低度使用（用電）住宅 89 萬宅、9.44%；不一定是空屋",
+   "style_note": "背景 B 深色台灣地圖（小燈點，暗的轉紅）＋黑色電塔主角；第 0 秒整棟窗戶逐格變暗『整棟燈全暗 卻不是停電？』＋『隔壁都有電！』；A/B 倒數；A1 89 萬宅＋高雄 11.94 萬亮點；9.3 秒音樂停『所以那就是 89 萬間空屋？……』；A2 不一定是空屋（度假屋／出租空檔／真的空屋）＋指標；結尾頭像＋手指點擊『查你那一區？點頭像・首頁有地圖連結』",
+   "bg": "B",
+   "title": "晚上整棟燈都沒亮，不是停電，為什麼？",
+   "article": "https://tw-power-go.github.io/articles/low-use-homes-taiwan.html",
+   "music": "Investigations（Kevin MacLeod，CC BY 4.0，說明欄已註明）",
+   "music_stop": "9.3 秒（編輯器拖尾端，確認變更後顯示正在處理中；15:00 重開確認音軌）",
+   "tags": [
+    "空屋",
+    "低度使用住宅",
+    "台灣電力",
+    "用電",
+    "內政部"
+   ],
+   "s5": true,
+   "five": {
+    "hero": "黑色電塔（hero/char/powergo.js）",
+    "a1": "沒人用電：每月不到 60 度 89 萬宅、9.44%，高雄最多",
+    "a2": "不一定是空屋：度假屋、出租空檔也算，它是空屋的指標",
+    "end": 2.3,
+    "hook": "整棟燈全暗 vs 不是停電、隔壁都有電",
+    "music_stop": "9.3"
+   },
+   "check7": {
+    "ok": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "miss": [
+     {
+      "n": 7,
+      "why": "發片後未停留互動 10 分鐘"
+     }
+    ]
+   },
+   "gen": "ops 外：/home/claude/yt/pgL.html（hero/lib.js＋hero/char/powergo.js＋頭像 av），影片檔 repo brand/pg_short_1227_lowuse.mp4（SHA-256 4f244c2d…）",
+   "upload": "idforbin 內建瀏覽器，Studio 頭像切換帳戶到 Power Go；GitHub raw fetch＋DataTransfer；看到『檢查完畢，未發現任何問題』與『影片已發布』",
+   "fix_from_loop": "照 12/27 檢討：挑看得到的東西（燈），標題用『看起來沒事，為什麼…』",
+   "views_24h": null,
+   "views_7d": null
   }
  ],
  "shorts_en": [
@@ -2431,6 +2502,42 @@
     ]
    },
    "gsc": "本趟未讀（Search Console 檢查網址頁 404；沿用 12-25 官方試算表 1 點擊 46 曝光、收錄 9/28）"
+  },
+  {
+   "d": "2026-12-27",
+   "site_visits": {
+    "2026-12-25": 12,
+    "2026-12-26": 3
+   },
+   "votes": {
+    "too": 0,
+    "fair": 0,
+    "cheap": 0
+   },
+   "outages_24h": 0,
+   "renew": 1,
+   "leads": {
+    "home": 0,
+    "biz": 0,
+    "vendor": 0
+   },
+   "yt_subs": 5,
+   "yt_28d": 9123,
+   "yt_top3": [
+    [
+     "JPO4joP7Xkw",
+     1448
+    ],
+    [
+     "buKLQbtm_e4",
+     1288
+    ],
+    [
+     "boHKKIV4XRc",
+     1282
+    ]
+   ],
+   "gsc": "low-use-homes 已編入；nuclear-restart-enough-power 未編入、已要求建立索引（先前已送）"
   }
  ],
  "gate": {
@@ -2454,21 +2561,21 @@
   {
    "k": "查收錄",
    "d": "2026-12-27",
-   "why": "12-25 送 track.html、operating-reserve-green-light-blackout；28 頁只收錄 9 頁，每天最多再送 2 頁，sitemap 仍顯示從未讀取；12-26 Search Console 檢查網址直連 404，沒送成，改從首頁進入再送 nuclear-restart-enough-power、south-north-power-grid-bottleneck"
+   "why": "12-25 送 track.html、operating-reserve-green-light-blackout；28 頁只收錄 9 頁，每天最多再送 2 頁，sitemap 仍顯示從未讀取；12-26 Search Console 檢查網址直連 404，沒送成，改從首頁進入再送 nuclear-restart-enough-power、south-north-power-grid-bottleneck；12-27 low-use-homes 已編入，nuclear-restart 顯示「已要求建立索引」不重送"
   },
   {
    "k": "音軌確認",
-   "d": "2026-12-26",
-   "why": "15:00 重開 LgV2ASqI8dQ 編輯器確認 Brain Trust 波形、停在 9.3 秒"
+   "d": "2026-12-27",
+   "why": "15:00 重開 xJnv58uWwxQ 編輯器確認 Investigations 波形、停在 9.3 秒"
   }
  ],
  "run": {
-  "d": "2026-12-26",
+  "d": "2026-12-27",
   "slot": "12:00",
   "ok": true,
-  "why": "SEO（A 類）本週 3 題已滿，不寫；舊頁都在 14 天鎖內。Shorts LgV2ASqI8dQ 公開（5 件事、背景 C、音樂 Brain Trust 停在 9.3 秒）",
+  "why": "SEO（A 類）本週 3 題已滿、今日無新事實，不寫；舊頁都在 14 天鎖內只看數字。Shorts xJnv58uWwxQ 公開（5 件事、背景 B、音樂 Investigations 停在 9.3 秒）",
   "urls": [
-   "https://youtube.com/shorts/LgV2ASqI8dQ"
+   "https://youtube.com/shorts/xJnv58uWwxQ"
   ]
  },
  "music_used": [
@@ -2566,6 +2673,11 @@
    "d": "2026-12-26",
    "v": "LgV2ASqI8dQ",
    "m": "Brain Trust"
+  },
+  {
+   "d": "2026-12-27",
+   "v": "xJnv58uWwxQ",
+   "m": "Investigations"
   }
  ],
  "music_missing": 0,
@@ -2818,6 +2930,17 @@
    "avgpct": null,
    "views": null,
    "read_after": "2026-12-29 13:20 之後"
+  },
+  {
+   "d": "2026-12-27",
+   "v": "xJnv58uWwxQ",
+   "type": "B",
+   "shown": null,
+   "chose": null,
+   "avgpct": null,
+   "views": null,
+   "read_after": "2026-12-30 09:30 之後",
+   "s5": true
   }
  ],
  "seo_plan": {
