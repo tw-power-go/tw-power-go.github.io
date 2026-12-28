@@ -250,8 +250,8 @@ body{overflow:hidden}
 <script>
 {
 const API='https://script.google.com/macros/s/AKfycbyjpZ0uC1PuqOjcvI0oJrV-YpAtVQBZEa6mHYD_MRFHN8YRYFqorwdIVtjgpUZxDUdZ/exec';
-// 台電開放資料：各縣市 2025-10～2026-09 售電量（百萬度）：住宅、服務業、農林漁牧、工業
-const POW={'新北市':[9334,6540,23,5659],'臺北市':[5605,9081,2,506],'桃園市':[5734,4783,62,19022],'臺中市':[6936,5922,157,21263],'臺南市':[4458,3165,466,24171],'高雄市':[6222,5383,270,18825],'宜蘭縣':[1086,840,75,1445],'新竹縣':[1548,1094,24,9495],'苗栗縣':[1215,705,37,5577],'彰化縣':[2666,2910,556,5894],'南投縣':[978,664,127,1131],'雲林縣':[1521,832,489,2940],'嘉義縣':[1011,551,302,1616],'屏東縣':[1764,1183,761,1295],'臺東縣':[461,400,33,131],'花蓮縣':[722,663,28,931],'基隆市':[781,527,1,206],'新竹市':[1180,1202,9,6580],'嘉義市':[589,540,9,86],'澎湖縣':[211,205,5,59],'金門縣':[149,129,4,39],'連江縣':[35,41,0,9]};
+// 台電開放資料：各縣市 2025-12～2026-11 售電量（百萬度）：住宅、服務業、農林漁牧、工業
+const POW={'新北市':[9043,6476,21,5641],'臺北市':[5421,8985,2,498],'桃園市':[5598,4776,59,19154],'臺中市':[6855,5908,155,20942],'臺南市':[4413,3161,464,23895],'高雄市':[6168,5369,268,19103],'宜蘭縣':[1059,830,73,1457],'新竹縣':[1518,1091,23,9390],'苗栗縣':[1191,700,36,5678],'彰化縣':[2633,2923,549,5930],'南投縣':[974,664,127,1129],'雲林縣':[1506,829,484,2929],'嘉義縣':[1002,550,303,1715],'屏東縣':[1751,1181,754,1299],'臺東縣':[460,400,34,131],'花蓮縣':[712,660,28,928],'基隆市':[755,522,0,205],'新竹市':[1153,1192,9,6543],'嘉義市':[584,536,8,86],'澎湖縣':[207,204,5,59],'金門縣':[147,129,4,39],'連江縣':[34,41,0,9]};
 const PINS=[
  {k:'ms',c:0,s:'go',zh:'核三重啟',en:'Maanshan restart',big:'2028',u:['最快','earliest'],d:['再運轉計畫 9/24 已核定；自主安檢要 18–24 個月，還要再送審。','Restart plan approved 24 Sept; 18–24 months of inspection, then another review.']},
  {k:'ks',c:1,s:'go',zh:'核二',en:'Kuosheng',big:'2027',u:['年中開始安檢','inspection mid-year'],d:['燃料正在移出；經濟部爭取年底前送再運轉計畫。','Fuel is being moved out; the ministry aims to file a restart plan by year-end.']},
@@ -284,7 +284,7 @@ function fill(c){
 function legend(){
  const R=(k,a,b)=>`<div class="ramp">${RAMP[k].map(c=>`<i style="background:${c}"></i>`).join('')}</div><div class="ends"><span>${a}</span><span>${b}</span></div>`;
  const h={empty:`<div class="t">${T2('沒人常住的住宅比率','Share of homes nobody lives in')}</div>${R('empty','<20%','35%+')}${T2('109 年人口及住宅普查，全國平均 ','2020 census · national ')}${NAT[1].toFixed(1)}%`,
- ind:`<div class="t">${T2('工業一年用電（億度，依縣市）','Industrial use per year (100 GWh, by county)')}</div>${R('ind','<20','200+')}${T2('台電開放資料 2025-10～2026-09','Taipower open data, Oct 2025–Sep 2026')}`,
+ ind:`<div class="t">${T2('工業一年用電（億度，依縣市）','Industrial use per year (100 GWh, by county)')}</div>${R('ind','<20','200+')}${T2('台電開放資料 2025-12～2026-11','Taipower open data, Dec 2025–Nov 2026')}`,
  out:`<div class="t">${T2('紫色數字','Purple numbers')}</div>${T2('＝24 小時內民眾回報跳電（非官方）','= crowd outage reports in 24h (unofficial)')}`,
  renew:`<div class="t">${T2('每區得票最多的選項','Top choice in each district')}</div>${RN.map(r=>`<div><i style="display:inline-block;width:10px;height:10px;border-radius:2px;background:${r[3]};margin-right:6px"></i>${T2(r[1],r[2])}</div>`).join('')}`,
  build:`<div class="t">${T2('五個發光點','Five lights')}</div>${T2('＝決定台灣電夠不夠的五件事','= the five things that decide it')}`};
