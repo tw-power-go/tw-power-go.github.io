@@ -5,6 +5,7 @@
 - 首頁（全台 368 鄉鎮市區地圖：建設、沒人常住的住宅比率、工業用電、跳電回報、綠電討論）：https://tw-power-go.github.io/
 - 追蹤細節（六條線：供電、建設、電價、碳費與節能、空屋與綠電、誰在推動）：https://tw-power-go.github.io/track.html
 - 最新（2026-12-04）：太陽光電約 16.3GW，離 20GW 還差約 3.7GW，能源署改衝屋頂型：https://tw-power-go.github.io/track.html#s2-4-c0
+- 2026-12-30：能源署說再生能源裝置容量已達 2,518 萬瓩（25.18 GW），2016 年是 472 萬瓩；這是裝置容量，不是發電占比：https://tw-power-go.github.io/track.html
 - 2026-12-29：經濟部長受訪說備轉容量率超過 10% 的有 353 天，2035 年前 25 部大型燃氣機組、約 26 GW 上線；和 2028、2029 年晚上偏低的預估並列：https://tw-power-go.github.io/track.html
 - 2026-12-28：中央大學梁啟源把官方供需報告換算成備轉容量率，2028 年約 3.2%、2029 年約 2%（和官方夜間備用容量率 7.1% 算法不同，兩個並列）：https://tw-power-go.github.io/track.html
 - 2026-12-21：經濟部產發署企業綠電需求調查，2030 年需求 497 億度、2035 年 833 億度，電子資訊業需求最迫切：https://tw-power-go.github.io/track.html#s2-2-c2
