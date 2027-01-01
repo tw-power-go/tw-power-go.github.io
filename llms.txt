@@ -5,6 +5,7 @@
 - 首頁（全台 368 鄉鎮市區地圖：建設、沒人常住的住宅比率、工業用電、跳電回報、綠電討論）：https://tw-power-go.github.io/
 - 追蹤細節（六條線：供電、建設、電價、碳費與節能、空屋與綠電、誰在推動）：https://tw-power-go.github.io/track.html
 - 最新（2026-12-04）：太陽光電約 16.3GW，離 20GW 還差約 3.7GW，能源署改衝屋頂型：https://tw-power-go.github.io/track.html#s2-4-c0
+- 2027-01-01：天然氣法定安全存量從至少 11 天提高到至少 14 天；中油 1 月電業用天然氣降 11.38%（每立方公尺約 22.96 元），電價沒有變：https://tw-power-go.github.io/track.html
 - 2026-12-30：能源署說再生能源裝置容量已達 2,518 萬瓩（25.18 GW），2016 年是 472 萬瓩；這是裝置容量，不是發電占比：https://tw-power-go.github.io/track.html
 - 2026-12-29：經濟部長受訪說備轉容量率超過 10% 的有 353 天，2035 年前 25 部大型燃氣機組、約 26 GW 上線；和 2028、2029 年晚上偏低的預估並列：https://tw-power-go.github.io/track.html
 - 2026-12-28：中央大學梁啟源把官方供需報告換算成備轉容量率，2028 年約 3.2%、2029 年約 2%（和官方夜間備用容量率 7.1% 算法不同，兩個並列）：https://tw-power-go.github.io/track.html
@@ -20,7 +21,7 @@
   - 台灣光電 20GW 目標會達標嗎？2026-12 初約 16.3GW、還差約 3.7GW；2025 年只多約 1GW：https://tw-power-go.github.io/articles/solar-20gw-target-taiwan.html
   - 南電北送卡在哪？台電估北東電網（基隆、台北東半部、板橋以東、宜蘭）缺口約 470 萬瓩，大於從北西能送進來的約 420 萬瓩；協和新機組最快 2032 年，屆時仍缺逾 300 萬瓩：https://tw-power-go.github.io/articles/south-north-power-grid-bottleneck.html
   - 備轉容量率綠燈，為什麼還會停電？2025 年綠燈 342 天，但要另看晚上（2029 年夜間備用容量率預估 7.1%）、電送不送得到（303 停電時備轉 24.61%）、同時少幾部大機組（2025-09-17 夜間約 4%）：https://tw-power-go.github.io/articles/operating-reserve-green-light-blackout.html
-  - 台灣天然氣存量剩幾天？法定現在 11 天、2027-01-01 起 14 天（每天早上 8 點的底線）；2024 實際平均 10.9 天、中油舊預估 2027 約 11.4 天：https://tw-power-go.github.io/articles/lng-reserve-days-taiwan.html
+  - 台灣天然氣存量剩幾天？2027-01-01 起法定至少 14 天（之前 11 天）（每天早上 8 點的底線）；2024 實際平均 10.9 天、中油舊預估 2027 約 11.4 天：https://tw-power-go.github.io/articles/lng-reserve-days-taiwan.html
   - 台灣碳交易開始了嗎？2026-12-11 只啟動 TW ETS 試行平台，2027–2028 年約 127 廠做沒有金流的模擬拍賣、約 9 成額度免費；真正要付的是碳費，表定每噸 300 元，首期 461 廠中 402 廠適用 50 或 100 元，碳費含用電間接排放：https://tw-power-go.github.io/articles/taiwan-ets-vs-carbon-fee.html
 - 方法：只用官方公告、公開資料與主要媒體；所有黨派同一套方法，不評分、不排名。
 
